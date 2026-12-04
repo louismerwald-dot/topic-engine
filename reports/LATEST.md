@@ -1,131 +1,119 @@
-# Search Opportunity Report — 2026-12-03
+# Search Opportunity Report — 2026-12-04
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: Best AI Tool for Logo Creation (I Tested 20+ So You Don't Have To)
+## #1: How to Use AI for Hinge (The Ultimate Profile & Chat Guide)
 
-**Target Search Query**: `best ai tool for logo creation`
+**Target Search Query**: `how to use ai for hinge`
 
-**Competition Score**: 0.60/1.00 *(Lower is better)*
+**Competition Score**: 0.41/1.00 *(Lower is better)*
 
-**The Angle**: By focusing strictly on modern, free-to-use-and-export vector workflows rather than generic image generators, this video delivers a practical, time-saving guide that outclasses outdated tool roundups.
+**The Angle**: This video will provide a modern, step-by-step masterclass on using current AI tools to optimize profile photos, rewrite prompts, and draft high-converting conversation openers that actually sound human.
 
-**Why we will win**: Current top videos rely on generic text-to-image prompts that output unusable raster files with messy typography. They also fail to show the crucial step of exporting scalable vector formats and editing the actual layouts inside modern AI editors.
+**Why we will win**: The current ranking videos are outdated, relying on ancient UI and vague theoretical concepts without showing practical workflows. They also fail to cover both profile optimization and real-time messaging assistance in a single, comprehensive guide.
 
 **Suggested Outline**:
-  - Hook: Expose why traditional AI image generators fail at real logo design and immediately reveal the top-performing tool for clean vector exports (30s)
-  - Step-by-step workflow: Live screen-recording of generating, customizing, and scaling a professional logo using the chosen tool
-  - Real world example: Applying the generated logo to a live mock-up (business card and website header) to prove commercial viability
-  - Closing CTA: Direct viewers to the pinned comment for direct tool links and prompt templates, asking them to subscribe for weekly productivity hacks (30s)
+  - Hook: Why manual swiping is dead, and how AI gives you an unfair advantage on Hinge in 2024 (30s)
+  - Step 1: AI Photo Optimization (Prompting and generating high-converting profile pictures without looking fake)
+  - Step 2: AI Prompt & Bio Makeover (Using ChatGPT to rewrite boring prompts into witty, engaging hooks)
+  - Step 3: The AI Wingman Workflow (Using custom prompts to analyze matches and draft engaging, personalized first messages)
+  - Closing CTA: Subscribe for more AI productivity hacks and drop a comment with your biggest dating app struggle (30s)
 
-**Tools to Demo**: Looka, Midjourney v6, Hatchful by Shopify
+**Tools to Demo**: ChatGPT, Remini, Claude 3.5 Sonnet
 
 **Current Top Ranking Videos**:
-  - [Best AI Logo Generator: How to Make Logo With AI (2026 Comparison)](https://youtu.be/JK5Mr9z4hvM) — 68,128 views, 166d old
-  - [Best AI Logo Generators in 2026 (Ranked & Tested)](https://youtu.be/Ivh7pnGdik4) — 86,194 views, 604d old
-  - [How To Design a Complete Brand Identity With AI (Best AI Logo Maker)](https://youtu.be/NBZAHaE5jQk) — 15,518 views, 177d old
+  - [How I Used AI to Improve My Hinge Profile – Before / After](https://youtu.be/nbxzu1Z8xss) — 2,629 views, 553d old
+  - [AI Is A Cheat Code For Hinge Right Now (Stop Swiping)](https://youtu.be/BVIjJbe3y9Y) — 3,250 views, 271d old
+  - [hinge hack: ai agent swiping and messaging](https://youtu.be/1zXnaLqWCLQ) — 3,819 views, 799d old
 
 ---
 
-## #2: How to Use AI to Automate Your Business (Zero Code)
+## #2: How To Use AI in Zoom (2026 Ultimate Guide)
 
-**Target Search Query**: `how to use ai to automate business`
+**Target Search Query**: `how to use ai in zoom`
 
-**Competition Score**: 0.60/1.00 *(Lower is better)*
+**Competition Score**: 0.56/1.00 *(Lower is better)*
 
-**The Angle**: By moving away from theoretical tool lists and demonstrating a single, end-to-end multi-agent automation workflow, this video bridges the gap between basic ChatGPT prompts and enterprise-grade execution.
+**The Angle**: This video will provide a lightning-fast, zero-fluff walkthrough of Zoom's latest AI Companion features, focusing on hidden productivity shortcuts that older tutorials completely miss.
 
-**Why we will win**: Existing videos are either outdated by years or focus entirely on manual prompting rather than true system-to-system automation. They fail to show a cohesive, copy-paste workflow that a non-technical founder can implement in an afternoon.
+**Why we will win**: The current top-ranking videos are bogged down by sluggish pacing, overly basic introductions, and outdated interface walkthroughs that fail to showcase modern automated workflows. They also completely ignore practical troubleshooting for common setup errors.
 
 **Suggested Outline**:
-  - 01: Hook the viewer by destroying the myth that AI automation requires coding, and instantly preview the exact live automated workflow they will build.
-  - 02: Map out the 3-core architecture of a business automation stack using modern triggers, AI processing nodes, and output channels.
-  - 03: Walk through a real-world screen-share case study building a lead-qualification and CRM-update workflow from scratch.
-  - 04: Deliver a sharp CTA encouraging viewers to grab the free workflow template in the description and subscribe for weekly no-code systems.
+  - Hook + address the search intent (30s): Instantly show a 5-second preview of Zoom AI summarizing a meeting, then prove you will save 5 hours this week.
+  - Step-by-step workflow: Enable Zoom AI Companion in settings, activate meeting summaries, and use real-time in-meeting querying.
+  - Real world example: Demonstrate a simulated chaotic team meeting where AI extracts action items and drafts a follow-up email automatically.
+  - Closing CTA (30s): Ask viewers their favorite AI productivity feature, drop a like, and point them to your next recommended AI tutorial.
 
-**Tools to Demo**: Make.com, Claude 3.5 Sonnet, OpenAI API
+**Tools to Demo**: Zoom AI Companion, Zoom Team Chat AI Summaries, Zoom Meeting Summary via Email
 
 **Current Top Ranking Videos**:
-  - [How to Set Up Claude for Small Business (AI Automation Guide)](https://youtu.be/e8Ywi7AprYw) — 55,103 views, 33d old
-  - [How to Automate Any Business With AI in 3 Steps (Beginner's Guide)](https://youtu.be/kQFW3bUrOu4) — 132,557 views, 452d old
-  - [AI Tools for Small Business - 7 Ways Small Business Can Use AI Today](https://youtu.be/-y4swMaeJeI) — 264,582 views, 982d old
+  - [How To Use Zoom AI | Beginner Tutorial (2026)](https://youtu.be/7AVCOjIsYEE) — 5,492 views, 156d old
+  - [How to Use Zoom AI Companion (2026 Step-by-Step Beginner Tutorial)](https://youtu.be/1E33lx5lSYY) — 7,916 views, 287d old
+  - [How to Use Zoom AI Companion [2026 Guide]](https://youtu.be/1xvQsSIJmBE) — 1,408 views, 177d old
 
 ---
 
-## #3: Best AI Tools For YouTube Content Creation (2025 Workflow)
+## #3: How to Use AI to Respond to Emails (Save 10 Hours/Week)
 
-**Target Search Query**: `best ai tools for youtube content creation`
+**Target Search Query**: `how to use ai to respond to emails`
 
-**Competition Score**: 0.60/1.00 *(Lower is better)*
+**Competition Score**: 0.58/1.00 *(Lower is better)*
 
-**The Angle**: Instead of listing a random directory of dozens of tools, this video demonstrates a cohesive, end-to-end automated production pipeline that saves 10+ hours per video.
+**The Angle**: This video will demonstrate a lightning-fast, modern multi-tool workflow that drafts hyper-personalized email responses in seconds, completely replacing clunky legacy prompts.
 
-**Why we will win**: Existing videos are either outdated by 2-3 years featuring old user interfaces, or they simply list tools without showing a practical, step-by-step implementation workflow. They fail to prove how these tools actually integrate into a real creator's daily publishing schedule.
+**Why we will win**: Current ranking videos rely on outdated user interfaces and overly generic ChatGPT prompts that require too much manual copy-pasting. They completely fail to show zero-click email automation directly inside modern inboxes.
 
 **Suggested Outline**:
-  - Hook: Call out outdated AI tool lists and promise a complete 2025 workflow to make videos 10x faster (30s)
-  - Step 1: Ideation & Scripting using advanced language models for high-retention hooks and outlines
-  - Step 2: Voiceover & B-roll generation with next-gen hyper-realistic text-to-speech and automated stock finders
-  - Step 3: Thumbnail & Metadata optimization using AI vision and CTR prediction models
-  - Closing CTA: Direct viewers to download the prompt template in the description and subscribe for more AI workflows (30s)
+  - Hook + Address Search Intent: Demonstrate the pain of inbox overload and show a 3-second AI email reply to prove the value (30s)
+  - Step-by-Step Workflow: Set up context-aware AI tools and custom prompt templates for different email types
+  - Real-World Example: Live-process a brutal, high-stakes client complaint and a crowded thread in real-time
+  - Closing CTA: Tell viewers to drop their worst email scenario in the comments and link to the free prompt guide (30s)
 
-**Tools to Demo**: ChatGPT, ElevenLabs, Midjourney
+**Tools to Demo**: ChatGPT Plus with Custom Instructions, Microsoft Copilot in Outlook, Superhuman AI
 
 **Current Top Ranking Videos**:
-  - [6 Best AI Tools For YouTube Content Creators](https://youtu.be/usll4p9ziRw) — 10,596 views, 393d old
-  - [Top 8 AI Tools To Create KILLER YouTube Videos](https://youtu.be/hUoYR9b3lzA) — 184,154 views, 913d old
-  - [11 FREE AI Tools Every YouTuber Should Know About!](https://youtu.be/LSGH4e1GPuw) — 257,798 views, 33d old
+  - [How to Use AI for Professional Email Responses | ChatGPT Tutorial - Prompts Included](https://youtu.be/W3K_gxlP1r4) — 5,913 views, 1227d old
+  - [7 Essential Copilot AI Tips for Microsoft Outlook Users](https://youtu.be/tWiJA8-mJuQ) — 252,418 views, 1012d old
+  - [Stop Writing Emails. How to Automate Them With AI?](https://youtu.be/bPBOyjJe274) — 11,411 views, 340d old
 
 ---
 
-## #4: How to Use AI to Do Data Analysis (Zero Experience Needed)
+## #4: How To Use AI To Send Emails (Full Automation Guide)
 
-**Target Search Query**: `how to use ai to do data analysis`
+**Target Search Query**: `how to use ai to send emails`
 
-**Competition Score**: 0.61/1.00 *(Lower is better)*
+**Competition Score**: 0.58/1.00 *(Lower is better)*
 
-**The Angle**: Instead of focusing on theoretical career advice or a single tool, this video will provide a live, end-to-end screen recording of taking raw messy data and turning it into executive dashboards using the latest AI workflows.
+**The Angle**: This video will provide a zero-code, step-by-step masterclass on setting up an AI email workflow that drafts, personalizes, and sends emails automatically in under 10 minutes.
 
-**Why we will win**: The current ranking videos are either too theoretical about the future of jobs or focus exclusively on a single platform without showing a full, practical workflow. They completely lack modern, up-to-date screen walkthroughs using the latest multi-file analysis features.
+**Why we will win**: Current ranking videos are either too technical for beginners, focusing on complex coding agents, or they showcase severely outdated Outlook UI interfaces. They completely fail to provide a simple, modern, no-code stack that everyday professionals can set up today.
 
 **Suggested Outline**:
-  - Hook the viewer by uploading a massive, ugly CSV file and instantly generating clean charts with AI, then directly address the search intent (30s)
-  - Step-by-step workflow: how to upload, clean, prompt for insights, and visualize data using modern AI agents
-  - Real-world example: solving a messy business problem or sales forecast live on screen to prove the results
-  - Closing CTA: prompt viewers to download the exact prompt template used in the video and subscribe for more AI productivity hacks (30s)
+  - Hook + Address Search Intent: Stop wasting hours typing; show a live 5-second AI email send and promise a complete zero-code blueprint (30s)
+  - Step-by-Step Workflow: The exact 3-step setup connecting your inbox, an AI prompt template, and an automation trigger
+  - Real World Example: Watch the AI draft and send a complex cold outreach or customer follow-up email live on screen
+  - Closing CTA: Ask viewers to comment their biggest email bottleneck and subscribe for more AI productivity hacks (30s)
 
-**Tools to Demo**: ChatGPT Advanced Data Analysis, Claude Artifacts, Julius AI
+**Tools to Demo**: ChatGPT, Make.com, Gmail
 
 **Current Top Ranking Videos**:
-  - [Why Claude is a GAME CHANGER for Data Analysis Tasks](https://youtu.be/QeBI3Z_-_OQ) — 44,253 views, 282d old
-  - [The 5 AI-Proof Data Analyst Skills You Need in 2026](https://youtu.be/gZiGbg4GSa4) — 60,733 views, 295d old
-  - [Data Analytics With AI | How To Use AI In Data Analytics | Automate Analytics With AI | Simplilearn](https://youtu.be/CyFoHoWY6T0) — 29,450 views, 270d old
+  - [Stop Writing Emails. How to Automate Them With AI?](https://youtu.be/bPBOyjJe274) — 11,411 views, 340d old
+  - [How to Build an AI Email Agent (for beginners)](https://youtu.be/F4HquZdgKk4) — 10,180 views, 93d old
+  - [7 Essential Copilot AI Tips for Microsoft Outlook Users](https://youtu.be/tWiJA8-mJuQ) — 252,418 views, 1012d old
 
 ---
 
-## #5: The Best AI Tool for Branding in 2026 (Full Workflow)
+## #5: How To Use Ai For Quotex Trading
 
-**Target Search Query**: `best ai tool for branding`
+**Target Search Query**: `how to use ai for quotex trading`
 
-**Competition Score**: 0.62/1.00 *(Lower is better)*
-
-**The Angle**: By bypassing generic chatbot prompts and demonstrating a unified, end-to-end multi-tool workflow from strategy to asset export, this video delivers actionable professional results that beat surface-level tool roundups.
-
-**Why we will win**: Current ranking videos rely on outdated UI, surface-level tool comparisons, or theoretical advice without showing a cohesive, real-world execution. They fail to connect raw AI generation to actual professional brand identity guidelines.
-
-**Suggested Outline**:
-  - Hook: Call out generic AI design fails, prove why 90% of AI branding looks fake, and instantly address the search query with a live before-and-after showcase (30s)
-  - Step-by-step workflow: Demonstrate the exact AI stack for generating brand strategy, visual identity systems, and unified marketing assets in minutes
-  - Real world example: Take a live niche business concept (e.g., sustainable coffee brand) and build their complete brand kit from scratch on screen
-  - Closing CTA: Direct viewers to download the exact prompt template pack in the description and trigger the next binge-worthy video (30s)
-
-**Tools to Demo**: Midjourney v6, ChatGPT Plus, Relume AI
+**Competition Score**: 0.59/1.00 *(Lower is better)*
 
 **Current Top Ranking Videos**:
-  - [The AI tools I ACTUALLY use as a Brand Designer in 2026](https://youtu.be/TKdX0J_8ryE) — 32,511 views, 125d old
-  - [The AI Tools Our Brand Designer Can't Live Without (Midjourney vs ChatGPT vs NanoBanana)](https://youtu.be/u4yfkr19NSY) — 2,605 views, 348d old
-  - [Create a Complete Brand Kit in Minutes (No Design Skills)](https://youtu.be/M-A5GNDJpuc) — 122,572 views, 362d old
+  - [I Built a Claude AI Trading Bot for Quotex | Live Results](https://youtu.be/zfedzFKTM7g) — 2,466 views, 138d old
+  - [AI Trading Robot for Quotex | Complete Quotex Trading Strategy 🔥](https://youtu.be/ONMoz_YY1zs) — 2,808 views, 131d old
+  - [AI SIGNALS FOR QUOTEX 🔥 | OTC ANALYSIS#Quotex#QuotexSignals #AISignals#BinaryTrading #TradingAI#AI](https://youtu.be/knJCaw79Lxo) — 1,041 views, 82d old
 
 ---
