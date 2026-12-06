@@ -1,118 +1,131 @@
-# Search Opportunity Report — 2026-12-05
+# Search Opportunity Report — 2026-12-06
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: How to Use AI for Property Management (Step-by-Step)
+## #1: How to Use AI Calculator in Xiaomi Pad 8 (Step-by-Step)
 
-**Target Search Query**: `how to use ai for property management`
+**Target Search Query**: `how to use ai calculator in xiaomi pad 8`
 
 **Competition Score**: 0.42/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide an over-the-shoulder, zero-fluff workflow showing exact AI prompts and automations property managers can deploy today to save 10+ hours a week.
+**The Angle**: This video will provide a crystal-clear, up-to-date walkthrough specifically targeting the Xiaomi Pad 8 UI, bypassing the outdated Pad 7 demos and vague tutorials currently ranking.
 
-**Why we will win**: Current ranking videos rely heavily on vague theory and high-level hype without showing actual tactical execution. They also fail to demonstrate modern, up-to-date AI interfaces that property managers can easily copy.
+**Why we will win**: Current ranking videos rely on outdated Xiaomi Pad 7 software versions and skip crucial setup steps required to make the AI calculator actually work. They also suffer from poor screen-recording quality and fail to show real-world complex problem-solving.
 
 **Suggested Outline**:
-  - Hook + address the search intent by revealing the exact weekly hours AI can save property managers (30s)
-  - Step-by-step workflow for automating tenant communication and lease agreements using LLMs
-  - Real-world example of handling a late-rent or maintenance request disaster using automated AI triage
-  - Closing CTA encouraging viewers to subscribe for more AI productivity workflows (30s)
+  - Section 1: Hook with the exact AI calculator feature running on the Xiaomi Pad 8 and immediately address the search intent (30s)
+  - Section 2: Step-by-step workflow on how to enable, navigate, and access the hidden AI calculator tool in HyperOS
+  - Section 3: Real world example solving a complex math problem using both handwritten input and typed AI prompts
+  - Section 4: Closing CTA asking viewers to comment their biggest Xiaomi Pad 8 feature request and subscribe (30s)
 
-**Tools to Demo**: ChatGPT, Claude, Zapier
+**Tools to Demo**: Xiaomi HyperOS Built-in AI Calculator, Xiaomi Notes AI Math Solver Integration
 
 **Current Top Ranking Videos**:
-  - [Claude Just Changed Property Management Forever! (Tutorial)](https://youtu.be/2IyTPI2neRw) — 5,460 views, 55d old
-  - [AI in Property Management: Hype vs. Real - What Can You Use Today](https://youtu.be/HnLRquiEn34) — 997 views, 464d old
-  - [Try These 7 AI Tricks for Property Managers Today](https://youtu.be/RC9vXBZtzwQ) — 1,827 views, 498d old
+  - [How to Enable and Use AI on Xiaomi Pad 8 Pro](https://youtu.be/O18eO7DPLs8) — 1,574 views, 146d old
+  - [Xiaomi Pad 7 AI Calculator Demo](https://youtu.be/EC1IIpTDAOo) — 8,636 views, 566d old
+  - [Xiaomi Pad 7 AI Calculator - ROM Version that Works](https://youtu.be/9eff5TpIgz4) — 1,176 views, 427d old
 
 ---
 
-## #2: ChatGPT for Sports Betting: The Only Strategy That Actually Works
+## #2: How to Use Hailuo AI Unlimited Free (No Subscription Trick)
 
-**Target Search Query**: `chatgpt for sports betting`
+**Target Search Query**: `how to use hailuo ai unlimited free`
 
-**Competition Score**: 0.45/1.00 *(Lower is better)*
+**Competition Score**: 0.53/1.00 *(Lower is better)*
 
-**The Angle**: This video bypasses generic advice by testing a live, prompt-engineered data-scraping workflow on real upcoming games to show exact win-rates and limitations.
+**The Angle**: Provide a lightning-fast, fully updated step-by-step workflow for bypassing credit limits legally and safely in the current Hailuo AI interface.
 
-**Why we will win**: Current ranking videos rely on outdated ChatGPT prompts and vague theoretical concepts without showing real-time data inputs or handling bookmaker odds. They also fail to address the crucial limits of AI data cutoffs and how to fix them using browser extensions.
+**Why we will win**: The current ranking videos rely on outdated user interfaces from months ago and waste time with long, theoretical introductions instead of showing the actual bypass technique immediately. Furthermore, they fail to provide clear troubleshooting steps when accounts hit throttling limits.
 
 **Suggested Outline**:
-  - Hook: Expose why 90% of people use ChatGPT wrong for sports betting and tease a live test using the target query 'chatgpt for sports betting'.
-  - Step-by-step workflow: Share the exact high-context prompt structure, data-feed integration, and bankroll management rules.
-  - Real world example: Live screen-recording of feeding today's NBA or NFL stats into ChatGPT and evaluating the output odds.
-  - Closing CTA: Ask viewers to comment their favorite sport for the next AI test and direct them to subscribe for more productivity workflows.
+  - Hook: Acknowledge the frustration of running out of credits and prove in the first 30 seconds that this method works right now.
+  - Step-by-step workflow: Screen-record the exact process of setting up alternative access, navigating the current UI, and generating unlimited videos.
+  - Real world example: Generate a cinematic AI video prompt live on screen to prove the quality and speed of the unlimited method.
+  - Closing CTA: Direct viewers to subscribe for more hidden AI tool hacks and drop a comment with their favorite prompt.
 
-**Tools to Demo**: ChatGPT Plus with Web Browsing, Perplexity AI for live odds research, Excel/Google Sheets for tracking outputs
+**Tools to Demo**: Hailuo AI, Incognito Browser / Multi-account Manager
 
 **Current Top Ranking Videos**:
-  - [How to Use ChatGPT for Sports Betting - Easy Guide 2026](https://youtu.be/Y6OVrOrx3wo) — 5,572 views, 235d old
-  - [Improve Your Sports Betting Using ChatGPT (Tutorial)](https://youtu.be/Yb8yBb5I-P8) — 4,296 views, 345d old
-  - [I Used ChatGPT For Sports Betting and This Happened](https://youtu.be/YohPPvh_uBo) — 5,915 views, 448d old
+  - [How to use HAILUO 2.3 (FOR FREE!)](https://youtu.be/924pAFyrYIE) — 43,326 views, 399d old
+  - [How to use Hailuo Ai unlimited free without subscription](https://youtu.be/jPPW1gNeXbA) — 44,495 views, 645d old
+  - [Hailuo AI Hack - How to Get Hailuo AI Unlimited Credits Without Buying](https://youtu.be/-4Dku32A63Y) — 9,667 views, 389d old
 
 ---
 
-## #3: How To Automate Green Science Factorio
+## #3: How to Automate Gross Beat in FL Studio Fast (2024)
 
-**Target Search Query**: `how to automate green science factorio`
+**Target Search Query**: `how to automate gross beat`
 
-**Competition Score**: 0.50/1.00 *(Lower is better)*
+**Competition Score**: 0.55/1.00 *(Lower is better)*
+
+**The Angle**: This video will provide a lightning-fast, modern walkthrough using the latest FL Studio UI to automate Gross Beat without breaking your workflow.
+
+**Why we will win**: The existing videos are years old, featuring outdated FL Studio UI that confuses modern users. They also waste too much time on unnecessary theory instead of getting straight to the point.
+
+**Suggested Outline**:
+  - Hook + address the search intent (30s)
+  - Step-by-step workflow: Opening Gross Beat and linking controller parameters
+  - Real-world example: Automating half-time and scratch effects smoothly in a beat
+  - Closing CTA and prompt for the next tutorial (30s)
+
+**Tools to Demo**: FL Studio 21, Gross Beat VST, Stock FL Studio Automation Clips
 
 **Current Top Ranking Videos**:
-  - [How to Automate Red and Green Science in Factorio (Perfect Ratio Setup)](https://youtu.be/F11obrN4LxU) — 6,148 views, 144d old
-  - [100% Efficient Green Science Pack Build Tutorial 🚀 | Factorio Guide](https://youtu.be/Orr7rSgE1Xg) — 28,529 views, 446d old
-  - [Factorio Blueprints: green Science! #gaming #factorio](https://youtu.be/ex9yJpEF7qc) — 24,246 views, 531d old
+  - [Easily Automate Gross Beat in FL Studio (Tips)](https://youtu.be/SElSzGheVW0) — 21,071 views, 1006d old
+  - [how to automate gross beat in FL Studio 20](https://youtu.be/RwkhkvqIam4) — 58,517 views, 2440d old
+  - [How To Automate Gross Beat in FL Studio](https://youtu.be/9Jk-AZ9ivyo) — 72,775 views, 4334d old
 
 ---
 
-## #4: How to Use AI in XAUUSD Trading (Step-by-Step Gold Strategy)
+## #4: How to Use AI for Job Search & Apply (2026 Step-by-Step)
 
-**Target Search Query**: `how to use ai in xauusd trading`
+**Target Search Query**: `how to use ai for job search and apply`
 
-**Competition Score**: 0.58/1.00 *(Lower is better)*
+**Competition Score**: 0.56/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a live, step-by-step breakdown of configuring a modern AI prompt workflow specifically for XAUUSD swing trading, cutting straight through the theory to deliver actionable results.
+**The Angle**: This video will provide a live, over-the-shoulder blueprint of an automated, hyper-personalized job application workflow using cutting-edge 2026 AI tools, outperforming vague theory and outdated software.
 
-**Why we will win**: The current top-ranking videos rely on vague clickbait and outdated prompt structures without showing the actual setup process on live charts. They fail to bridge the gap between theoretical AI outputs and practical risk management for gold.
+**Why we will win**: Current ranking videos rely on outdated 2023 prompt techniques or overly simplistic browser extensions that get flagged as spam by applicant tracking systems. They also lack a complete end-to-end demonstration from finding the job to landing the interview.
 
 **Suggested Outline**:
-  - Hook + Address the Search Intent: Call out fake AI bots and prove why XAUUSD requires a specific prompt framework (30s)
-  - Step-by-Step Workflow: How to feed live gold price action data and indicators into the AI model safely
-  - Real World Example: Live walk-through of generating, backtesting, and filtering an AI trade signal on XAUUSD
-  - Closing CTA: Direct viewers to download the exact prompt template used in the video (30s)
+  - Hook: Show live results of landing 3 interviews in 24 hours using the 2026 AI stack, then immediately map out the exact search intent workflow.
+  - Step-by-Step Workflow: Train your AI agent to scrape target roles, rewrite ATS-optimized resumes in seconds, and auto-tailor cover letters.
+  - Real World Example: Live screen share applying to a real job posting on LinkedIn/Indeed, showing the exact prompts and automation settings used.
+  - Closing CTA: Direct viewers to download the prompt template in the description and prompt them to subscribe for more AI productivity systems.
 
-**Tools to Demo**: TradingView, Claude 3.5 Sonnet, ChatGPT Plus Advanced Data Analysis
+**Tools to Demo**: ChatGPT Plus / Claude 3.5 Sonnet, LazyApply or Auto_Jobs_Applier_AI, Hunter.io for networking
 
 **Current Top Ranking Videos**:
-  - [I Made $500 with 3 Gold Trades Using AI | Live XAU/USD Trading Strategy](https://youtu.be/2cwYH1qN3gU) — 2,683 views, 138d old
-  - [How to Trade Gold in 2026 — I Tested a Free AI Trading Tool](https://youtu.be/bDP9-ez67D0) — 8,717 views, 89d old
-  - [🟧Download FREE! | STOP Manual Trading! Claude AI's Gold Swing Bot Is Unstoppable $$$ (XAUUSD)](https://youtu.be/itZVt6iV1mg) — 7,089 views, 383d old
+  - [I Applied to 100 Jobs in 5 Minutes Using AI | AI Apply](https://youtu.be/o6Nw1Qr6uvo) — 85,005 views, 387d old
+  - [The RIGHT Way To Use AI To Get A Job in 2026](https://youtu.be/UtbNQqHhnKY) — 24,379 views, 627d old
+  - [ChatGPT Can Apply to 500 Jobs for You While You Sleep (I Got 10 Interviews in 1 Week)](https://youtu.be/nxLBT5lGqeo) — 71,142 views, 115d old
 
 ---
 
-## #5: How to Automate Effects in FL Studio 21 (Fast & Easy)
+## #5: The Best AI Tool for Writers in 2026 (Stop Using ChatGPT)
 
-**Target Search Query**: `how to automate effects in fl studio`
+**Target Search Query**: `best ai tool for writers`
 
-**Competition Score**: 0.58/1.00 *(Lower is better)*
+**Competition Score**: 0.57/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a lightning-fast, modern FL Studio 21 walkthrough focusing specifically on effects automation without wasting time on outdated UI menus.
+**The Angle**: This video will focus exclusively on hyper-specific, production-ready AI workflow suites rather than basic chatbots, showing actual output generation live on screen.
 
-**Why we will win**: The existing videos are either over four years old with outdated FL Studio 20 interfaces or drag on with overly theoretical explanations. They fail to show quick, modern shortcuts for linking third-party plugins directly to automation clips.
+**Why we will win**: Current ranking videos rely on outdated user interfaces from 2024 and 2025 and stay too theoretical instead of showing live, unedited book-length generation. They also fail to address how these tools handle long-form structural continuity, which is the biggest pain point for modern authors.
 
 **Suggested Outline**:
-  - Hook: Show a boring static beat instantly transforming into a dynamic, filtered masterpiece in under 5 seconds, directly answering the search intent.
-  - Step-by-step workflow: Demonstrate the easiest methods to create and link automation clips using 'Right-Click -> Create Automation Clip' and 'Last Tweaked' shortcuts in FL Studio 21.
-  - Real world example: Apply live filter sweeps and reverb throws to a synth and vocal track to show how professionals actually use automation to create energy shifts.
-  - Closing CTA: Ask viewers to comment their favorite FL Studio plugin they want automated next and point them to the next binge-worthy workflow video.
+  - Hook: Call out generic AI advice and immediately show a finished novel chapter generated in under 60 seconds (30s)
+  - The 2026 Landscape: Rapid-fire breakdown of why previous-gen tools like basic ChatGPT are obsolete for serious writers
+  - Deep Dive Workflow: Step-by-step demonstration of the top-performing AI writing suite, covering outlining, voice-matching, and scene expansion
+  - Live Critique & Reality Check: Honest breakdown of where the AI fails and how human intervention is required
+  - Closing CTA: Direct prompt to download the free workflow cheat sheet in the description (30s)
 
-**Tools to Demo**: FL Studio 21, Serum (Third-party synth), Fruity Parametric EQ 2
+**Tools to Demo**: Sudowrite, Claude 3.5 Sonnet (Projects Feature), NovelAI
 
 **Current Top Ranking Videos**:
-  - [Make it move with Automation | Learn FL Studio](https://youtu.be/Su7Zvxib2kw) — 218,089 views, 445d old
-  - [Creating Automation Clips With Third Party Plugins | FL Studio 21](https://youtu.be/G9GPjeYewmA) — 34,503 views, 1340d old
-  - [How to ACTUALLY do AUTOMATION CLIPS (EASY) FL Studio](https://youtu.be/UFlNZdQBnG0) — 49,486 views, 1529d old
+  - [The Only 6 AI Writing Tools Authors Need in 2026](https://youtu.be/Wgb0mOXPuYg) — 41,431 views, 139d old
+  - [The Best AI Tools for Writing Fiction in 2025](https://youtu.be/FdGqy6FFBr0) — 190,391 views, 678d old
+  - [📖 TOP 5 Best AI Tools for Writing Books in 2026 | Top 5 AI Tools for Authors](https://youtu.be/vASGrHxPERQ) — 4,480 views, 326d old
 
 ---
