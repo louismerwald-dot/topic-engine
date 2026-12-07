@@ -1,131 +1,107 @@
-# Search Opportunity Report — 2026-12-06
+# Search Opportunity Report — 2026-12-07
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: How to Use AI Calculator in Xiaomi Pad 8 (Step-by-Step)
+## #1: Best AI Tool for Hackathons: Win in 24 Hours (2026)
 
-**Target Search Query**: `how to use ai calculator in xiaomi pad 8`
+**Target Search Query**: `best ai tool for hackathon`
 
-**Competition Score**: 0.42/1.00 *(Lower is better)*
+**Competition Score**: 0.54/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a crystal-clear, up-to-date walkthrough specifically targeting the Xiaomi Pad 8 UI, bypassing the outdated Pad 7 demos and vague tutorials currently ranking.
+**The Angle**: Focus on hyper-speed prototyping workflows by pairing bolt.new and v0 to build working MVPs in minutes rather than just listing generic AI chatbots.
 
-**Why we will win**: Current ranking videos rely on outdated Xiaomi Pad 7 software versions and skip crucial setup steps required to make the AI calculator actually work. They also suffer from poor screen-recording quality and fail to show real-world complex problem-solving.
+**Why we will win**: Existing videos are either outdated listicles from years ago or broad trend videos that do not show actual coding and deployment workflows. They fail to provide a practical, copy-paste strategy specifically tailored for the intense time constraints of a hackathon.
 
 **Suggested Outline**:
-  - Section 1: Hook with the exact AI calculator feature running on the Xiaomi Pad 8 and immediately address the search intent (30s)
-  - Section 2: Step-by-step workflow on how to enable, navigate, and access the hidden AI calculator tool in HyperOS
-  - Section 3: Real world example solving a complex math problem using both handwritten input and typed AI prompts
-  - Section 4: Closing CTA asking viewers to comment their biggest Xiaomi Pad 8 feature request and subscribe (30s)
+  - Hook: Show a winning hackathon project built in under an hour and address the search intent directly.
+  - Section 2: The 24-Hour Hackathon Stack workflow—how to use AI for rapid ideation, UI generation, and instant deployment.
+  - Section 3: Real world example: Live-coding a micro-SaaS feature from scratch using the best AI coding assistant on screen.
+  - Section 4: Closing CTA: Tell viewers to subscribe for more AI productivity hacks and link the prompt templates in the description (30s).
 
-**Tools to Demo**: Xiaomi HyperOS Built-in AI Calculator, Xiaomi Notes AI Math Solver Integration
+**Tools to Demo**: bolt.new, v0 by Vercel, Cursor
 
 **Current Top Ranking Videos**:
-  - [How to Enable and Use AI on Xiaomi Pad 8 Pro](https://youtu.be/O18eO7DPLs8) — 1,574 views, 146d old
-  - [Xiaomi Pad 7 AI Calculator Demo](https://youtu.be/EC1IIpTDAOo) — 8,636 views, 566d old
-  - [Xiaomi Pad 7 AI Calculator - ROM Version that Works](https://youtu.be/9eff5TpIgz4) — 1,176 views, 427d old
+  - [The 10 Best AI Tools for Hackathon Champions](https://youtu.be/gCohLv081GQ) — 1,056 views, 438d old
+  - [The Only AI Tools You Need In 2026 (15-Minute Guide)](https://youtu.be/OAUF574I7Gk) — 113,667 views, 103d old
+  - [5 AI tools to win Hackathons!  #ai #tech #generativeai](https://youtu.be/eQoe7Tqd7ZY) — 24,515 views, 1035d old
 
 ---
 
-## #2: How to Use Hailuo AI Unlimited Free (No Subscription Trick)
+## #2: Best AI Tool for Literature Review (2025 Workflow)
 
-**Target Search Query**: `how to use hailuo ai unlimited free`
-
-**Competition Score**: 0.53/1.00 *(Lower is better)*
-
-**The Angle**: Provide a lightning-fast, fully updated step-by-step workflow for bypassing credit limits legally and safely in the current Hailuo AI interface.
-
-**Why we will win**: The current ranking videos rely on outdated user interfaces from months ago and waste time with long, theoretical introductions instead of showing the actual bypass technique immediately. Furthermore, they fail to provide clear troubleshooting steps when accounts hit throttling limits.
-
-**Suggested Outline**:
-  - Hook: Acknowledge the frustration of running out of credits and prove in the first 30 seconds that this method works right now.
-  - Step-by-step workflow: Screen-record the exact process of setting up alternative access, navigating the current UI, and generating unlimited videos.
-  - Real world example: Generate a cinematic AI video prompt live on screen to prove the quality and speed of the unlimited method.
-  - Closing CTA: Direct viewers to subscribe for more hidden AI tool hacks and drop a comment with their favorite prompt.
-
-**Tools to Demo**: Hailuo AI, Incognito Browser / Multi-account Manager
-
-**Current Top Ranking Videos**:
-  - [How to use HAILUO 2.3 (FOR FREE!)](https://youtu.be/924pAFyrYIE) — 43,326 views, 399d old
-  - [How to use Hailuo Ai unlimited free without subscription](https://youtu.be/jPPW1gNeXbA) — 44,495 views, 645d old
-  - [Hailuo AI Hack - How to Get Hailuo AI Unlimited Credits Without Buying](https://youtu.be/-4Dku32A63Y) — 9,667 views, 389d old
-
----
-
-## #3: How to Automate Gross Beat in FL Studio Fast (2024)
-
-**Target Search Query**: `how to automate gross beat`
-
-**Competition Score**: 0.55/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a lightning-fast, modern walkthrough using the latest FL Studio UI to automate Gross Beat without breaking your workflow.
-
-**Why we will win**: The existing videos are years old, featuring outdated FL Studio UI that confuses modern users. They also waste too much time on unnecessary theory instead of getting straight to the point.
-
-**Suggested Outline**:
-  - Hook + address the search intent (30s)
-  - Step-by-step workflow: Opening Gross Beat and linking controller parameters
-  - Real-world example: Automating half-time and scratch effects smoothly in a beat
-  - Closing CTA and prompt for the next tutorial (30s)
-
-**Tools to Demo**: FL Studio 21, Gross Beat VST, Stock FL Studio Automation Clips
-
-**Current Top Ranking Videos**:
-  - [Easily Automate Gross Beat in FL Studio (Tips)](https://youtu.be/SElSzGheVW0) — 21,071 views, 1006d old
-  - [how to automate gross beat in FL Studio 20](https://youtu.be/RwkhkvqIam4) — 58,517 views, 2440d old
-  - [How To Automate Gross Beat in FL Studio](https://youtu.be/9Jk-AZ9ivyo) — 72,775 views, 4334d old
-
----
-
-## #4: How to Use AI for Job Search & Apply (2026 Step-by-Step)
-
-**Target Search Query**: `how to use ai for job search and apply`
-
-**Competition Score**: 0.56/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a live, over-the-shoulder blueprint of an automated, hyper-personalized job application workflow using cutting-edge 2026 AI tools, outperforming vague theory and outdated software.
-
-**Why we will win**: Current ranking videos rely on outdated 2023 prompt techniques or overly simplistic browser extensions that get flagged as spam by applicant tracking systems. They also lack a complete end-to-end demonstration from finding the job to landing the interview.
-
-**Suggested Outline**:
-  - Hook: Show live results of landing 3 interviews in 24 hours using the 2026 AI stack, then immediately map out the exact search intent workflow.
-  - Step-by-Step Workflow: Train your AI agent to scrape target roles, rewrite ATS-optimized resumes in seconds, and auto-tailor cover letters.
-  - Real World Example: Live screen share applying to a real job posting on LinkedIn/Indeed, showing the exact prompts and automation settings used.
-  - Closing CTA: Direct viewers to download the prompt template in the description and prompt them to subscribe for more AI productivity systems.
-
-**Tools to Demo**: ChatGPT Plus / Claude 3.5 Sonnet, LazyApply or Auto_Jobs_Applier_AI, Hunter.io for networking
-
-**Current Top Ranking Videos**:
-  - [I Applied to 100 Jobs in 5 Minutes Using AI | AI Apply](https://youtu.be/o6Nw1Qr6uvo) — 85,005 views, 387d old
-  - [The RIGHT Way To Use AI To Get A Job in 2026](https://youtu.be/UtbNQqHhnKY) — 24,379 views, 627d old
-  - [ChatGPT Can Apply to 500 Jobs for You While You Sleep (I Got 10 Interviews in 1 Week)](https://youtu.be/nxLBT5lGqeo) — 71,142 views, 115d old
-
----
-
-## #5: The Best AI Tool for Writers in 2026 (Stop Using ChatGPT)
-
-**Target Search Query**: `best ai tool for writers`
+**Target Search Query**: `best ai tool for literature review`
 
 **Competition Score**: 0.57/1.00 *(Lower is better)*
 
-**The Angle**: This video will focus exclusively on hyper-specific, production-ready AI workflow suites rather than basic chatbots, showing actual output generation live on screen.
+**The Angle**: Instead of just reviewing a single tool superficially like the current competition, this video will demonstrate a complete, end-to-end multi-AI workflow that takes a researcher from zero to a fully-cited literature review in under 20 minutes.
 
-**Why we will win**: Current ranking videos rely on outdated user interfaces from 2024 and 2025 and stay too theoretical instead of showing live, unedited book-length generation. They also fail to address how these tools handle long-form structural continuity, which is the biggest pain point for modern authors.
+**Why we will win**: The current ranking videos are either outdated by several years or focus entirely on a single tool like Consensus, missing the modern multi-tool ecosystem. They also fail to show the actual copy-pasting, prompting, and verification process, leaving viewers confused about how to avoid hallucinations.
 
 **Suggested Outline**:
-  - Hook: Call out generic AI advice and immediately show a finished novel chapter generated in under 60 seconds (30s)
-  - The 2026 Landscape: Rapid-fire breakdown of why previous-gen tools like basic ChatGPT are obsolete for serious writers
-  - Deep Dive Workflow: Step-by-step demonstration of the top-performing AI writing suite, covering outlining, voice-matching, and scene expansion
-  - Live Critique & Reality Check: Honest breakdown of where the AI fails and how human intervention is required
-  - Closing CTA: Direct prompt to download the free workflow cheat sheet in the description (30s)
+  - Hook: Why 90% of researchers use AI for literature reviews the wrong way and how to do it safely in 30 seconds
+  - Step-by-step workflow: Setting up your research base in tool one, extracting insights in tool two, and drafting with strict citation in tool three
+  - Real world example: Live screen-recording of finding 5 peer-reviewed papers, extracting their methodologies, and writing a synthesized paragraph without hallucinations
+  - Closing CTA: Asking viewers to share their favorite tool in the comments and pointing them to the next recommended productivity workflow video
 
-**Tools to Demo**: Sudowrite, Claude 3.5 Sonnet (Projects Feature), NovelAI
+**Tools to Demo**: Consensus, Elicit, NotebookLM
 
 **Current Top Ranking Videos**:
-  - [The Only 6 AI Writing Tools Authors Need in 2026](https://youtu.be/Wgb0mOXPuYg) — 41,431 views, 139d old
-  - [The Best AI Tools for Writing Fiction in 2025](https://youtu.be/FdGqy6FFBr0) — 190,391 views, 678d old
-  - [📖 TOP 5 Best AI Tools for Writing Books in 2026 | Top 5 AI Tools for Authors](https://youtu.be/vASGrHxPERQ) — 4,480 views, 326d old
+  - [How To Write a Literature Review With AI (Without Getting Caught Lying)](https://youtu.be/O9TE-3V9m58) — 16,606 views, 182d old
+  - [Best AI tool for Literature Review 2025! All features of Consensus](https://youtu.be/qd_iQ4jAXjg) — 85,490 views, 801d old
+  - [How To Use AI To Write Your Literature Review FAST](https://youtu.be/-Q-SadePa_8) — 135,323 views, 983d old
+
+---
+
+## #3: How To Automate Cake In Palworld
+
+**Target Search Query**: `how to automate cake in palworld`
+
+**Competition Score**: 0.58/1.00 *(Lower is better)*
+
+**Current Top Ranking Videos**:
+  - [EASIEST Palworld Cake Farm Guide](https://youtu.be/UNkssGipn4s) — 30,674 views, 480d old
+  - [Palworld HOW TO MAKE UNLIMITED CAKES - Ultimate Guide - Best Pals for Farming Cakes](https://youtu.be/9cdTEnSrgGA) — 152,548 views, 1035d old
+  - [How To AUTOMATIC CAKE FARM in PALWORLD!!! Palworld Tips and Tricks](https://youtu.be/dRp9prQYTHI) — 74,055 views, 1045d old
+
+---
+
+## #4: Best Ai Tool For Story Writing
+
+**Target Search Query**: `best ai tool for story writing`
+
+**Competition Score**: 0.58/1.00 *(Lower is better)*
+
+**Current Top Ranking Videos**:
+  - [The Best AI Tools for Writing Fiction in 2025](https://youtu.be/FdGqy6FFBr0) — 190,654 views, 679d old
+  - [The Only 6 AI Writing Tools Authors Need in 2026](https://youtu.be/Wgb0mOXPuYg) — 41,742 views, 140d old
+  - [Best AI Tool to Write Fiction Books like a PRO](https://youtu.be/BvGJB_WnUK8) — 29,378 views, 380d old
+
+---
+
+## #5: How to Use AI for Home Interior Design (Free Step-by-Step)
+
+**Target Search Query**: `how to use ai for home interior design`
+
+**Competition Score**: 0.61/1.00 *(Lower is better)*
+
+**The Angle**: This video will provide a zero-budget, 2024-updated masterclass that takes a viewer's actual ugly room photo to a photorealistic redesign using only free, cutting-edge AI tools.
+
+**Why we will win**: The current ranking videos rely on outdated UIs from early 2023 generators that produce distorted results, and they lack a cohesive, end-to-end workflow from a real empty room to actionable furniture shopping lists. They are either too theoretical or focus on niche professional tools rather than accessible DIY solutions.
+
+**Suggested Outline**:
+  - 0:00 - Hook: Stop guessing your home decor—watch me transform this ugly room using free AI in 60 seconds.
+  - 1:00 - The 3-Step AI Interior Design Workflow: Upload, Prompt, and Refine (The secret to avoiding distorted furniture).
+  - 3:30 - Live Demo: Redesigning a real subscriber's chaotic living room using the top 2 current AI tools.
+  - 8:00 - Pro-Tips & Pitfalls: How to upscale your AI renders, match actual paint codes, and source real-world furniture.
+  - 11:00 - Closing CTA: Comment your room type below for a chance to be featured, and download my free AI prompt guide.
+
+**Tools to Demo**: Midjourney v6, Interior AI, RoomGPT
+
+**Current Top Ranking Videos**:
+  - [Trying NINE AI Interior Design Generators to Redesign my Living Room!](https://youtu.be/w640cu0T_jY) — 328,057 views, 898d old
+  - [How to Decorate Your Home Using AI (Step by Step Guide)](https://youtu.be/-GqV72Q86Jk) — 60,512 views, 183d old
+  - [BEST AI TOOLS Interior Designer MUST USE in 2026](https://youtu.be/M-1PRSwo3A4) — 79,642 views, 322d old
 
 ---
