@@ -1,107 +1,94 @@
-# Search Opportunity Report — 2026-12-07
+# Search Opportunity Report — 2026-12-08
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: Best AI Tool for Hackathons: Win in 24 Hours (2026)
+## #1: Chatgpt For Windows 11
 
-**Target Search Query**: `best ai tool for hackathon`
+**Target Search Query**: `chatgpt for windows 11`
 
-**Competition Score**: 0.54/1.00 *(Lower is better)*
+**Competition Score**: 0.44/1.00 *(Lower is better)*
 
-**The Angle**: Focus on hyper-speed prototyping workflows by pairing bolt.new and v0 to build working MVPs in minutes rather than just listing generic AI chatbots.
+**Current Top Ranking Videos**:
+  - [How to Install ChatGPT Work on Windows 11 (2026 Guide)](https://youtu.be/NVCc7q5-IX4) — 4,026 views, 140d old
+  - [How to Install ChatGPT / OpenAI on Windows 11 | Official Desktop App (2026)](https://youtu.be/p2qPWaAYNzU) — 1,196 views, 138d old
+  - [How to Install ChatGPT Official App on Windows 11](https://youtu.be/LhBGrQ4S74U) — 5,732 views, 723d old
 
-**Why we will win**: Existing videos are either outdated listicles from years ago or broad trend videos that do not show actual coding and deployment workflows. They fail to provide a practical, copy-paste strategy specifically tailored for the intense time constraints of a hackathon.
+---
+
+## #2: ChatGPT for Small Business Owners: 7 Exact Prompts That Save 10 Hours
+
+**Target Search Query**: `chatgpt for small business owners`
+
+**Competition Score**: 0.46/1.00 *(Lower is better)*
+
+**The Angle**: This video will beat the competition by skipping generic AI theory and providing copy-paste prompts specifically built for the latest ChatGPT interface and current small business workflows.
+
+**Why we will win**: Current ranking videos use outdated ChatGPT UI interfaces and rely on overly theoretical use cases that require complex prompt engineering. They fail to show plug-and-play prompts that a busy owner can copy, paste, and profit from in under two minutes.
 
 **Suggested Outline**:
-  - Hook: Show a winning hackathon project built in under an hour and address the search intent directly.
-  - Section 2: The 24-Hour Hackathon Stack workflow—how to use AI for rapid ideation, UI generation, and instant deployment.
-  - Section 3: Real world example: Live-coding a micro-SaaS feature from scratch using the best AI coding assistant on screen.
-  - Section 4: Closing CTA: Tell viewers to subscribe for more AI productivity hacks and link the prompt templates in the description (30s).
+  - Hook: Acknowledge the overwhelm of running a business and prove why ChatGPT is the ultimate free employee, addressing the search intent immediately in 30 seconds.
+  - Step-by-Step Workflow: Demo 4 immediate operational use cases covering customer service replies, social media batching, invoice follow-ups, and product description writing.
+  - Real-World Example: Build a complete weekly marketing email campaign live on screen using a single custom GPT, showing the exact before-and-after time savings.
+  - Closing CTA: Instruct viewers to download the free prompt cheat sheet in the description and subscribe for weekly business AI updates in 30 seconds.
 
-**Tools to Demo**: bolt.new, v0 by Vercel, Cursor
+**Tools to Demo**: ChatGPT Plus, Custom GPTs, Notion AI
 
 **Current Top Ranking Videos**:
-  - [The 10 Best AI Tools for Hackathon Champions](https://youtu.be/gCohLv081GQ) — 1,056 views, 438d old
-  - [The Only AI Tools You Need In 2026 (15-Minute Guide)](https://youtu.be/OAUF574I7Gk) — 113,667 views, 103d old
-  - [5 AI tools to win Hackathons!  #ai #tech #generativeai](https://youtu.be/eQoe7Tqd7ZY) — 24,515 views, 1035d old
+  - [How to Use ChatGPT for Small Business: 7 Practical Tasks (Step-by-Step)](https://youtu.be/7CcJdvzg6nM) — 476 views, 63d old
+  - [ChatGPT for Small Business Owners: 7 Real Use Cases](https://youtu.be/aCs-a-oTRMI) — 2,872 views, 155d old
+  - [7 Must-Know ChatGPT Tips for Small Business Owners](https://youtu.be/sfTpzUNlvdo) — 23,050 views, 1366d old
 
 ---
 
-## #2: Best AI Tool for Literature Review (2025 Workflow)
+## #3: Chatgpt For Hr Professionals
 
-**Target Search Query**: `best ai tool for literature review`
+**Target Search Query**: `chatgpt for hr professionals`
 
-**Competition Score**: 0.57/1.00 *(Lower is better)*
+**Competition Score**: 0.47/1.00 *(Lower is better)*
 
-**The Angle**: Instead of just reviewing a single tool superficially like the current competition, this video will demonstrate a complete, end-to-end multi-AI workflow that takes a researcher from zero to a fully-cited literature review in under 20 minutes.
+**Current Top Ranking Videos**:
+  - [ChatGPT for Human Resources - Cool Things HR Pros Can Do With ChatGPT](https://youtu.be/MtQHEaUxFIk) — 21,126 views, 1385d old
+  - [How ChatGPT Can Be Used In Human Resources (HR)](https://youtu.be/LBVAB8V1cdo) — 720 views, 1303d old
+  - [How HR Teams can use ChatGPT? - Things you can do with ChatGPT](https://youtu.be/8l8fpR7xMEQ) — 9,556 views, 1315d old
 
-**Why we will win**: The current ranking videos are either outdated by several years or focus entirely on a single tool like Consensus, missing the modern multi-tool ecosystem. They also fail to show the actual copy-pasting, prompting, and verification process, leaving viewers confused about how to avoid hallucinations.
+---
+
+## #4: Chatgpt For Fantasy Football
+
+**Target Search Query**: `chatgpt for fantasy football`
+
+**Competition Score**: 0.53/1.00 *(Lower is better)*
+
+**Current Top Ranking Videos**:
+  - [How To Use ChatGPT For Fantasy Football [2026 Full Guide]](https://youtu.be/wgf1gzVjrjg) — 3,050 views, 200d old
+  - [Use ChatGPT to Draft a Better Fantasy Football Team](https://youtu.be/n1TAEitETAw) — 2,422 views, 118d old
+  - [How to Use ChatGPT for Fantasy Football - Easy Guide 2026](https://youtu.be/f9PZz4Vz-5k) — 567 views, 256d old
+
+---
+
+## #5: How To Automate HubSpot (Fast AI Setup)
+
+**Target Search Query**: `how to automate hubspot`
+
+**Competition Score**: 0.55/1.00 *(Lower is better)*
+
+**The Angle**: By integrating modern AI tools with HubSpot workflows, this video bypasses tedious manual setup to build a fully automated lead-nurturing machine in under 10 minutes.
+
+**Why we will win**: The current ranking videos rely on outdated HubSpot UI and focus entirely on manual, time-consuming configurations. They completely ignore how modern AI can instantly write email sequences and build triggers inside HubSpot.
 
 **Suggested Outline**:
-  - Hook: Why 90% of researchers use AI for literature reviews the wrong way and how to do it safely in 30 seconds
-  - Step-by-step workflow: Setting up your research base in tool one, extracting insights in tool two, and drafting with strict citation in tool three
-  - Real world example: Live screen-recording of finding 5 peer-reviewed papers, extracting their methodologies, and writing a synthesized paragraph without hallucinations
-  - Closing CTA: Asking viewers to share their favorite tool in the comments and pointing them to the next recommended productivity workflow video
+  - Hook + address the search intent by showing the final automated CRM result in 30 seconds
+  - Step-by-step workflow setup using the updated HubSpot interface and AI-generated triggers
+  - Real-world example demonstrating an automated lead-scoring and personalized email sequence
+  - Closing CTA directing viewers to download the workflow template and subscribe
 
-**Tools to Demo**: Consensus, Elicit, NotebookLM
-
-**Current Top Ranking Videos**:
-  - [How To Write a Literature Review With AI (Without Getting Caught Lying)](https://youtu.be/O9TE-3V9m58) — 16,606 views, 182d old
-  - [Best AI tool for Literature Review 2025! All features of Consensus](https://youtu.be/qd_iQ4jAXjg) — 85,490 views, 801d old
-  - [How To Use AI To Write Your Literature Review FAST](https://youtu.be/-Q-SadePa_8) — 135,323 views, 983d old
-
----
-
-## #3: How To Automate Cake In Palworld
-
-**Target Search Query**: `how to automate cake in palworld`
-
-**Competition Score**: 0.58/1.00 *(Lower is better)*
+**Tools to Demo**: HubSpot Workflows, ChatGPT, Zapier
 
 **Current Top Ranking Videos**:
-  - [EASIEST Palworld Cake Farm Guide](https://youtu.be/UNkssGipn4s) — 30,674 views, 480d old
-  - [Palworld HOW TO MAKE UNLIMITED CAKES - Ultimate Guide - Best Pals for Farming Cakes](https://youtu.be/9cdTEnSrgGA) — 152,548 views, 1035d old
-  - [How To AUTOMATIC CAKE FARM in PALWORLD!!! Palworld Tips and Tricks](https://youtu.be/dRp9prQYTHI) — 74,055 views, 1045d old
-
----
-
-## #4: Best Ai Tool For Story Writing
-
-**Target Search Query**: `best ai tool for story writing`
-
-**Competition Score**: 0.58/1.00 *(Lower is better)*
-
-**Current Top Ranking Videos**:
-  - [The Best AI Tools for Writing Fiction in 2025](https://youtu.be/FdGqy6FFBr0) — 190,654 views, 679d old
-  - [The Only 6 AI Writing Tools Authors Need in 2026](https://youtu.be/Wgb0mOXPuYg) — 41,742 views, 140d old
-  - [Best AI Tool to Write Fiction Books like a PRO](https://youtu.be/BvGJB_WnUK8) — 29,378 views, 380d old
-
----
-
-## #5: How to Use AI for Home Interior Design (Free Step-by-Step)
-
-**Target Search Query**: `how to use ai for home interior design`
-
-**Competition Score**: 0.61/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a zero-budget, 2024-updated masterclass that takes a viewer's actual ugly room photo to a photorealistic redesign using only free, cutting-edge AI tools.
-
-**Why we will win**: The current ranking videos rely on outdated UIs from early 2023 generators that produce distorted results, and they lack a cohesive, end-to-end workflow from a real empty room to actionable furniture shopping lists. They are either too theoretical or focus on niche professional tools rather than accessible DIY solutions.
-
-**Suggested Outline**:
-  - 0:00 - Hook: Stop guessing your home decor—watch me transform this ugly room using free AI in 60 seconds.
-  - 1:00 - The 3-Step AI Interior Design Workflow: Upload, Prompt, and Refine (The secret to avoiding distorted furniture).
-  - 3:30 - Live Demo: Redesigning a real subscriber's chaotic living room using the top 2 current AI tools.
-  - 8:00 - Pro-Tips & Pitfalls: How to upscale your AI renders, match actual paint codes, and source real-world furniture.
-  - 11:00 - Closing CTA: Comment your room type below for a chance to be featured, and download my free AI prompt guide.
-
-**Tools to Demo**: Midjourney v6, Interior AI, RoomGPT
-
-**Current Top Ranking Videos**:
-  - [Trying NINE AI Interior Design Generators to Redesign my Living Room!](https://youtu.be/w640cu0T_jY) — 328,057 views, 898d old
-  - [How to Decorate Your Home Using AI (Step by Step Guide)](https://youtu.be/-GqV72Q86Jk) — 60,512 views, 183d old
-  - [BEST AI TOOLS Interior Designer MUST USE in 2026](https://youtu.be/M-1PRSwo3A4) — 79,642 views, 322d old
+  - [Create your first HubSpot workflow: HubSpot automation workflow tutorial for beginners](https://youtu.be/dKSO4DTuYeY) — 28,311 views, 382d old
+  - [HubSpot Workflows: The COMPLETE Guide (2024)](https://youtu.be/JuE9HWY8gTg) — 88,330 views, 984d old
+  - [HubSpot Automation Tutorial | Workflows & Sequences Explained](https://youtu.be/FzvSpjDeSOw) — 24,350 views, 407d old
 
 ---
