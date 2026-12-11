@@ -1,132 +1,132 @@
-# Search Opportunity Report — 2026-12-10
+# Search Opportunity Report — 2026-12-11
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: ChatGPT for Home Interior Design: The Ultimate 2026 Workflow
+## #1: How to Automate Astroneer: The Ultimate Efficiency Guide (2024)
 
-**Target Search Query**: `chatgpt for home interior design`
+**Target Search Query**: `how to automate astroneer`
 
 **Competition Score**: 0.53/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a live, hyper-practical screen recording of transforming a real, empty room using the absolute newest ChatGPT vision and DALL-E features, beating theoretical guides with actionable results.
+**The Angle**: By combining modern base layout logic with streamlined automation loops, this video delivers the definitive, up-to-date masterclass that makes Astroneer automation instantly simple for beginners and pros alike.
 
-**Why we will win**: Current ranking videos rely on outdated ChatGPT UI and rely too heavily on generic prompt theory instead of showing actual spatial transformations. They also fail to demonstrate how to accurately export and measure designs for real-world application.
+**Why we will win**: Current ranking videos rely on outdated game UI and overly theoretical setups that confuse viewers rather than solving their automation problems. They also suffer from poor pacing, low-quality audio, and lack a clear step-by-step visual workflow for modern patches.
 
 **Suggested Outline**:
-  - Hook: Show a stunning before-and-after room transformation in 10 seconds and state exactly how ChatGPT can design your home for free (30s)
-  - Step 1: Uploading room photos and using exact spatial prompting techniques for accurate dimensions
-  - Step 2: Generating and refining interior aesthetics using advanced multi-modal chat features
-  - Step 3: Creating a complete shopping and furniture layout list directly from the AI render
-  - Closing CTA: Ask viewers to comment their room type for a custom prompt in the replies and direct them to subscribe for more AI productivity workflows (30s)
+  - Hook + address the search intent by showing the final fully-automated base in 30 seconds (30s)
+  - Core mechanics: Breaking down auto-arms, repeaters, and resource canisters simply
+  - Step-by-step workflow: Building the Trade Platform and smelting automation loop without clutter
+  - Real world example: Setting up a zero-touch scrap-to-nanocarbon alloy factory
+  - Closing CTA encouraging viewers to subscribe and comment their biggest Astroneer automation struggle (30s)
 
-**Tools to Demo**: ChatGPT (GPT-4o with Advanced Voice & Vision), Midjourney or DALL-E 3 (for high-res rendering extensions), Pinterest (for mood board prompt extraction)
+**Tools to Demo**: Astroneer (In-game Automation UI), OBS Studio for clean screen-recording, DaVinci Resolve for zoomed-in UI callouts
 
 **Current Top Ranking Videos**:
-  - [How to Use ChatGPT for Interior Design - Easy Guide 2026](https://youtu.be/wklire98H8E) — 6,408 views, 253d old
-  - [How To Use ChatGPT For Interior Design [2026 Full Guide]](https://youtu.be/pmAyRpzeZyI) — 2,812 views, 200d old
-  - [New ChatGPT features every interior designer should know! (2025 updates)](https://youtu.be/TDoYBhGVevk) — 52,017 views, 531d old
+  - [Automation Basics - Astroneer Academy 303](https://youtu.be/szfJsAzUqA8) — 60,998 views, 393d old
+  - [Here's How to Automate Your Trade Platform in Astroneer!](https://youtu.be/sdHLb-JtJ0M) — 22,657 views, 1219d old
+  - [Automate Your Base in Just 3 Steps! SO EASY!](https://youtu.be/TGZ8cIhyjw4) — 17,296 views, 904d old
 
 ---
 
-## #2: How to Use AI for Tattoo Design (The Complete 2024 Guide)
+## #2: ChatGPT for UPSC Preparation: The Ultimate AIR-1 Workflow
 
-**Target Search Query**: `how to use ai for tattoo design`
+**Target Search Query**: `chatgpt for upsc preparation`
 
-**Competition Score**: 0.54/1.00 *(Lower is better)*
+**Competition Score**: 0.53/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a masterclass in combining Midjourney's image generation with ChatGPT's prompting to create exact, tattoo-ready stencil designs that real artists can work with.
+**The Angle**: Unlike outdated overview videos, this tutorial delivers live, copy-pasteable GPT-4 custom prompts specifically engineered to summarize heavy bureaucratic reports and draft Mains answers meeting strict UPSC word counts.
 
-**Why we will win**: The current competition relies on outdated interfaces and theoretical concepts without showing a direct, step-by-step workflow from text prompt to final stencil. They also fail to bridge the gap between what AI generates and what a professional tattoo artist actually needs to execute the piece.
+**Why we will win**: Current ranking videos rely on generic theoretical advice and outdated ChatGPT UI without showing actual prompt engineering for GS papers. They fail to address how to avoid AI hallucinations when studying sensitive Indian polity and economy topics.
 
 **Suggested Outline**:
-  - Hook: Show 3 mind-blowing AI tattoos, reveal the exact prompts used, and prove how anyone can design their own ink in under 5 minutes.
-  - Step-by-step workflow: Demonstrate how to use ChatGPT to brainstorm conceptual details and Midjourney/DALL-E 3 to render clean, high-contrast stencil art.
-  - Real world example: Take a viewer request from scratch, refine the design for skin readability, and show how to prep it for your tattoo artist.
-  - Closing CTA: Ask viewers to drop their dream tattoo idea in the comments for a chance to have it AI-designed, and subscribe for more productivity workflows.
+  - Hook: Expose why 90% of aspirants use ChatGPT wrong for UPSC, leading to generic answers, and preview the exact AIR-1 workflow.
+  - Step-by-step workflow: Screen-share how to feed the UPSC syllabus and standard source texts (like Yojana or Economic Survey) into custom GPTs for targeted output.
+  - Real world example: Live demonstration of converting a dense PIB press release into a structured 250-word Mains GS Paper-2 answer with pros, cons, and way forward.
+  - Closing CTA: Direct viewers to download the free custom prompt template in the description and subscribe for weekly AI-powered study hacks.
 
-**Tools to Demo**: Midjourney v6, ChatGPT Plus, Adobe Photoshop (for quick cleanup)
+**Tools to Demo**: ChatGPT Plus (Custom GPTs / GPT-4o), Perplexity AI for fact-checking UPSC current affairs, Notion AI for organizing generated UPSC notes
 
 **Current Top Ranking Videos**:
-  - [Using Ai to Create Tattoos](https://youtu.be/fsu_Xhh_3-4) — 60,318 views, 708d old
-  - [How To Use ChatGPT For Tattoo Design [2026 Full Guide]](https://youtu.be/0I4ApkXz2rg) — 1,951 views, 188d old
-  - [Tattoo Artists DEFEND Using A.I For Tattoo Designs...](https://youtu.be/zKsm8feqVZY) — 56,364 views, 659d old
+  - [10 AI Prompts Every UPSC Aspirant MUST Know | ChatGPT for UPSC Preparation | Chethan N](https://youtu.be/rxdo8JUqMxQ) — 25,245 views, 74d old
+  - [How To Boost Your UPSC Preparation With ChatGPT | Smart Study Technique | Gaurav Kaushal](https://youtu.be/5JfdThZ34pU) — 66,733 views, 1196d old
+  - [How to Use ChatGPT the Right Way for UPSC Preparation (AIR 52 Strategy)](https://youtu.be/6MDvJYWVbdY) — 23,581 views, 221d old
 
 ---
 
-## #3: ChatGPT for Job Hunting: The 2025 Workflow That Actually Gets Interviews
+## #3: The Best AI Tool For Marketing in 2026 (No Fluff)
 
-**Target Search Query**: `chatgpt for job hunting`
+**Target Search Query**: `best ai tool for marketing`
 
-**Competition Score**: 0.56/1.00 *(Lower is better)*
+**Competition Score**: 0.57/1.00 *(Lower is better)*
 
-**The Angle**: Unlike outdated prompt lists and generic advice, this video demonstrates a hyper-personalized, end-to-end AI workflow that automates tailoring resumes, writing cold outreach, and practicing interview questions in minutes.
+**The Angle**: This video will cut through the hype by delivering a live, hands-on workflow of a single all-in-one AI marketing agent generating a complete campaign in under 10 minutes.
 
-**Why we will win**: Existing videos rely on basic, superficial prompts that sound robotic to recruiters and fail to integrate modern AI features like custom GPTs or live voice mode. They also focus only on resumes while ignoring the entire multi-step job hunting pipeline.
+**Why we will win**: Current ranking videos rely on outdated listicles that merely scratch the surface of generic tools without showing real execution. They also fail to demonstrate how these tools integrate into an actual daily marketing workflow.
 
 **Suggested Outline**:
-  - Hook + Address Search Intent: Call out why basic ChatGPT prompts get resumes rejected by ATS, and promise an end-to-end modern job hunting system in under 10 minutes.
-  - Step-by-Step Workflow: Build a Custom GPT specifically trained on the user's master resume and the target job description to generate ultra-personalized application materials.
-  - Real World Example: Live screen-record taking a real, messy resume and a top-tier tech job posting, then using AI to generate a hyper-targeted resume bullet, cover letter, and LinkedIn networking message.
-  - Closing CTA: Tell viewers to download the exact prompt template in the description and prompt them to subscribe for more high-leverage AI productivity hacks.
+  - Hook + address the search intent (30s)
+  - Exposing why standard AI prompts fail for marketing and introducing the ultimate tool
+  - Step-by-step screen share: Building a high-converting campaign from scratch
+  - Real world example: Analyzing live ROI, speed, and cost savings vs human effort
+  - Closing CTA: Where to download the exact prompt templates used in this video (30s)
 
-**Tools to Demo**: ChatGPT Plus (Custom GPTs / Canvas), LinkedIn, Jobscan or Teal (for ATS matching)
+**Tools to Demo**: HubSpot Breeze, Jasper AI, Make.com AI Agents
 
 **Current Top Ranking Videos**:
-  - [How to Find Your Dream Job Using ChatGPT](https://youtu.be/jqruk2Iu5ds) — 32,959 views, 171d old
-  - [I Tested 50 ChatGPT Resume Prompts - These 5 Actually Work](https://youtu.be/lvrqyOKavts) — 36,224 views, 114d old
-  - [Top 5 ChatGPT Prompts for Job Seekers!](https://youtu.be/2uN8PTXMY5c) — 134,310 views, 996d old
+  - [The BEST AI Marketing Tools for Beginners (2026)](https://youtu.be/NNq22MK6lxE) — 6,351 views, 77d old
+  - [Our Top 5 AI Tools for Marketing in 2026 (AI Marketing Essentials)](https://youtu.be/OITqlgDee0Y) — 27,224 views, 339d old
+  - [7 AI Agents That Replace Entire Marketing Teams And Save You Thousands](https://youtu.be/Sjc7rcblJY4) — 29,678 views, 450d old
 
 ---
 
-## #4: How to Use AI for Small Business (Zero Fluff, 2024 Workflow)
+## #4: The Best AI Tool for Novel Writing in 2026 (Zero Generic Fluff)
 
-**Target Search Query**: `how to use ai for small business`
+**Target Search Query**: `best ai tool for novel writing`
 
 **Competition Score**: 0.58/1.00 *(Lower is better)*
 
-**The Angle**: This video bypasses generic tool lists to provide a plug-and-play, day-to-day operational workflow that saves a solo founder 10+ hours a week immediately.
+**The Angle**: By focusing on a single, end-to-end workflow using the absolute newest model features rather than listing dozens of disconnected tools, this video provides a definitive, actionable blueprint for novelists.
 
-**Why we will win**: Existing videos are either too theoretical, listing out dozens of overwhelming tools, or they are outdated with old AI interfaces. They fail to show an actual day-to-day workflow connecting marketing, operations, and customer service into one cohesive system.
+**Why we will win**: Current top videos merely list a dozen bloated tools with generic overviews and outdated user interfaces. They fail to show a practical, start-to-finish prompting pipeline that actually maintains a consistent book-length voice.
 
 **Suggested Outline**:
-  - Hook + Address the search intent: Skip the hype, here is the exact 3-step AI system making small businesses actual money this week (30s)
-  - The Marketing Engine: How to automate social media content, email newsletters, and ad copy in under 15 minutes a day
-  - The Operations & Finance System: Using AI for invoice processing, contract reviews, and automated client onboarding
-  - Real-World Case Study: Watch me set this up live for a local service business from scratch
-  - Closing CTA: Grab the free prompt template link in the description and subscribe for more zero-fluff AI workflows (30s)
+  - Hook: Expose why 90% of AI writing tools ruin pacing and introduce the single reigning champion for 2026 (30s)
+  - Step-by-step workflow: Screen-record setting up plot bibles, beat sheets, and maintaining long-form narrative memory
+  - Real world example: Live generation of a complex chapter scene focusing on show-don't-tell dialogue and emotional depth
+  - Closing CTA: Direct viewers to download the exact prompt template used in the video and subscribe for more AI author strategies (30s)
 
-**Tools to Demo**: ChatGPT, Make.com, Perplexity AI
+**Tools to Demo**: Sudowrite, Claude 3.5 Sonnet, NovelCrafter
 
 **Current Top Ranking Videos**:
-  - [AI Tools for Small Business - 7 Ways Small Business Can Use AI Today](https://youtu.be/-y4swMaeJeI) — 266,531 views, 989d old
-  - [The AI Tools Every Small Business Should Use in 2026](https://youtu.be/_KJxVugQzA0) — 24,711 views, 158d old
-  - [AI for Business: 9 Ways Small Businesses Can Use AI Tools Today](https://youtu.be/-Gjw1ZfMc1g) — 5,352 views, 377d old
+  - [The Only 6 AI Writing Tools Authors Need in 2026](https://youtu.be/Wgb0mOXPuYg) — 42,864 views, 144d old
+  - [The Best AI Tools for Writing Fiction in 2025](https://youtu.be/FdGqy6FFBr0) — 191,622 views, 683d old
+  - [Best AI Tool to Write Fiction Books like a PRO](https://youtu.be/BvGJB_WnUK8) — 29,546 views, 384d old
 
 ---
 
-## #5: How to Automate Occultism (The Ultimate Efficiency Guide)
+## #5: How to Automate Unstable Portal Fluid (All The Mods 10)
 
-**Target Search Query**: `how to automate occultism`
+**Target Search Query**: `how to automate unstable portal fluid`
 
 **Competition Score**: 0.58/1.00 *(Lower is better)*
 
-**The Angle**: By bridging modern AI workflow automation with niche ritual logistics, this video turns complex arcane setups into a streamlined, one-click system that outperforms clumsy gaming mods.
+**The Angle**: This video provides a fast, foolproof, and completely lag-free automated setup for Unstable Portal Fluid in ATM10, cutting out the outdated trial-and-error fluff found in legacy tutorials.
 
-**Why we will win**: Current top videos are bogged down by confusing Minecraft modpack tutorials or overly dense, outdated setups that take hours to implement. They fail to provide a clean, modern productivity-focused workflow for actually executing the process efficiently.
+**Why we will win**: Existing videos are buried deep inside massive 40-minute let's play episodes, forcing viewers to scrub through irrelevant gameplay. Furthermore, they rely on older Industrial Foregoing configurations that frequently cause server lag and fluid loss in the current ATM10 patch.
 
 **Suggested Outline**:
-  - Hook + Address the Search Intent: Why doing occultism manually is a massive waste of time and how automation changes everything (30s)
-  - Step-by-step workflow: Mapping out your ritual inputs, triggers, and AI-assisted task delegation
-  - Real world example: Live screen-record of setting up an automated invocation pipeline from scratch
-  - Closing CTA: Ask viewers to drop their favorite bottleneck in the comments and subscribe for more unconventional automation guides (30s)
+  - Hook: Show the fully automated system pumping thousands of fluid buckets seamlessly, then directly answer the search query in under 30 seconds.
+  - Step-by-step workflow: Break down the exact block placement, required pipes, and Industrial Foregoing configuration needed for zero-loss unstable fluid transfer.
+  - Real world example: Demonstrate how to integrate the setup into a mid-game power grid and storage network without crashing your server.
+  - Closing CTA: Summarize the build, provide a quick tip on avoiding fluid explosions, and ask viewers to subscribe for more ATM10 automation guides in 30 seconds.
 
-**Tools to Demo**: Make.com, Notion AI, Python Automation Scripts
+**Tools to Demo**: Industrial Foregoing, All The Mods 10 Modpack, Just Enough Items (JEI)
 
 **Current Top Ranking Videos**:
-  - [Automating Occultism & Eldritch Miners – Advanced Setup Guide (Part 2)](https://youtu.be/Dq8kTp8xbkQ) — 67,344 views, 304d old
-  - [Automated Occultism Ritual | All The Mods 10 To The Sky Ep 24](https://youtu.be/VhDFaAXVyis) — 996 views, 393d old
-  - [Occultism Made EASY - Complete Beginner Guide with Tips & Tricks (Part 1)](https://youtu.be/abqvATrA6nk) — 140,204 views, 328d old
+  - [ATM10 EP75 Portal Fluid Automation](https://youtu.be/wgHWB36y4Sg) — 21,486 views, 644d old
+  - [Industrial Foregoing - Complete Guide in All The Mods 10](https://youtu.be/d4XVnLaHgrc) — 266,239 views, 529d old
+  - [LetsPlay S14E76 Portal Fluid Automation](https://youtu.be/u0Bge3vCrV8) — 12,277 views, 742d old
 
 ---
