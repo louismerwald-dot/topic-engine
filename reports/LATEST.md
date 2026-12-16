@@ -1,130 +1,107 @@
-# Search Opportunity Report — 2026-12-14
+# Search Opportunity Report — 2026-12-16
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: How to Automate Govee Lights (The Ultimate 2024 Guide)
+## #1: Kkta6Cq8Hyk Best Ai Tools For Digital Marketing
 
-**Target Search Query**: `how to automate govee lights`
+**Target Search Query**: `kkta6cq8hyk best ai tools for digital marketing`
 
-**Competition Score**: 0.52/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a crystal-clear, up-to-date, step-by-step walkthrough of the modern Govee app interface combined with smart assistant triggers to make automation dead simple.
-
-**Why we will win**: The current ranking videos rely on outdated Govee app user interfaces from over two years ago and lack structured, easy-to-follow visual pacing. They also fail to integrate advanced smart home routines like voice triggers and sunrise simulations.
-
-**Suggested Outline**:
-  - Hook viewers by showing stunning automated lighting effects and immediately promising a 5-minute setup for their Govee lights (30s)
-  - Step-by-step walkthrough of the latest Govee app UI: creating timers, schedules, and basic Auto-Run automations
-  - Real-world example integrating Govee with smart home routines, motion sensors, and AI voice assistants for ultimate productivity
-  - Closing CTA encouraging viewers to subscribe for more smart home and productivity hacks (30s)
-
-**Tools to Demo**: Govee Home App, Google Home / Amazon Alexa, Apple HomeKit
+**Competition Score**: 0.49/1.00 *(Lower is better)*
 
 **Current Top Ranking Videos**:
-  - [GOVEE APP - Auto Run How to set up your #govee automation schedule #goveelights](https://youtu.be/vUaPslbQhic) — 55,146 views, 706d old
-  - [Govee App Update-Automation & Grouping 3/26/25](https://youtu.be/1Zq6f7_GlHc) — 26,879 views, 628d old
-  - [How To Automate My Govee LED Strip Lights (SIMPLE & Easy Guide!)](https://youtu.be/ANRyIrRo8E4) — 5,564 views, 860d old
+  - [Best AI Tools for Digital Marketing](https://youtu.be/KKTa6cq8hYk) — 50 views, 116d old
+  - [Top AI Tools for Digital Marketing in 2026 | Every Marketer Should Know | Intellipaat](https://youtu.be/QY4PmgK7l9E) — 7,219 views, 130d old
+  - [Top 10 AI Marketing Tools in 2025 to Boost ROI & Automation | KwikTips #QuickTips](https://youtu.be/wI3zY4s4S4E) — 523 views, 530d old
 
 ---
 
-## #2: How to Automate Quartz in Create Mod (Fast & Compact)
+## #2: How to Automatically Keep Voice Messages on iPhone (New iOS)
 
-**Target Search Query**: `how to automate quartz in create`
+**Target Search Query**: `how to automatically keep voice messages on iphone`
 
-**Competition Score**: 0.54/1.00 *(Lower is better)*
+**Competition Score**: 0.49/1.00 *(Lower is better)*
 
-**The Angle**: Provide a modern, ultra-compact, and visually clear quartz automation build that addresses the latest Create mod updates while keeping the tutorial concise and easy to replicate.
+**The Angle**: This video will provide a lightning-fast, modern iOS walkthrough that skips the fluff and instantly solves the frustration of disappearing audio messages.
 
-**Why we will win**: The existing videos are outdated, relying on older Create mod versions with clunky UI and inefficient piping layouts. They also fail to provide clear materials lists or top-down cinematic angles, making the builds frustrating to copy accurately.
+**Why we will win**: The existing videos are years out of date, featuring clunky old iOS interfaces and wasting the viewer's time with lengthy intros. They also fail to mention the crucial difference between manually saving versus setting up the automatic expiration toggle in settings.
 
 **Suggested Outline**:
-  - Hook + Address the search intent by showing the final high-speed quartz farm in action (30s)
-  - Step-by-step workflow covering the necessary components, mechanical power setup, and stress calculations
-  - Real-world example demonstrating continuous generation, storage routing, and fail-safes for clogs
-  - Closing CTA encouraging viewers to subscribe for more efficient Create mod automation guides (30s)
+  - Hook viewers by showing a disappearing voice message and immediately proving how to fix it in under 30 seconds.
+  - Step-by-step workflow: Navigate to iPhone Settings, tap Messages, scroll to Audio Messages, and change 'Expire' from 2 Minutes to 'Never'.
+  - Real-world example: Demonstrate sending and receiving an audio message to show that it stays permanently saved without eating up phone storage.
+  - Closing CTA: Remind viewers to subscribe for more quick productivity hacks and ask them what iOS feature they want solved next.
 
-**Tools to Demo**: Create Mod (Minecraft 1.20+), JEI (Just Enough Items) for material referencing, Schematicannon for easy blueprint placement preview
+**Tools to Demo**: iPhone Settings App, Apple Messages App, iOS Storage Management
 
 **Current Top Ranking Videos**:
-  - [[Create Mod] How To Automate Quartz, Iron & Gold](https://youtu.be/Evv26rv5AdU) — 34,215 views, 1435d old
-  - [Extremely Compact Create Mod Quartz Generator!](https://youtu.be/G8DMOUKwnSg) — 41,836 views, 569d old
-  - [FAST and COMPACT Nether Quartz Farm - Produces Gold Too! | Create Mod Tutorial](https://youtu.be/AQEBskA2QuA) — 43,315 views, 381d old
+  - [Never lose an audio message again. (iPhone trick)](https://youtu.be/8t1ibpJLo1U) — 30,143 views, 1286d old
+  - [How to Automatically Keep Audio Message on iPhone](https://youtu.be/juyYb7x7_JE) — 709 views, 769d old
+  - [How To Save Audio Message On iPhone](https://youtu.be/hKbdjzIFchI) — 19,314 views, 1198d old
 
 ---
 
-## #3: The Best AI Tool for Engineering Students in 2026
+## #3: How to Use AI for Sports Betting (Step-by-Step Guide)
 
-**Target Search Query**: `best ai tool for engineering students`
+**Target Search Query**: `how to use ai for sports betting`
 
-**Competition Score**: 0.56/1.00 *(Lower is better)*
+**Competition Score**: 0.53/1.00 *(Lower is better)*
 
-**The Angle**: This video will focus on a live, end-to-end homework-solving workflow using advanced multimodal AI rather than just listing generic tools.
+**The Angle**: This video will provide a transparent, actionable blueprint showing the exact prompts and data analysis steps to build a functional AI betting model, rather than just teasing unverified results.
 
-**Why we will win**: Current ranking videos rely on outdated UI walk-throughs and superficial lists without showing how to solve actual complex, multi-variable engineering math problems. They also fail to demonstrate real-time graph rendering and error-checking capabilities.
+**Why we will win**: Current ranking videos rely heavily on clickbait narratives or overly generic theory without showing the actual prompts and data used. They fail to give viewers a repeatable, transparent workflow they can try themselves.
 
 **Suggested Outline**:
-  - Hook: Instantly solve a brutal thermodynamics or calculus problem in under 10 seconds to prove the value.
-  - Step-by-step workflow: Uploading a complex blueprint or PDF schematic and prompting the AI for structural analysis.
-  - Real world example: Debugging a failed circuit design and optimizing MATLAB code live on screen.
-  - Closing CTA: Directing viewers to grab the free engineering prompt cheat sheet in the description.
+  - Hook + address the search intent by showing live AI data analysis (30s)
+  - Step-by-step workflow: how to feed historical stats and odds into the AI
+  - Real world example: running a live game through the AI model and evaluating the output
+  - Closing CTA: warning about risk management and asking viewers their thoughts on AI predictions (30s)
 
-**Tools to Demo**: ChatGPT Plus, Wolfram Alpha AI, Claude 3.5 Sonnet
+**Tools to Demo**: ChatGPT Plus, Perplexity AI, OddsJam
 
 **Current Top Ranking Videos**:
-  - [The Best AI Tools for Engineering Students (2026)](https://youtu.be/dMYLAVwi6Ng) — 36,694 views, 288d old
-  - [The Ultimate AI Tool for Engineering Students (Guide)](https://youtu.be/GZB2h5Te8ko) — 10,130 views, 225d old
-  - [🛠️ TOP 5 Best AI Tools for Engineering Students 2026 | How to Use the Artificial Intelligence](https://youtu.be/NEM-6F9sZTQ) — 3,295 views, 351d old
+  - [I Used Ai for Sports Betting and the Results Will Shock You](https://youtu.be/1Jr8Y5OYrCE) — 30,743 views, 267d old
+  - [Day 17: Turning $100 into $1000 using a AI sports betting bot #bettingtips #aibetting #sportsbetting](https://youtu.be/Lb-e9O-8wpQ) — 4,681 views, 790d old
+  - [Can AI Beat the Sportsbooks?](https://youtu.be/6BOj2glPl6o) — 69,052 views, 278d old
 
 ---
 
-## #4: How To Automate Volume in Ableton (The Fast Way)
+## #4: The Best AI Tool for Video Scripts (Tested & Ranked for 2026)
 
-**Target Search Query**: `how to automate volume in ableton`
+**Target Search Query**: `best ai tool for video script`
 
-**Competition Score**: 0.58/1.00 *(Lower is better)*
+**Competition Score**: 0.57/1.00 *(Lower is better)*
 
-**The Angle**: This video will demonstrate a lightning-fast, modern workflow using utility plugins and smart AI-assisted gain staging to automate volume without cluttering your arrangement view.
+**The Angle**: Instead of relying on generic ChatGPT prompts, this video reveals a specialized, hyper-current AI workflow that writes human-sounding YouTube scripts in under 5 minutes.
 
-**Why we will win**: Current ranking videos use outdated Ableton 10/11 UI and focus on tedious, manual breakpoint drawing that wastes time. They also fail to address modern mixing workflows that utilize gain staging and utility plugins for cleaner automation.
+**Why we will win**: Current ranking videos rely on outdated user interfaces and generic prompting guides that still require hours of manual rewriting. They fail to test the newest dedicated scriptwriting agents that handle pacing and retention hooks automatically.
 
 **Suggested Outline**:
-  - Hook + address the search intent (30s): Stop wasting time drawing volume automation manually and learn the fastest modern workflow in Ableton.
-  - Step-by-step workflow: Master the Utility plugin method, envelope drawing shortcuts, and gain staging for precise control.
-  - Real world example: Apply volume automation to a dense vocal and synth bus to instantly clear up headroom and fix mix balance.
-  - Closing CTA (30s): Subscribe for more Ableton speed-hacks and drop a comment with your biggest music production bottleneck.
+  - Hook: Expose why ChatGPT writes boring scripts and reveal the exact best AI tool for video script creation right now (30s)
+  - The 3 criteria every 2026 script AI must have: retention mapping, tone matching, and rapid iteration (90s)
+  - Step-by-step workflow: Live screen share building a high-CTR script from scratch using the winning tool (3m)
+  - Real-world test: Comparing the raw AI output against a top creator's manual script to prove it actually works (2m)
+  - Closing CTA: Directing viewers to grab the exact custom prompt template and subscribe for more AI productivity hacks (30s)
 
-**Tools to Demo**: Ableton Live 12, Cableguys VolumeShaper, Sonarworks SoundID Reference
+**Tools to Demo**: Claude 3.5 Sonnet, Castmagic, Copy.ai
 
 **Current Top Ranking Videos**:
-  - [The Best Way to Automate Volume in Ableton Live](https://youtu.be/C5ry2yBihPE) — 25,672 views, 1723d old
-  - [A Faster Way To Automate Volume](https://youtu.be/mf6ob2yn3l0) — 196,931 views, 976d old
-  - [Ableton 11   Utility for volume automation](https://youtu.be/uQE8UspKjc4) — 49,000 views, 1773d old
+  - [EXACTLY How to Write INSANELY Good YouTube Scripts with AI](https://youtu.be/jaOIw-NiEPM) — 169,903 views, 424d old
+  - [I Found the Best AI YouTube Scriptwriter For 2026](https://youtu.be/HihKO19PWeY) — 17,619 views, 403d old
+  - [Best AI Script Generator for YouTube in 2026](https://youtu.be/O0jFGedPfRg) — 46,346 views, 461d old
 
 ---
 
-## #5: How To Automate Mekanism With AE2 in ATM10 (Fast & Clean)
+## #5: How To Use Ai For Social Media Marketing
 
-**Target Search Query**: `how to automate mekanism with ae2 atm10`
+**Target Search Query**: `how to use ai for social media marketing`
 
-**Competition Score**: 0.59/1.00 *(Lower is better)*
-
-**The Angle**: Provide the absolute cleanest, most up-to-date, lag-free pattern setup for Mekanism machinery using AE2 sub-networks in All The Mods 10.
-
-**Why we will win**: The existing videos rely on messy, convoluted cable setups that cause server lag and use outdated AE2 mechanics. They fail to show a centralized, modular sub-network approach that handles high-volume crafting without breaking.
-
-**Suggested Outline**:
-  - Hook viewers by showing a fully automated factory instantly crafting end-game Mekanism alloys, then immediately promise the fastest setup in ATM10.
-  - Build the core AE2 sub-network infrastructure step-by-step, explaining interface positioning, pattern providers, and exact bus configurations.
-  - Demonstrate a real-world stress test crafting massive quantities of Metallurgic Infuser and Enrichment Chamber recipes seamlessly.
-  - Deliver a quick summary and ask viewers in the comments what ATM10 mod they want automated next.
-
-**Tools to Demo**: Applied Energistics 2, Mekanism, All The Mods 10 Modpack
+**Competition Score**: 0.57/1.00 *(Lower is better)*
 
 **Current Top Ranking Videos**:
-  - [All The Mods 10 EP26 AdvancedAE makes Mekanism Alloy Automation Fast & SIMPLE](https://youtu.be/1K1450gH25E) — 300,436 views, 711d old
-  - [4 Ways To Automate Mekanism Metallurgic Infusers With AE2!](https://youtu.be/MCmM0fCnkWc) — 51,026 views, 366d old
-  - [Mekanism Metallurgic Infuser Automation In All The Mods 10 With AE2](https://youtu.be/0Rs0ZGiP4h4) — 8,546 views, 189d old
+  - [This AI Agent Runs My Social Media Marketing (here’s how)](https://youtu.be/_SmAKaaEusQ) — 25,812 views, 179d old
+  - [How To Use AI to Start, Build & Grow Your Small Business (20 AI Marketing Tools!)](https://youtu.be/nkuPUJVzB_E) — 204,701 views, 678d old
+  - [Top 5 AI tools for Social Media Marketing | 2026](https://youtu.be/_7hlU73cTNw) — 10,237 views, 425d old
 
 ---
