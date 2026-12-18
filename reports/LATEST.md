@@ -1,131 +1,118 @@
-# Search Opportunity Report — 2026-12-17
+# Search Opportunity Report — 2026-12-18
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: How to Automate Emails in Gmail with AI (2025 Workflow)
+## #1: How to Launch a Clothing Brand Using ChatGPT (Full 2024 Blueprint)
 
-**Target Search Query**: `how to automate emails in gmail`
+**Target Search Query**: `chatgpt for clothing brand`
 
 **Competition Score**: 0.49/1.00 *(Lower is better)*
 
-**The Angle**: By combining native Gmail filters with modern AI automation tools, this video cuts straight to a zero-code setup that handles and replies to emails instantly.
+**The Angle**: This video will provide a live, end-to-end screen-recorded workflow of building a real streetwear brand from scratch using the latest ChatGPT features, bridging the gap between generic prompts and actual profitable execution.
 
-**Why we will win**: Existing videos focus heavily on outdated Google Workspace UI or overly complex coding scripts that alienate everyday users. They also lack modern AI integrations, leaving viewers with basic folder organization instead of true autonomous drafting and replying.
+**Why we will win**: Current ranking videos rely on outdated ChatGPT UI and overly theoretical prompt lists without showing how to execute the actual business steps. They also fail to connect the AI output to real-world e-commerce platforms like Shopify or Printful.
 
 **Suggested Outline**:
-  - Hook + Address the Search Intent: Stop drowning in your inbox; show a live 10-second preview of an AI automatically sorting and drafting replies to incoming emails.
-  - Step-by-Step Workflow: Set up the foundational Gmail labels and rules, then connect the chosen AI automation tool to monitor and trigger actions.
-  - Real World Example: Build a live scenario where customer support or cold pitch emails are automatically parsed, categorized, and answered with personalized AI responses.
-  - Closing CTA: Ask viewers to comment their biggest email bottleneck for a chance to get a custom automation built, and direct them to subscribe for more AI productivity hacks.
+  - section 1: hook + address the search intent (30s): Call out fake gurus and show live revenue proof of why ChatGPT is the ultimate unfair advantage for clothing line owners today.
+  - section 2: step-by-step workflow...: Use ChatGPT Advanced Data Analysis to generate a data-backed niche, unique brand name, and complete streetwear collection concept.
+  - section 3: real world example...: Prompt ChatGPT to write high-converting Shopify product descriptions, targeted Facebook ad copy, and a 30-day TikTok marketing calendar.
+  - section 4: closing CTA (30s): Give away the exact prompt masterlist in the description for free in exchange for a subscribe and comment.
 
-**Tools to Demo**: Gmail (Native Rules and Filters), Make.com, OpenAI GPT-4o API
+**Tools to Demo**: ChatGPT Plus (GPT-4o), Shopify, Midjourney
 
 **Current Top Ranking Videos**:
-  - [Build a Gmail AI Agent in UNDER 4 MINS](https://youtu.be/Sj4HGByVK3M) — 30,455 views, 622d old
-  - [Google Workspace Studio Tutorial: Automate Your Gmail](https://youtu.be/dQcNCfS-ewo) — 5,586 views, 394d old
-  - [Save Hours Every Week with Gmail Automation Rules](https://youtu.be/3clVaeXJFN4) — 7,697 views, 688d old
+  - [Chatgpt Prompt for clothing brand  #marketing #socialmedia #ecommerce #clothingbrand #viralshorts](https://youtu.be/9e5H4Lh43m0) — 5,704 views, 536d old
+  - [How To Design Clothing Using ChatGPT](https://youtu.be/qkmdX2luwjE) — 27,001 views, 483d old
+  - [ChatGPT & Codex will make your clothing brand insane ads that PRINT MONEY + do ALL your marketing...](https://youtu.be/clb0xOpDXcs) — 3,479 views, 40d old
 
 ---
 
-## #2: Best AI Tool for Deep Research (Tested & Ranked for 2026)
+## #2: How to Use AI for UX Research (Step-by-Step Workflow)
 
-**Target Search Query**: `best ai tool for deep research`
+**Target Search Query**: `how to use ai for ux research`
+
+**Competition Score**: 0.50/1.00 *(Lower is better)*
+
+**The Angle**: This video will provide a live, end-to-end screen recording of modern AI agents conducting user interviews and synthesizing data in minutes, bypassing the generic ChatGPT prompts currently found online.
+
+**Why we will win**: Current ranking videos rely on outdated ChatGPT text prompts and abstract theory instead of showing modern, specialized AI tools built specifically for UX workflows. They also completely ignore live synthesis and bias checking, leaving designers with too much manual cleanup work.
+
+**Suggested Outline**:
+  - Hook + Address the Search Intent: Stop wasting hours on manual coding; here is how modern UX researchers use AI to cut research time by 80% without losing user empathy (30s)
+  - Step-by-Step Workflow: Setting up your research plan, generating unbiased interview questions, and uploading transcripts for automated thematic analysis
+  - Real-World Example: Live screen-record of analyzing a messy 30-minute user interview transcript and instantly generating actionable problem statements and affinity maps
+  - Closing CTA: Grab the free prompt pack and template link in the description, and subscribe for more AI product workflows (30s)
+
+**Tools to Demo**: ChatGPT, Dovetail, Claude 3.5 Sonnet
+
+**Current Top Ranking Videos**:
+  - [AI in UX Research: Make Research Faster and Smarter](https://youtu.be/WD4ZDLIMDWU) — 5,989 views, 577d old
+  - [How to Use AI (ChatGPT) for UX Research | Research Plan & Interview Guide!](https://youtu.be/rOqXXsYaSjg) — 1,734 views, 94d old
+  - [How to Use AI (ChatGPT) for UX Research Synthesis | Evidence to Problem Definition!](https://youtu.be/2V3NoUcLV_4) — 1,079 views, 92d old
+
+---
+
+## #3: How To Use Ai To Trade Futures
+
+**Target Search Query**: `how to use ai to trade futures`
+
+**Competition Score**: 0.55/1.00 *(Lower is better)*
+
+**Current Top Ranking Videos**:
+  - [How To Build a Futures Trading Bot with AI in TradingView!](https://youtu.be/2PV1Yw1Y5S8) — 13,749 views, 441d old
+  - [I Gave An AI Bot $100k To Trade Futures](https://youtu.be/PBLp1bvRYMs) — 16,526 views, 382d old
+  - [How To Trade Using AI - Actual Strategy](https://youtu.be/ya0UdZb57aU) — 114,726 views, 662d old
+
+---
+
+## #4: How to Automate QA in 2024 (Zero Coding AI Workflow)
+
+**Target Search Query**: `how to automate qa`
+
+**Competition Score**: 0.55/1.00 *(Lower is better)*
+
+**The Angle**: This video will teach you how to leverage modern AI tools to automate your QA testing process in minutes without writing complex scripts, completely bypassing outdated coding tutorials.
+
+**Why we will win**: The current ranking videos are either dry, multi-year-old developer tutorials or speculative career advice about 2026. They completely ignore modern AI-driven QA automation tools that allow non-engineers to test software instantly.
+
+**Suggested Outline**:
+  - Hook: Show a painful manual bug-testing process, then instantly reveal the automated AI workflow that saves 10 hours a week.
+  - Step-by-step workflow: Connect your app URL to the AI QA tool and generate the first test suite.
+  - Real world example: Run a live e-commerce checkout regression test automatically and catch a simulated bug.
+  - Closing CTA: Ask viewers to comment their current QA bottleneck and subscribe for more AI productivity workflows.
+
+**Tools to Demo**: Mabel AI, Testim, Claude 3.5 Sonnet
+
+**Current Top Ranking Videos**:
+  - [QA Automation Engineer Technical Interview questions and answers](https://youtu.be/DaABxYycGPk) — 64,566 views, 701d old
+  - [What is automated testing? Beginner intro & automation demo](https://youtu.be/pQPUs9uaKUM) — 85,363 views, 2115d old
+  - [Is QA Automation Still Worth It in 2026? Here's the Honest Answer](https://youtu.be/aYcaunEssUQ) — 7,111 views, 126d old
+
+---
+
+## #5: How to Use AI in Kali Linux (The 2025 Ethical Hacking Workflow)
+
+**Target Search Query**: `how to use ai in kali linux`
 
 **Competition Score**: 0.56/1.00 *(Lower is better)*
 
-**The Angle**: By comparing these deep research AI agents using an identical, complex multi-step academic prompt, we expose which tool actually synthesizes insights without hallucinations.
+**The Angle**: This video will provide a modern, zero-fluff, copy-pasteable guide to integrating local and cloud AI models directly into the Kali Linux terminal for faster reconnaissance and script generation.
 
-**Why we will win**: Existing videos rely on surface-level feature rundowns or outdated interfaces from over a year ago. They fail to show a live, stressful stress-test comparing how each tool handles raw academic papers versus web-scraping.
-
-**Suggested Outline**:
-  - Hook: Call out generic AI summaries and immediately define what true 'deep research' requires (multi-source synthesis, citation tracing, and zero hallucination), addressing the exact search intent in under 30 seconds.
-  - Step-by-step workflow: Set up the ultimate stress-test prompt and run it live across the top contenders to evaluate speed, depth, and UI clarity.
-  - Real world example: Analyze the output quality of a complex market research or literature review task, highlighting which tool saved the most actual hours.
-  - Closing CTA (30s): Direct viewers to download the research prompt template in the description and subscribe for weekly AI workflow updates.
-
-**Tools to Demo**: Perplexity Pro, OpenAI Deep Research, Anthropic Claude 3.5 Sonnet
-
-**Current Top Ranking Videos**:
-  - [AI Deep Research (Manus, Perplexity, OpenAI, Kimi, Anthropic, Gemini)](https://youtu.be/pSpvMmDuZBM) — 27,782 views, 488d old
-  - [The Only 5 AI Tools You Actually Need For Research (2026)](https://youtu.be/6dGK8M7KNKg) — 95,050 views, 286d old
-  - [Best AI Tools for Deep Research (Ranked by a PhD, Not Hype)](https://youtu.be/Z_MHrIIIyx4) — 52,975 views, 597d old
-
----
-
-## #3: How to Use AI to Write (The Lazy Creator's Blueprint)
-
-**Target Search Query**: `how to use ai to write`
-
-**Competition Score**: 0.57/1.00 *(Lower is better)*
-
-**The Angle**: Instead of generating generic robotic paragraphs, this video teaches a modular prompt-chaining workflow that blends AI speed with a deeply human, authentic voice.
-
-**Why we will win**: The current ranking videos are either too theoretical about the philosophy of writing or focus solely on writing entire books, which overwhelms casual searchers. Furthermore, they showcase outdated UI and prompt techniques that sound obviously generated by machines.
+**Why we will win**: The current top-ranking videos are over a year old, relying on clunky setups, outdated terminal tools, and tedious API configurations that break with recent Kali updates. They also fail to show practical, real-time exploitation or reconnaissance workflows, leaving viewers to figure out the actual execution on their own.
 
 **Suggested Outline**:
-  - Hook + Address Search Intent: Debunk the myth of clicking 'generate' and show the exact quality gap between bad AI writing and human-sounding AI writing in 30 seconds.
-  - The 3-Step AI Writing Framework: Break down the workflow into Research & Outline, Voice Injection, and Iterative Prompt-Chaining.
-  - Real-World Screen Demo: Take a blank page and build a high-converting newsletter or article live using the framework.
-  - Closing CTA: Give a quick recap, prompt viewers to download the free prompt template, and invite them to subscribe for more AI workflows.
+  - Hook: Show a high-speed AI-assisted penetration testing workflow in under 30 seconds, then immediately address the search intent by promising a fully updated, working setup without the common dependency errors.
+  - Step-by-step workflow: Install and configure the most reliable AI tools for Kali Linux, covering both terminal-based integrations and browser/API setups.
+  - Real-world example: Demonstrate how to use the AI to analyze an obscure Nmap scan output, write a custom Python exploit script, and troubleshoot errors live on screen.
+  - Closing CTA: Summarize the security risks of sending sensitive data to cloud AIs, provide a final tip on local models, and ask viewers to subscribe for more advanced ethical hacking guides.
 
-**Tools to Demo**: ChatGPT, Claude 3.5 Sonnet, Perplexity AI
-
-**Current Top Ranking Videos**:
-  - [The Ultimate Guide to Writing with AI](https://youtu.be/Wvcu_iieFxw) — 130,076 views, 631d old
-  - [How to Write a Book with AI in 2026 (Full Step-By-Step Tutorial)](https://youtu.be/KrRDFpSjcR4) — 84,810 views, 94d old
-  - [How to Use AI to Write a Letter | Tips & Examples](https://youtu.be/PBAZxtFcYwk) — 4,148 views, 386d old
-
----
-
-## #4: ChatGPT For Academic Research: The Ultimate 2024 Workflow
-
-**Target Search Query**: `chatgpt for academic research`
-
-**Competition Score**: 0.59/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a modern, step-by-step live screen recording of a complete research workflow using the absolute latest ChatGPT UI, focusing on ethical efficiency rather than generic tips.
-
-**Why we will win**: The existing competition relies too heavily on outdated UI, theoretical concepts, and fear-mongering about getting caught. They completely fail to show a seamless, practical, start-to-finish workflow using the newest features.
-
-**Suggested Outline**:
-  - Hook: Acknowledge the struggle of using AI for research safely and preview the exact 3-step workflow you'll build live (30s)
-  - Step 1: Literature Review & Synthesis - Uploading PDFs, finding gaps, and extracting key citations without hallucinations using Custom GPTs
-  - Step 2: Methodology & Data Structuring - Using Advanced Data Analysis to organize raw research data and draft structured frameworks
-  - Step 3: Ethical Drafting & Editing - Rewriting and refining academic tone, checking for logical fallacies, and avoiding plagiarism flags
-  - Closing CTA: Ask viewers which research bottleneck they struggle with most and direct them to download the prompt template in the description (30s)
-
-**Tools to Demo**: ChatGPT Plus (GPT-4o with Advanced Data Analysis), Consensus AI (as a complementary research plugin/tool), Zotero (for citation management integration)
+**Tools to Demo**: Terminal-GPT, Gemini CLI, Ollama (for local AI in Kali)
 
 **Current Top Ranking Videos**:
-  - [5 Powerful Ways to Use ChatGPT for Academic Research (without getting busted)](https://youtu.be/3dr7EwptbsY) — 85,600 views, 638d old
-  - [Don't Use ChatGPT's NEW Work Mode For Research Until You've Watched This...](https://youtu.be/CDdP0Pd0zv8) — 21,511 views, 128d old
-  - [The 3 Levels Of Using AI For Academic Research (Which One Are You?)](https://youtu.be/KmVN6K_Hu6c) — 8,135 views, 129d old
-
----
-
-## #5: Best AI Tool for Medical Research in 2026 (Ranked & Tested)
-
-**Target Search Query**: `best ai tool for medical research`
-
-**Competition Score**: 0.60/1.00 *(Lower is better)*
-
-**The Angle**: Instead of listing dozens of generic AI tools like the competition, this video will live-test a hyper-specific, modern 3-step research workflow using the single best platform for literature reviews and data synthesis.
-
-**Why we will win**: Current ranking videos rely on outdated 2024 interfaces and merely list tools without showing actual prompt engineering for medical literature. They fail to provide a cohesive, start-to-finish workflow for real-world clinical and academic research.
-
-**Suggested Outline**:
-  - Hook: Expose why 90% of researchers use AI the wrong way for medical literature, then reveal the exact search query intent and the single best tool for the job (30s)
-  - Step-by-step workflow: Screen-record uploading a complex PubMed PDF, extracting verified citations, and synthesizing findings without hallucinations
-  - Real world example: Live-testing a high-level systematic review prompt to show how it saves 10+ hours of manual work
-  - Closing CTA: Direct viewers to download the exact medical prompt template in the description and subscribe for more AI productivity hacks (30s)
-
-**Tools to Demo**: Consensus.app, Elicit, ChatPDF
-
-**Current Top Ranking Videos**:
-  - [Best AI Tools for Medical Professionals in 2026: Top Tools by Use Case](https://youtu.be/YFLz3TiJPFg) — 2,156 views, 127d old
-  - [The Only 5 AI Tools You Actually Need For Research (2026)](https://youtu.be/6dGK8M7KNKg) — 95,050 views, 286d old
-  - [These AI Prompts Will Make Your Life SO EASY In Medical School](https://youtu.be/miDJLLlS_0s) — 100,288 views, 537d old
+  - [Gemini CLI + Kali Linux 2025.3 - The ULTIMATE Ethical Hacking Tutorial](https://youtu.be/ZDzjh2rEeIw) — 72,646 views, 404d old
+  - [Complete AI Setup for Ethical Hacking (Kali Linux + Gemini/ChatGPT)](https://youtu.be/cNIiS7oRYV4) — 67,030 views, 358d old
+  - [Terminal-GPT | AI for Kali Linux Terminal](https://youtu.be/z4d4ckKk-C8) — 50,868 views, 830d old
 
 ---
