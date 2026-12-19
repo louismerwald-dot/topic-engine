@@ -1,118 +1,130 @@
-# Search Opportunity Report — 2026-12-18
+# Search Opportunity Report — 2026-12-19
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: How to Launch a Clothing Brand Using ChatGPT (Full 2024 Blueprint)
+## #1: ChatGPT for Lesson Planning: The 5-Minute Teacher Workflow
 
-**Target Search Query**: `chatgpt for clothing brand`
+**Target Search Query**: `chatgpt for lesson planning`
 
 **Competition Score**: 0.49/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a live, end-to-end screen-recorded workflow of building a real streetwear brand from scratch using the latest ChatGPT features, bridging the gap between generic prompts and actual profitable execution.
+**The Angle**: By showcasing an advanced, multi-step prompt framework combined with a live screen recording of the latest ChatGPT interface, this video delivers an immediate, practical shortcut that outperforms theoretical overviews.
 
-**Why we will win**: Current ranking videos rely on outdated ChatGPT UI and overly theoretical prompt lists without showing how to execute the actual business steps. They also fail to connect the AI output to real-world e-commerce platforms like Shopify or Printful.
+**Why we will win**: Current ranking videos rely on basic, single-prompt instructions and feature outdated ChatGPT interfaces that lack modern workflow efficiency. They also fail to show how to easily format the generated output directly into printable lesson plans without tedious manual editing.
 
 **Suggested Outline**:
-  - section 1: hook + address the search intent (30s): Call out fake gurus and show live revenue proof of why ChatGPT is the ultimate unfair advantage for clothing line owners today.
-  - section 2: step-by-step workflow...: Use ChatGPT Advanced Data Analysis to generate a data-backed niche, unique brand name, and complete streetwear collection concept.
-  - section 3: real world example...: Prompt ChatGPT to write high-converting Shopify product descriptions, targeted Facebook ad copy, and a 30-day TikTok marketing calendar.
-  - section 4: closing CTA (30s): Give away the exact prompt masterlist in the description for free in exchange for a subscribe and comment.
+  - Hook teachers with the pain of spending weekends planning, and prove how ChatGPT cuts it down to 5 minutes.
+  - Step-by-step workflow demonstrating the 'Universal Lesson Template' prompt and how to customize objectives, standards, and differentiation.
+  - Real-world example building a complete 60-minute middle school science lesson live on screen, including engaging student activities.
+  - Closing CTA encouraging teachers to subscribe for more weekly AI productivity hacks and download the free prompt guide.
 
-**Tools to Demo**: ChatGPT Plus (GPT-4o), Shopify, Midjourney
+**Tools to Demo**: ChatGPT (GPT-4o), Google Docs
 
 **Current Top Ranking Videos**:
-  - [Chatgpt Prompt for clothing brand  #marketing #socialmedia #ecommerce #clothingbrand #viralshorts](https://youtu.be/9e5H4Lh43m0) — 5,704 views, 536d old
-  - [How To Design Clothing Using ChatGPT](https://youtu.be/qkmdX2luwjE) — 27,001 views, 483d old
-  - [ChatGPT & Codex will make your clothing brand insane ads that PRINT MONEY + do ALL your marketing...](https://youtu.be/clb0xOpDXcs) — 3,479 views, 40d old
+  - [AI Tools for Teachers: Create Lesson Plans in Seconds Using ChatGPT | Smart Teaching](https://youtu.be/0YtTRJGeB54) — 1,430 views, 271d old
+  - [How to Make a Lesson Plan Using ChatGPT](https://youtu.be/axlym0sXMno) — 29,045 views, 549d old
+  - [3 ChatGPT Prompts That Will Save You HOURS of Lesson Planning (End of Year Lifesaver)](https://youtu.be/C960ppwxHao) — 4,907 views, 231d old
 
 ---
 
-## #2: How to Use AI for UX Research (Step-by-Step Workflow)
+## #2: Best AI Tool for Legal Research (2026 Workflow)
 
-**Target Search Query**: `how to use ai for ux research`
+**Target Search Query**: `best ai tool for legal research`
 
-**Competition Score**: 0.50/1.00 *(Lower is better)*
+**Competition Score**: 0.51/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a live, end-to-end screen recording of modern AI agents conducting user interviews and synthesizing data in minutes, bypassing the generic ChatGPT prompts currently found online.
+**The Angle**: By demonstrating a live, end-to-end case law analysis using the absolute newest, zero-hallucination AI platforms, this video will instantly outclass outdated 2024 slideshows.
 
-**Why we will win**: Current ranking videos rely on outdated ChatGPT text prompts and abstract theory instead of showing modern, specialized AI tools built specifically for UX workflows. They also completely ignore live synthesis and bias checking, leaving designers with too much manual cleanup work.
+**Why we will win**: Current ranking videos rely on outdated user interfaces and theoretical overviews rather than live screen-recordings of actual legal document analysis. They also fail to address the critical issue of AI hallucination in case law citations, leaving attorneys unsure how to safely implement these tools.
 
 **Suggested Outline**:
-  - Hook + Address the Search Intent: Stop wasting hours on manual coding; here is how modern UX researchers use AI to cut research time by 80% without losing user empathy (30s)
-  - Step-by-Step Workflow: Setting up your research plan, generating unbiased interview questions, and uploading transcripts for automated thematic analysis
-  - Real-World Example: Live screen-record of analyzing a messy 30-minute user interview transcript and instantly generating actionable problem statements and affinity maps
-  - Closing CTA: Grab the free prompt pack and template link in the description, and subscribe for more AI product workflows (30s)
+  - 0:00 - Hook: Expose how outdated AI legal tools waste hours, then reveal the exact best AI tool for legal research right now.
+  - 0:30 - Step-by-step workflow: Live screen-record uploading a complex brief, prompting the AI for binding precedents, and filtering out hallucinations.
+  - 4:30 - Real-world example: A side-by-side speed test comparing traditional Westlaw/LexisNexis research against the AI-driven workflow.
+  - 8:30 - Closing CTA: Direct viewers to download the exact prompt template in the description and subscribe for more legal tech workflows.
 
-**Tools to Demo**: ChatGPT, Dovetail, Claude 3.5 Sonnet
+**Tools to Demo**: CoCounsel (Casetext), Perplexity Pro, Lexis+ AI
 
 **Current Top Ranking Videos**:
-  - [AI in UX Research: Make Research Faster and Smarter](https://youtu.be/WD4ZDLIMDWU) — 5,989 views, 577d old
-  - [How to Use AI (ChatGPT) for UX Research | Research Plan & Interview Guide!](https://youtu.be/rOqXXsYaSjg) — 1,734 views, 94d old
-  - [How to Use AI (ChatGPT) for UX Research Synthesis | Evidence to Problem Definition!](https://youtu.be/2V3NoUcLV_4) — 1,079 views, 92d old
+  - [Best Free AI Tools for Lawyers (Save Time Without Paying)](https://youtu.be/0HCUZqK7Upg) — 2,303 views, 240d old
+  - [Top 4 AI Legal Tools Revolutionizing 2025 🔥 | The Future of Legal Tech](https://youtu.be/AAQCtkZjG8A) — 61,717 views, 729d old
+  - [The 7 Most Powerful AI Tools Every Law Firm Needs in 2025](https://youtu.be/FXD8zQpo9-E) — 8,780 views, 648d old
 
 ---
 
-## #3: How To Use Ai To Trade Futures
+## #3: How to Use AI in Vivo X300: The Ultimate 2024 Productivity Guide
 
-**Target Search Query**: `how to use ai to trade futures`
+**Target Search Query**: `how to use ai in vivo x300`
 
-**Competition Score**: 0.55/1.00 *(Lower is better)*
+**Competition Score**: 0.53/1.00 *(Lower is better)*
+
+**The Angle**: This video will provide a crisp, modern, end-to-end masterclass on every native AI feature of the Vivo X300, focusing on real-world productivity workflows rather than just basic menu navigation.
+
+**Why we will win**: Current ranking videos suffer from dry, theoretical screen recordings that only show where buttons are located without explaining actual productivity use cases. They also use outdated UI versions and low-quality audio, leaving viewers confused about how to integrate these AI tools into daily tasks.
+
+**Suggested Outline**:
+  - Hook + address the search intent by showcasing the phone's best AI feature in action within the first 10 seconds (30s)
+  - Step-by-step workflow covering AI Writer, Live Translate, and Voice Recorder transcription setup
+  - Real-world example demonstrating how to process meeting notes and edit photos using the Vivo X300 AI camera suite
+  - Closing CTA encouraging viewers to subscribe and drop a comment on which Vivo AI feature they will test first (30s)
+
+**Tools to Demo**: Vivo AI Note Assist & Recorder, OriginOS AI Photo Editing Suite, System-wide AI Live Translate
 
 **Current Top Ranking Videos**:
-  - [How To Build a Futures Trading Bot with AI in TradingView!](https://youtu.be/2PV1Yw1Y5S8) — 13,749 views, 441d old
-  - [I Gave An AI Bot $100k To Trade Futures](https://youtu.be/PBLp1bvRYMs) — 16,526 views, 382d old
-  - [How To Trade Using AI - Actual Strategy](https://youtu.be/ya0UdZb57aU) — 114,726 views, 662d old
+  - [How to Enable and Use AI on Vivo X300 Ultra](https://youtu.be/-ebsA6WHeSU) — 1,137 views, 165d old
+  - [Vivo X300 Pro AI Features Explained | AI Captions,Translate, Writer, Recorder #techshower #vivo](https://youtu.be/mdRJycTyryI) — 13,059 views, 383d old
+  - [How to Use AI Camera Features on vivo X300 FE](https://youtu.be/nVANJ8uUjR8) — 4,524 views, 211d old
 
 ---
 
-## #4: How to Automate QA in 2024 (Zero Coding AI Workflow)
+## #4: How to Use AI for Literature Review (The 10-Minute Workflow)
 
-**Target Search Query**: `how to automate qa`
+**Target Search Query**: `how to use ai for literature review`
 
-**Competition Score**: 0.55/1.00 *(Lower is better)*
+**Competition Score**: 0.61/1.00 *(Lower is better)*
 
-**The Angle**: This video will teach you how to leverage modern AI tools to automate your QA testing process in minutes without writing complex scripts, completely bypassing outdated coding tutorials.
+**The Angle**: By combining Claude 3.5 Sonnet's deep document analysis with specialized academic search tools, researchers can synthesize weeks of literature into a structured matrix in under an hour without hallucinations.
 
-**Why we will win**: The current ranking videos are either dry, multi-year-old developer tutorials or speculative career advice about 2026. They completely ignore modern AI-driven QA automation tools that allow non-engineers to test software instantly.
+**Why we will win**: Current top videos are either too theoretical or showcase outdated 2022 AI workflows that hallucinate citations. They completely fail to demonstrate a practical, copy-paste prompt framework that extracts exact methodologies and findings from PDFs.
 
 **Suggested Outline**:
-  - Hook: Show a painful manual bug-testing process, then instantly reveal the automated AI workflow that saves 10 hours a week.
-  - Step-by-step workflow: Connect your app URL to the AI QA tool and generate the first test suite.
-  - Real world example: Run a live e-commerce checkout regression test automatically and catch a simulated bug.
-  - Closing CTA: Ask viewers to comment their current QA bottleneck and subscribe for more AI productivity workflows.
+  - Hook: Show a grad student drowning in 50+ PDF tabs, then reveal the final synthesized matrix; state that this video solves the exact search query 'how to use ai for literature review' using zero-hallucination prompts in 10 minutes.
+  - Step-by-Step Workflow: Demo how to source papers using Consensus or Elicit, batch download the PDFs, and feed them into Claude 3.5 Sonnet using a specific multi-prompt system architecture.
+  - Real World Example: Walk through uploading 3 actual machine learning or social science papers and generating a comparative synthesis table live on screen, including checking for citation accuracy.
+  - Closing CTA: Tell viewers to download the exact prompt template in the description and subscribe for more AI academic productivity workflows before sending them to the next recommended video.
 
-**Tools to Demo**: Mabel AI, Testim, Claude 3.5 Sonnet
+**Tools to Demo**: Claude 3.5 Sonnet, Consensus.app, Elicit
 
 **Current Top Ranking Videos**:
-  - [QA Automation Engineer Technical Interview questions and answers](https://youtu.be/DaABxYycGPk) — 64,566 views, 701d old
-  - [What is automated testing? Beginner intro & automation demo](https://youtu.be/pQPUs9uaKUM) — 85,363 views, 2115d old
-  - [Is QA Automation Still Worth It in 2026? Here's the Honest Answer](https://youtu.be/aYcaunEssUQ) — 7,111 views, 126d old
+  - [Literature Review Using Claude AI](https://youtu.be/q-WzgzQ2tkA) — 3,542 views, 43d old
+  - [Literature Review + AI Tools - Here's What You Need to Know](https://youtu.be/vfJUBfeeAPw) — 6,060 views, 248d old
+  - [The fastest way to do your literature review with AI](https://youtu.be/O60Ha2woAZI) — 461,022 views, 801d old
 
 ---
 
-## #5: How to Use AI in Kali Linux (The 2025 Ethical Hacking Workflow)
+## #5: Best AI Tool for T-Shirt Design (2026 Test)
 
-**Target Search Query**: `how to use ai in kali linux`
+**Target Search Query**: `best ai tool for t shirt design`
 
-**Competition Score**: 0.56/1.00 *(Lower is better)*
+**Competition Score**: 0.61/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a modern, zero-fluff, copy-pasteable guide to integrating local and cloud AI models directly into the Kali Linux terminal for faster reconnaissance and script generation.
+**The Angle**: This video will directly compare the newest 2026 print-on-demand AI generators using a live blind test to crown the single most profitable tool.
 
-**Why we will win**: The current top-ranking videos are over a year old, relying on clunky setups, outdated terminal tools, and tedious API configurations that break with recent Kali updates. They also fail to show practical, real-time exploitation or reconnaissance workflows, leaving viewers to figure out the actual execution on their own.
+**Why we will win**: Current ranking videos rely on outdated 2024 interfaces and theory rather than live, side-by-side output tests. They also fail to show the crucial upscaling step required to make AI art print-ready at 300 DPI.
 
 **Suggested Outline**:
-  - Hook: Show a high-speed AI-assisted penetration testing workflow in under 30 seconds, then immediately address the search intent by promising a fully updated, working setup without the common dependency errors.
-  - Step-by-step workflow: Install and configure the most reliable AI tools for Kali Linux, covering both terminal-based integrations and browser/API setups.
-  - Real-world example: Demonstrate how to use the AI to analyze an obscure Nmap scan output, write a custom Python exploit script, and troubleshoot errors live on screen.
-  - Closing CTA: Summarize the security risks of sending sensitive data to cloud AIs, provide a final tip on local models, and ask viewers to subscribe for more advanced ethical hacking guides.
+  - Hook: Call out the frustration of blurry AI t-shirt prints and reveal the exact winning tool for 2026 in the first 30 seconds.
+  - Step-by-step workflow: Demonstrate the prompt-to-vector pipeline using the top 3 contenders.
+  - Real world example: Upload the generated designs directly onto a mock-up store (Printify/Printful) to prove commercial viability.
+  - Closing CTA: Direct viewers to the free prompt cheat sheet in the description and ask them to vote for their favorite design.
 
-**Tools to Demo**: Terminal-GPT, Gemini CLI, Ollama (for local AI in Kali)
+**Tools to Demo**: Midjourney v6, Leonardo.ai, Adobe Firefly v3
 
 **Current Top Ranking Videos**:
-  - [Gemini CLI + Kali Linux 2025.3 - The ULTIMATE Ethical Hacking Tutorial](https://youtu.be/ZDzjh2rEeIw) — 72,646 views, 404d old
-  - [Complete AI Setup for Ethical Hacking (Kali Linux + Gemini/ChatGPT)](https://youtu.be/cNIiS7oRYV4) — 67,030 views, 358d old
-  - [Terminal-GPT | AI for Kali Linux Terminal](https://youtu.be/z4d4ckKk-C8) — 50,868 views, 830d old
+  - [Which A.I. Makes The Best T-Shirt Designs (2026)](https://youtu.be/0KWulT_RCyw) — 25,120 views, 277d old
+  - [How To Actually Use AI To Design T-shirts](https://youtu.be/acdr_NZ4-V4) — 59,959 views, 459d old
+  - [The 3 Most Profitable A.I. T-Shirt Design Styles of 2026](https://youtu.be/klrA13vKXbU) — 26,809 views, 67d old
 
 ---
