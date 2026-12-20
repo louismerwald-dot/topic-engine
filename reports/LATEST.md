@@ -1,130 +1,130 @@
-# Search Opportunity Report — 2026-12-19
+# Search Opportunity Report — 2026-12-20
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: ChatGPT for Lesson Planning: The 5-Minute Teacher Workflow
+## #1: How to Automate Draconic Fusion Crafting (Fast & Lag-Free)
 
-**Target Search Query**: `chatgpt for lesson planning`
+**Target Search Query**: `how to automate draconic fusion crafting`
 
-**Competition Score**: 0.49/1.00 *(Lower is better)*
+**Competition Score**: 0.50/1.00 *(Lower is better)*
 
-**The Angle**: By showcasing an advanced, multi-step prompt framework combined with a live screen recording of the latest ChatGPT interface, this video delivers an immediate, practical shortcut that outperforms theoretical overviews.
+**The Angle**: By showcasing a modern, bulletproof Applied Energistics 2 (AE2) pattern setup that eliminates item loss and handles autocrafting requests instantly, this video outperforms complex and outdated tutorials.
 
-**Why we will win**: Current ranking videos rely on basic, single-prompt instructions and feature outdated ChatGPT interfaces that lack modern workflow efficiency. They also fail to show how to easily format the generated output directly into printable lesson plans without tedious manual editing.
+**Why we will win**: Current ranking videos rely on overly convoluted setups that frequently break or lose items during crafting ticks due to outdated AE2 mechanics. They also fail to provide clear, step-by-step UI configurations, leaving viewers frustrated and confused.
 
 **Suggested Outline**:
-  - Hook teachers with the pain of spending weekends planning, and prove how ChatGPT cuts it down to 5 minutes.
-  - Step-by-step workflow demonstrating the 'Universal Lesson Template' prompt and how to customize objectives, standards, and differentiation.
-  - Real-world example building a complete 60-minute middle school science lesson live on screen, including engaging student activities.
-  - Closing CTA encouraging teachers to subscribe for more weekly AI productivity hacks and download the free prompt guide.
+  - Hook + Address the Search Intent: Show the final result of instant Draconic Fusion crafting and promise a zero-loss, lag-free AE2 setup in under 10 minutes (30s)
+  - Step-by-step Workflow: Break down the exact AE2 pattern provider, interface, and storage bus placement required to feed injectors without clogging
+  - Real World Example: Demonstrate queuing up multiple chaotic fusion crafts and troubleshooting common item-overflow mistakes live
+  - Closing CTA: Ask viewers in the comments which modpack they are playing and prompt them to subscribe for more advanced automation guides (30s)
 
-**Tools to Demo**: ChatGPT (GPT-4o), Google Docs
+**Tools to Demo**: Applied Energistics 2 (AE2), Draconic Evolution, Just Enough Items (JEI)
 
 **Current Top Ranking Videos**:
-  - [AI Tools for Teachers: Create Lesson Plans in Seconds Using ChatGPT | Smart Teaching](https://youtu.be/0YtTRJGeB54) — 1,430 views, 271d old
-  - [How to Make a Lesson Plan Using ChatGPT](https://youtu.be/axlym0sXMno) — 29,045 views, 549d old
-  - [3 ChatGPT Prompts That Will Save You HOURS of Lesson Planning (End of Year Lifesaver)](https://youtu.be/C960ppwxHao) — 4,907 views, 231d old
+  - [Simple Fusion Crafting Automation for AE2! | Draconic Evolution Automation](https://youtu.be/PiiPAZmOke8) — 47,361 views, 770d old
+  - [How to Automate Draconic Fusion Crafting with AE2 (2026 Guide)](https://youtu.be/tiyxNCuVjc8) — 11,133 views, 272d old
+  - [How to automate Draconic Evolution Fusion Crafting With Geno](https://youtu.be/4vnNEnnP5SQ) — 4,748 views, 290d old
 
 ---
 
-## #2: Best AI Tool for Legal Research (2026 Workflow)
+## #2: How to Automate Gross Beat in FL Studio 21 (Fast & Easy)
 
-**Target Search Query**: `best ai tool for legal research`
+**Target Search Query**: `how to automate gross beat in fl studio`
 
-**Competition Score**: 0.51/1.00 *(Lower is better)*
+**Competition Score**: 0.55/1.00 *(Lower is better)*
 
-**The Angle**: By demonstrating a live, end-to-end case law analysis using the absolute newest, zero-hallucination AI platforms, this video will instantly outclass outdated 2024 slideshows.
+**The Angle**: This video will provide the fastest, modern FL Studio 21 walkthrough focusing on the exact MIDI clip and plugin parameter methods that old tutorials completely overlook.
 
-**Why we will win**: Current ranking videos rely on outdated user interfaces and theoretical overviews rather than live screen-recordings of actual legal document analysis. They also fail to address the critical issue of AI hallucination in case law citations, leaving attorneys unsure how to safely implement these tools.
+**Why we will win**: The existing ranking videos are either nearly a decade old showing outdated FL Studio interfaces or are too theoretical and lack clear step-by-step visuals. They also fail to show modern shortcut workflows that save producers time.
 
 **Suggested Outline**:
-  - 0:00 - Hook: Expose how outdated AI legal tools waste hours, then reveal the exact best AI tool for legal research right now.
-  - 0:30 - Step-by-step workflow: Live screen-record uploading a complex brief, prompting the AI for binding precedents, and filtering out hallucinations.
-  - 4:30 - Real-world example: A side-by-side speed test comparing traditional Westlaw/LexisNexis research against the AI-driven workflow.
-  - 8:30 - Closing CTA: Direct viewers to download the exact prompt template in the description and subscribe for more legal tech workflows.
+  - Hook + address the search intent by showing the final dramatic Gross Beat drop in action (30s)
+  - Step-by-step workflow: Opening Gross Beat, selecting the time/volume preset, and linking to controller or creating automation clips
+  - Real world example: Applying half-time and stutter effects to a live melody and tweaking the envelope curves
+  - Closing CTA: Asking viewers to subscribe for more FL Studio tips and drop their plugin questions below (30s)
 
-**Tools to Demo**: CoCounsel (Casetext), Perplexity Pro, Lexis+ AI
+**Tools to Demo**: FL Studio 21, Image-Line Gross Beat, Sonnox Oxford Limiter
 
 **Current Top Ranking Videos**:
-  - [Best Free AI Tools for Lawyers (Save Time Without Paying)](https://youtu.be/0HCUZqK7Upg) — 2,303 views, 240d old
-  - [Top 4 AI Legal Tools Revolutionizing 2025 🔥 | The Future of Legal Tech](https://youtu.be/AAQCtkZjG8A) — 61,717 views, 729d old
-  - [The 7 Most Powerful AI Tools Every Law Firm Needs in 2025](https://youtu.be/FXD8zQpo9-E) — 8,780 views, 648d old
+  - [how to automate gross beat in FL Studio 20](https://youtu.be/RwkhkvqIam4) — 58,689 views, 2454d old
+  - [Easily Automate Gross Beat in FL Studio (Tips)](https://youtu.be/SElSzGheVW0) — 21,418 views, 1020d old
+  - [How To Automate Gross Beat in FL Studio](https://youtu.be/9Jk-AZ9ivyo) — 72,861 views, 4347d old
 
 ---
 
-## #3: How to Use AI in Vivo X300: The Ultimate 2024 Productivity Guide
+## #3: How To Automate Souls ATM10 (Fast & Easy Setup)
 
-**Target Search Query**: `how to use ai in vivo x300`
+**Target Search Query**: `how to automate souls atm10`
 
-**Competition Score**: 0.53/1.00 *(Lower is better)*
+**Competition Score**: 0.58/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a crisp, modern, end-to-end masterclass on every native AI feature of the Vivo X300, focusing on real-world productivity workflows rather than just basic menu navigation.
+**The Angle**: This video will provide a lightning-fast, foolproof automated soul farm blueprint for ATM10 that cuts out unnecessary fluff and focuses purely on maximum efficiency.
 
-**Why we will win**: Current ranking videos suffer from dry, theoretical screen recordings that only show where buttons are located without explaining actual productivity use cases. They also use outdated UI versions and low-quality audio, leaving viewers confused about how to integrate these AI tools into daily tasks.
+**Why we will win**: Existing videos are either too drawn-out in long let's play episodes or outdated, failing to showcase a clean, step-by-step modular build. They also neglect to explain the exact configuration settings needed to prevent server lag.
 
 **Suggested Outline**:
-  - Hook + address the search intent by showcasing the phone's best AI feature in action within the first 10 seconds (30s)
-  - Step-by-step workflow covering AI Writer, Live Translate, and Voice Recorder transcription setup
-  - Real-world example demonstrating how to process meeting notes and edit photos using the Vivo X300 AI camera suite
-  - Closing CTA encouraging viewers to subscribe and drop a comment on which Vivo AI feature they will test first (30s)
+  - Hook + direct demonstration of the fully automated ATM10 soul setup meeting search intent in 30 seconds.
+  - Step-by-step workflow covering required mods, block placement, and item piping for Forbidden Arcanus.
+  - Real-world example showing the system running at peak capacity with infinite souls being collected.
+  - Closing CTA encouraging viewers to subscribe for more high-efficiency ATM10 automated builds (30s).
 
-**Tools to Demo**: Vivo AI Note Assist & Recorder, OriginOS AI Photo Editing Suite, System-wide AI Live Translate
+**Tools to Demo**: Minecraft (ATM10 Modpack), OBS Studio for gameplay capture, Notion for the step-by-step material checklist
 
 **Current Top Ranking Videos**:
-  - [How to Enable and Use AI on Vivo X300 Ultra](https://youtu.be/-ebsA6WHeSU) — 1,137 views, 165d old
-  - [Vivo X300 Pro AI Features Explained | AI Captions,Translate, Writer, Recorder #techshower #vivo](https://youtu.be/mdRJycTyryI) — 13,059 views, 383d old
-  - [How to Use AI Camera Features on vivo X300 FE](https://youtu.be/nVANJ8uUjR8) — 4,524 views, 211d old
+  - [Automated Soul Extractor - All The Mods 10](https://youtu.be/TpzzhhuGSJg) — 57,561 views, 816d old
+  - [Automatic Soul Farm | Forbidden Arcanus | ATM10 #forbiddenarcanus #minecraft #atm10 #tutorial](https://youtu.be/KuLnWrJHckA) — 13,219 views, 571d old
+  - [All The Mods 10 EP29 Infinite Souls & Eternal Items? Forbidden and Arcanus Automation!](https://youtu.be/5k0mK_JQVuA) — 222,213 views, 714d old
 
 ---
 
-## #4: How to Use AI for Literature Review (The 10-Minute Workflow)
+## #4: Best AI Tool for Diagrams (Stop Using Visio)
 
-**Target Search Query**: `how to use ai for literature review`
+**Target Search Query**: `best ai tool for diagram`
+
+**Competition Score**: 0.60/1.00 *(Lower is better)*
+
+**The Angle**: This video will cut through the clutter and reveal the single fastest, most accurate AI diagramming tool that actually generates editable, presentation-ready charts in seconds.
+
+**Why we will win**: Current ranking videos rely on outdated user interfaces, clunky workarounds, or tools that generate static images you cannot easily edit. They fail to show a frictionless end-to-end workflow from a simple text prompt to a professional, finished diagram.
+
+**Suggested Outline**:
+  - Hook viewers by instantly generating a complex system architecture diagram from a single text prompt in under 5 seconds, validating the search query.
+  - Compare the top 2 reigning AI diagram generators side-by-side, focusing heavily on export options, layout customization, and prompt accuracy.
+  - Walk through a real-world use case by transforming a messy meeting notes transcript into a clean, structured workflow diagram.
+  - Deliver a fast closing CTA asking viewers to drop their hardest diagramming challenge in the comments for a personalized AI prompt.
+
+**Tools to Demo**: Whimsical AI, Eraser.io, Lucidchart AI
+
+**Current Top Ranking Videos**:
+  - [FREE AI Diagram Tool — How to Create Any Diagram Using AI (Visio Alternative)](https://youtu.be/Vn-2b4SZCDs) — 24,222 views, 145d old
+  - [AI Generated Diagrams In 4 Simple Steps](https://youtu.be/wOuMekbRRkI) — 10,630 views, 326d old
+  - [This Top 6 Tools to Turn Code into Beautiful Diagrams #devops #bigdata #ai #diagram #design](https://youtu.be/jTWbGuJcSI8) — 387,396 views, 944d old
+
+---
+
+## #5: How to Use AI in Honor X9c: Hidden Features Revealed!
+
+**Target Search Query**: `how to use ai in honor x9c`
 
 **Competition Score**: 0.61/1.00 *(Lower is better)*
 
-**The Angle**: By combining Claude 3.5 Sonnet's deep document analysis with specialized academic search tools, researchers can synthesize weeks of literature into a structured matrix in under an hour without hallucinations.
+**The Angle**: This video will provide a fast-paced, screen-recorded masterclass on the Honor X9c's AI features, directly solving user intent by showing real-world productivity workflows that older videos ignore.
 
-**Why we will win**: Current top videos are either too theoretical or showcase outdated 2022 AI workflows that hallucinate citations. They completely fail to demonstrate a practical, copy-paste prompt framework that extracts exact methodologies and findings from PDFs.
-
-**Suggested Outline**:
-  - Hook: Show a grad student drowning in 50+ PDF tabs, then reveal the final synthesized matrix; state that this video solves the exact search query 'how to use ai for literature review' using zero-hallucination prompts in 10 minutes.
-  - Step-by-Step Workflow: Demo how to source papers using Consensus or Elicit, batch download the PDFs, and feed them into Claude 3.5 Sonnet using a specific multi-prompt system architecture.
-  - Real World Example: Walk through uploading 3 actual machine learning or social science papers and generating a comparative synthesis table live on screen, including checking for citation accuracy.
-  - Closing CTA: Tell viewers to download the exact prompt template in the description and subscribe for more AI academic productivity workflows before sending them to the next recommended video.
-
-**Tools to Demo**: Claude 3.5 Sonnet, Consensus.app, Elicit
-
-**Current Top Ranking Videos**:
-  - [Literature Review Using Claude AI](https://youtu.be/q-WzgzQ2tkA) — 3,542 views, 43d old
-  - [Literature Review + AI Tools - Here's What You Need to Know](https://youtu.be/vfJUBfeeAPw) — 6,060 views, 248d old
-  - [The fastest way to do your literature review with AI](https://youtu.be/O60Ha2woAZI) — 461,022 views, 801d old
-
----
-
-## #5: Best AI Tool for T-Shirt Design (2026 Test)
-
-**Target Search Query**: `best ai tool for t shirt design`
-
-**Competition Score**: 0.61/1.00 *(Lower is better)*
-
-**The Angle**: This video will directly compare the newest 2026 print-on-demand AI generators using a live blind test to crown the single most profitable tool.
-
-**Why we will win**: Current ranking videos rely on outdated 2024 interfaces and theory rather than live, side-by-side output tests. They also fail to show the crucial upscaling step required to make AI art print-ready at 300 DPI.
+**Why we will win**: Current ranking videos are either outdated by nearly two years or merely list generic tips without showing actual step-by-step use cases. They also fail to demonstrate how the AI features integrate into daily productivity workflows.
 
 **Suggested Outline**:
-  - Hook: Call out the frustration of blurry AI t-shirt prints and reveal the exact winning tool for 2026 in the first 30 seconds.
-  - Step-by-step workflow: Demonstrate the prompt-to-vector pipeline using the top 3 contenders.
-  - Real world example: Upload the generated designs directly onto a mock-up store (Printify/Printful) to prove commercial viability.
-  - Closing CTA: Direct viewers to the free prompt cheat sheet in the description and ask them to vote for their favorite design.
+  - 0:00 - Hook: Show the most mind-blowing AI feature in action and immediately address the search intent (30s)
+  - 1:00 - Step-by-Step Workflow: How to enable and set up Magic Portal and intent-based UI on the Honor X9c
+  - 3:30 - Real World Example: Using AI text generation, smart search, and photo editing to save 1 hour a day
+  - 6:00 - Closing CTA: Ask viewers which AI feature they will try first and prompt them to subscribe for more AI productivity hacks (30s)
 
-**Tools to Demo**: Midjourney v6, Leonardo.ai, Adobe Firefly v3
+**Tools to Demo**: Honor Magic Portal, Honor AI Eraser / Photo Editor, Intent-Based UI Smart Search
 
 **Current Top Ranking Videos**:
-  - [Which A.I. Makes The Best T-Shirt Designs (2026)](https://youtu.be/0KWulT_RCyw) — 25,120 views, 277d old
-  - [How To Actually Use AI To Design T-shirts](https://youtu.be/acdr_NZ4-V4) — 59,959 views, 459d old
-  - [The 3 Most Profitable A.I. T-Shirt Design Styles of 2026](https://youtu.be/klrA13vKXbU) — 26,809 views, 67d old
+  - [Honor X9c 5G AI feature , Magic Portal, intend based UI , search feature explained](https://youtu.be/Fp4PQEO_KlQ) — 104,513 views, 652d old
+  - [Top 10 Tips and Tricks Honor X9c you Need know](https://youtu.be/U6KtWDGxVbE) — 379,698 views, 697d old
+  - [How to Enable and Use AI on Honor X9d 5G](https://youtu.be/0zd0MkIzDbY) — 22,298 views, 335d old
 
 ---
