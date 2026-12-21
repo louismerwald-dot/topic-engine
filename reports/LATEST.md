@@ -1,130 +1,107 @@
-# Search Opportunity Report — 2026-12-20
+# Search Opportunity Report — 2026-12-21
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: How to Automate Draconic Fusion Crafting (Fast & Lag-Free)
+## #1: How to Use AI to Get a Job (Step-by-Step Blueprint)
 
-**Target Search Query**: `how to automate draconic fusion crafting`
+**Target Search Query**: `how to use ai to get a job`
 
-**Competition Score**: 0.50/1.00 *(Lower is better)*
+**Competition Score**: 0.49/1.00 *(Lower is better)*
 
-**The Angle**: By showcasing a modern, bulletproof Applied Energistics 2 (AE2) pattern setup that eliminates item loss and handles autocrafting requests instantly, this video outperforms complex and outdated tutorials.
+**The Angle**: This video will provide a live, over-the-shoulder execution of an end-to-end AI hiring workflow, bypassing generic advice to show exact prompts that land interviews in days.
 
-**Why we will win**: Current ranking videos rely on overly convoluted setups that frequently break or lose items during crafting ticks due to outdated AE2 mechanics. They also fail to provide clear, step-by-step UI configurations, leaving viewers frustrated and confused.
+**Why we will win**: Current ranking videos rely on generic theory, outdated 2026/2025 workflows, and superficial resume-building tips without showing how to automate the entire application loop. They fail to demonstrate how to bypass ATS filters using modern multi-modal AI agents.
 
 **Suggested Outline**:
-  - Hook + Address the Search Intent: Show the final result of instant Draconic Fusion crafting and promise a zero-loss, lag-free AE2 setup in under 10 minutes (30s)
-  - Step-by-step Workflow: Break down the exact AE2 pattern provider, interface, and storage bus placement required to feed injectors without clogging
-  - Real World Example: Demonstrate queuing up multiple chaotic fusion crafts and troubleshooting common item-overflow mistakes live
-  - Closing CTA: Ask viewers in the comments which modpack they are playing and prompt them to subscribe for more advanced automation guides (30s)
+  - Hook: Expose why traditional applications fail and show live proof of getting an interview response in 48 hours using AI (30s)
+  - Step 1: Scraping and tailoring your resume to the exact ATS requirements using advanced LLM prompts
+  - Step 2: Automating cold outreach and personalized recruiter messaging via AI agents
+  - Step 3: Simulating a live technical interview using voice-enabled AI to practice tough questions
+  - Closing CTA: Direct viewers to download the exact prompt template pack in the description (30s)
 
-**Tools to Demo**: Applied Energistics 2 (AE2), Draconic Evolution, Just Enough Items (JEI)
+**Tools to Demo**: ChatGPT Plus / Claude 3.5 Sonnet, Hunter.io combined with Perplexity AI, OpenAI Advanced Voice Mode
 
 **Current Top Ranking Videos**:
-  - [Simple Fusion Crafting Automation for AE2! | Draconic Evolution Automation](https://youtu.be/PiiPAZmOke8) — 47,361 views, 770d old
-  - [How to Automate Draconic Fusion Crafting with AE2 (2026 Guide)](https://youtu.be/tiyxNCuVjc8) — 11,133 views, 272d old
-  - [How to automate Draconic Evolution Fusion Crafting With Geno](https://youtu.be/4vnNEnnP5SQ) — 4,748 views, 290d old
+  - [The RIGHT Way To Use AI To Get A Job in 2026](https://youtu.be/UtbNQqHhnKY) — 25,130 views, 642d old
+  - [How to Use AI to Get a Job](https://youtu.be/QdGNGjKlqgA) — 8,208 views, 152d old
+  - [Using A.I. for Your Job Search in 2026](https://youtu.be/7SbGce4ZHq8) — 14,447 views, 285d old
 
 ---
 
-## #2: How to Automate Gross Beat in FL Studio 21 (Fast & Easy)
+## #2: How to Automate Charged Certus Quartz in AE2 (ATM10 Fast Guide)
 
-**Target Search Query**: `how to automate gross beat in fl studio`
+**Target Search Query**: `how to automate charged certus quartz`
 
-**Competition Score**: 0.55/1.00 *(Lower is better)*
+**Competition Score**: 0.56/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide the fastest, modern FL Studio 21 walkthrough focusing on the exact MIDI clip and plugin parameter methods that old tutorials completely overlook.
+**The Angle**: This video will provide a lightning-fast, zero-nonsense setup guide utilizing modern AE2 mechanics specifically tailored for All the Mods 10, beating outdated and bloated tutorials.
 
-**Why we will win**: The existing ranking videos are either nearly a decade old showing outdated FL Studio interfaces or are too theoretical and lack clear step-by-step visuals. They also fail to show modern shortcut workflows that save producers time.
+**Why we will win**: Current ranking videos are either outdated by years, overly bloated with unnecessary explanations, or fail to show a clean, lag-free automation layout for modern modpacks. They also lack clear visual guides on configuring the Energy Acceptor and Inscriber setups for maximum throughput.
 
 **Suggested Outline**:
-  - Hook + address the search intent by showing the final dramatic Gross Beat drop in action (30s)
-  - Step-by-step workflow: Opening Gross Beat, selecting the time/volume preset, and linking to controller or creating automation clips
-  - Real world example: Applying half-time and stutter effects to a live melody and tweaking the envelope curves
-  - Closing CTA: Asking viewers to subscribe for more FL Studio tips and drop their plugin questions below (30s)
+  - Hook + address the search intent by showing the final ultra-fast automated setup in the first 30 seconds (30s)
+  - Step-by-step workflow detailing required AE2 items, power management, and placing the Inscriber and Charger correctly
+  - Real world example demonstrating the ME Pattern Provider pushing items seamlessly into the system without clogging
+  - Closing CTA encouraging viewers to subscribe for more efficient ATM10 automation guides (30s)
 
-**Tools to Demo**: FL Studio 21, Image-Line Gross Beat, Sonnox Oxford Limiter
+**Tools to Demo**: Applied Energistics 2 Mod (AE2), All the Mods 10 (ATM10) Modpack, OBS Studio for clean screen-recording
 
 **Current Top Ranking Videos**:
-  - [how to automate gross beat in FL Studio 20](https://youtu.be/RwkhkvqIam4) — 58,689 views, 2454d old
-  - [Easily Automate Gross Beat in FL Studio (Tips)](https://youtu.be/SElSzGheVW0) — 21,418 views, 1020d old
-  - [How To Automate Gross Beat in FL Studio](https://youtu.be/9Jk-AZ9ivyo) — 72,861 views, 4347d old
+  - [Infinite Certus Quartz Dust, Charged Certus Quartz, and Fluix Crystal farm! [All the Mods 10]](https://youtu.be/YAXLc-5KLvE) — 111,469 views, 527d old
+  - [How To Get 'Charged Certus Quartz Crystals' | AE2 ATM10](https://youtu.be/DP-UGp-JIy4) — 4,587 views, 103d old
+  - [Autocrafting Charged Certus Quartz and Fluix Crystal in AE2 - Minecraft 1.20.1 tutorial](https://youtu.be/Qw9fFoVxzSQ) — 60,416 views, 1019d old
 
 ---
 
-## #3: How To Automate Souls ATM10 (Fast & Easy Setup)
+## #3: How To Use Parakeet Ai For Zoom Meeting
 
-**Target Search Query**: `how to automate souls atm10`
+**Target Search Query**: `how to use parakeet ai for zoom meeting`
 
-**Competition Score**: 0.58/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a lightning-fast, foolproof automated soul farm blueprint for ATM10 that cuts out unnecessary fluff and focuses purely on maximum efficiency.
-
-**Why we will win**: Existing videos are either too drawn-out in long let's play episodes or outdated, failing to showcase a clean, step-by-step modular build. They also neglect to explain the exact configuration settings needed to prevent server lag.
-
-**Suggested Outline**:
-  - Hook + direct demonstration of the fully automated ATM10 soul setup meeting search intent in 30 seconds.
-  - Step-by-step workflow covering required mods, block placement, and item piping for Forbidden Arcanus.
-  - Real-world example showing the system running at peak capacity with infinite souls being collected.
-  - Closing CTA encouraging viewers to subscribe for more high-efficiency ATM10 automated builds (30s).
-
-**Tools to Demo**: Minecraft (ATM10 Modpack), OBS Studio for gameplay capture, Notion for the step-by-step material checklist
+**Competition Score**: 0.56/1.00 *(Lower is better)*
 
 **Current Top Ranking Videos**:
-  - [Automated Soul Extractor - All The Mods 10](https://youtu.be/TpzzhhuGSJg) — 57,561 views, 816d old
-  - [Automatic Soul Farm | Forbidden Arcanus | ATM10 #forbiddenarcanus #minecraft #atm10 #tutorial](https://youtu.be/KuLnWrJHckA) — 13,219 views, 571d old
-  - [All The Mods 10 EP29 Infinite Souls & Eternal Items? Forbidden and Arcanus Automation!](https://youtu.be/5k0mK_JQVuA) — 222,213 views, 714d old
+  - [ParakeetAI Demo: Zoom](https://youtu.be/Kf6xJY_Sn8w) — 10,224 views, 343d old
+  - [How To Use Parakeet AI For Zoom Meeting Step By Step So You Do Not Waste Your Time](https://youtu.be/D_awF1EO54I) — 355 views, 34d old
+  - [ParakeetAI Web/Browser Version - How to Share a Screen on a Job Interview](https://youtu.be/StY9VwDMzjg) — 170,573 views, 699d old
 
 ---
 
-## #4: Best AI Tool for Diagrams (Stop Using Visio)
+## #4: Best Ai Tools For Job Application
 
-**Target Search Query**: `best ai tool for diagram`
+**Target Search Query**: `best ai tools for job application`
 
-**Competition Score**: 0.60/1.00 *(Lower is better)*
-
-**The Angle**: This video will cut through the clutter and reveal the single fastest, most accurate AI diagramming tool that actually generates editable, presentation-ready charts in seconds.
-
-**Why we will win**: Current ranking videos rely on outdated user interfaces, clunky workarounds, or tools that generate static images you cannot easily edit. They fail to show a frictionless end-to-end workflow from a simple text prompt to a professional, finished diagram.
-
-**Suggested Outline**:
-  - Hook viewers by instantly generating a complex system architecture diagram from a single text prompt in under 5 seconds, validating the search query.
-  - Compare the top 2 reigning AI diagram generators side-by-side, focusing heavily on export options, layout customization, and prompt accuracy.
-  - Walk through a real-world use case by transforming a messy meeting notes transcript into a clean, structured workflow diagram.
-  - Deliver a fast closing CTA asking viewers to drop their hardest diagramming challenge in the comments for a personalized AI prompt.
-
-**Tools to Demo**: Whimsical AI, Eraser.io, Lucidchart AI
+**Competition Score**: 0.57/1.00 *(Lower is better)*
 
 **Current Top Ranking Videos**:
-  - [FREE AI Diagram Tool — How to Create Any Diagram Using AI (Visio Alternative)](https://youtu.be/Vn-2b4SZCDs) — 24,222 views, 145d old
-  - [AI Generated Diagrams In 4 Simple Steps](https://youtu.be/wOuMekbRRkI) — 10,630 views, 326d old
-  - [This Top 6 Tools to Turn Code into Beautiful Diagrams #devops #bigdata #ai #diagram #design](https://youtu.be/jTWbGuJcSI8) — 387,396 views, 944d old
+  - [5 AI Tools Every Job Seeker Should Be Using!](https://youtu.be/eAP9Vbo0ykw) — 120,307 views, 1011d old
+  - [Using A.I. for Your Job Search in 2026](https://youtu.be/7SbGce4ZHq8) — 14,447 views, 285d old
+  - [Automate Your Job Search Through AI Agent Ft. Jobright AI | Find Jobs - Custom Resume - Auto Apply](https://youtu.be/m7bVkcB6p2I) — 81,607 views, 545d old
 
 ---
 
-## #5: How to Use AI in Honor X9c: Hidden Features Revealed!
+## #5: Best AI Tool for UPSC Mains (2025 Workflow)
 
-**Target Search Query**: `how to use ai in honor x9c`
+**Target Search Query**: `best ai tool for upsc mains`
 
-**Competition Score**: 0.61/1.00 *(Lower is better)*
+**Competition Score**: 0.57/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a fast-paced, screen-recorded masterclass on the Honor X9c's AI features, directly solving user intent by showing real-world productivity workflows that older videos ignore.
+**The Angle**: Instead of treating AI as a generic essay writer, demonstrate a strict, exam-validated multi-tool workflow specifically engineered to map standard current affairs to GS Paper 1-4 syllabus points in seconds.
 
-**Why we will win**: Current ranking videos are either outdated by nearly two years or merely list generic tips without showing actual step-by-step use cases. They also fail to demonstrate how the AI features integrate into daily productivity workflows.
+**Why we will win**: Current top-ranking videos are outdated, focusing on basic prompts rather than actual execution workflows for the new syllabus demands. They completely fail to show a live, step-by-step screen recording of how to structure an actual Mains answer using AI without sounding robotic.
 
 **Suggested Outline**:
-  - 0:00 - Hook: Show the most mind-blowing AI feature in action and immediately address the search intent (30s)
-  - 1:00 - Step-by-Step Workflow: How to enable and set up Magic Portal and intent-based UI on the Honor X9c
-  - 3:30 - Real World Example: Using AI text generation, smart search, and photo editing to save 1 hour a day
-  - 6:00 - Closing CTA: Ask viewers which AI feature they will try first and prompt them to subscribe for more AI productivity hacks (30s)
+  - Hook: Expose why 99% of aspirants use ChatGPT wrong for UPSC and reveal the exact AI stack needed for Mains (30s)
+  - Step-by-step workflow: Live screen record how to feed editorials into Perplexity/Claude to extract multidimensional points (Social, Economic, Ethical)
+  - Real-world example: Take a live PYQ (Previous Year Question) from GS Paper 2 and build a high-scoring structured answer using the AI tool in under 3 minutes
+  - Closing CTA: Remind viewers to use AI as an amplifier, not a replacement, and direct them to download the free prompt template in the description (30s)
 
-**Tools to Demo**: Honor Magic Portal, Honor AI Eraser / Photo Editor, Intent-Based UI Smart Search
+**Tools to Demo**: Perplexity AI, Claude 3.5 Sonnet, Notion AI
 
 **Current Top Ranking Videos**:
-  - [Honor X9c 5G AI feature , Magic Portal, intend based UI , search feature explained](https://youtu.be/Fp4PQEO_KlQ) — 104,513 views, 652d old
-  - [Top 10 Tips and Tricks Honor X9c you Need know](https://youtu.be/U6KtWDGxVbE) — 379,698 views, 697d old
-  - [How to Enable and Use AI on Honor X9d 5G](https://youtu.be/0zd0MkIzDbY) — 22,298 views, 335d old
+  - [Best AI tools to help you clear UPSC CSE | Do not ignore this tech](https://youtu.be/3tNad6Rci_0) — 77,939 views, 458d old
+  - [99% of UPSC aspirants are using AI wrong](https://youtu.be/FPsNEWJXRPk) — 57,160 views, 147d old
+  - [How to use AI for UPSC? | Perplexity AI](https://youtu.be/XqECBoUCR0M) — 81,551 views, 835d old
 
 ---
