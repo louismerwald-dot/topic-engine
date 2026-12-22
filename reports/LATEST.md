@@ -1,107 +1,82 @@
-# Search Opportunity Report — 2026-12-21
+# Search Opportunity Report — 2026-12-22
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: How to Use AI to Get a Job (Step-by-Step Blueprint)
+## #1: How to Use AI to Help With ADHD (The Ultimate Setup)
 
-**Target Search Query**: `how to use ai to get a job`
+**Target Search Query**: `how to use ai to help with adhd`
 
-**Competition Score**: 0.49/1.00 *(Lower is better)*
+**Competition Score**: 0.46/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a live, over-the-shoulder execution of an end-to-end AI hiring workflow, bypassing generic advice to show exact prompts that land interviews in days.
+**The Angle**: Instead of treating AI like a generic chatbot, this video provides a plug-and-play prompt system specifically engineered for executive dysfunction and time blindness.
 
-**Why we will win**: Current ranking videos rely on generic theory, outdated 2026/2025 workflows, and superficial resume-building tips without showing how to automate the entire application loop. They fail to demonstrate how to bypass ATS filters using modern multi-modal AI agents.
+**Why we will win**: The current ranking videos rely heavily on vague theories about AI or outdated ChatGPT interfaces that overwhelm users with ADHD. They fail to provide concrete, friction-free copy-paste workflows that handle task paralysis in real-time.
 
 **Suggested Outline**:
-  - Hook: Expose why traditional applications fail and show live proof of getting an interview response in 48 hours using AI (30s)
-  - Step 1: Scraping and tailoring your resume to the exact ATS requirements using advanced LLM prompts
-  - Step 2: Automating cold outreach and personalized recruiter messaging via AI agents
-  - Step 3: Simulating a live technical interview using voice-enabled AI to practice tough questions
-  - Closing CTA: Direct viewers to download the exact prompt template pack in the description (30s)
+  - Hook + address the search intent by showing how AI bypasses ADHD executive dysfunction in under 30 seconds
+  - Step-by-step workflow: Setting up your AI 'Executive Assistant' with custom instructions for dopamine-friendly task breakdown
+  - Real world example: Live screen-record of turning a massive, overwhelming project into a 3-step checklist using voice-to-text
+  - Closing CTA (30s): Directing viewers to grab the free prompt template in the description and subscribe for more ADHD tech hacks
 
-**Tools to Demo**: ChatGPT Plus / Claude 3.5 Sonnet, Hunter.io combined with Perplexity AI, OpenAI Advanced Voice Mode
+**Tools to Demo**: ChatGPT Voice Mode, Goblin.tools, Motion AI
 
 **Current Top Ranking Videos**:
-  - [The RIGHT Way To Use AI To Get A Job in 2026](https://youtu.be/UtbNQqHhnKY) — 25,130 views, 642d old
-  - [How to Use AI to Get a Job](https://youtu.be/QdGNGjKlqgA) — 8,208 views, 152d old
-  - [Using A.I. for Your Job Search in 2026](https://youtu.be/7SbGce4ZHq8) — 14,447 views, 285d old
+  - [How I Use ChatGPT to Manage My ADHD (Without Replacing Therapy)](https://youtu.be/gcCrqDDEiQY) — 3,028 views, 138d old
+  - [AI for ADHD: Part 1: What It Can Actually Do for Your Brain](https://youtu.be/42KsiKnuC2w) — 9,388 views, 312d old
+  - [Unlock ADHD Clarity: AI Assistant for Your Brain! #adhdwomen #adhdbrain #adhd](https://youtu.be/XZvZkH9l3zA) — 15,840 views, 642d old
 
 ---
 
-## #2: How to Automate Charged Certus Quartz in AE2 (ATM10 Fast Guide)
+## #2: Best Ai Tool For Electrical Engineering
 
-**Target Search Query**: `how to automate charged certus quartz`
+**Target Search Query**: `best ai tool for electrical engineering`
 
-**Competition Score**: 0.56/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a lightning-fast, zero-nonsense setup guide utilizing modern AE2 mechanics specifically tailored for All the Mods 10, beating outdated and bloated tutorials.
-
-**Why we will win**: Current ranking videos are either outdated by years, overly bloated with unnecessary explanations, or fail to show a clean, lag-free automation layout for modern modpacks. They also lack clear visual guides on configuring the Energy Acceptor and Inscriber setups for maximum throughput.
-
-**Suggested Outline**:
-  - Hook + address the search intent by showing the final ultra-fast automated setup in the first 30 seconds (30s)
-  - Step-by-step workflow detailing required AE2 items, power management, and placing the Inscriber and Charger correctly
-  - Real world example demonstrating the ME Pattern Provider pushing items seamlessly into the system without clogging
-  - Closing CTA encouraging viewers to subscribe for more efficient ATM10 automation guides (30s)
-
-**Tools to Demo**: Applied Energistics 2 Mod (AE2), All the Mods 10 (ATM10) Modpack, OBS Studio for clean screen-recording
+**Competition Score**: 0.52/1.00 *(Lower is better)*
 
 **Current Top Ranking Videos**:
-  - [Infinite Certus Quartz Dust, Charged Certus Quartz, and Fluix Crystal farm! [All the Mods 10]](https://youtu.be/YAXLc-5KLvE) — 111,469 views, 527d old
-  - [How To Get 'Charged Certus Quartz Crystals' | AE2 ATM10](https://youtu.be/DP-UGp-JIy4) — 4,587 views, 103d old
-  - [Autocrafting Charged Certus Quartz and Fluix Crystal in AE2 - Minecraft 1.20.1 tutorial](https://youtu.be/Qw9fFoVxzSQ) — 60,416 views, 1019d old
+  - [🥇 TOP 5 Best AI Tools for Electrical Engineering 2026 | Artificial Intelligence Tools for Engineers](https://youtu.be/OtvetsN8n8w) — 15,119 views, 347d old
+  - [5 Best AI Tools for Electrical Engineering (Full Guide)](https://youtu.be/A7jHl-453MI) — 1,075 views, 112d old
+  - [Top 10 AI Tools for Electrical Engineering | Transforming the Field](https://youtu.be/Z3l-MHpFciw) — 72,742 views, 1081d old
 
 ---
 
-## #3: How To Use Parakeet Ai For Zoom Meeting
+## #3: Chatgpt For Meeting Minutes
 
-**Target Search Query**: `how to use parakeet ai for zoom meeting`
+**Target Search Query**: `chatgpt for meeting minutes`
 
 **Competition Score**: 0.56/1.00 *(Lower is better)*
 
 **Current Top Ranking Videos**:
-  - [ParakeetAI Demo: Zoom](https://youtu.be/Kf6xJY_Sn8w) — 10,224 views, 343d old
-  - [How To Use Parakeet AI For Zoom Meeting Step By Step So You Do Not Waste Your Time](https://youtu.be/D_awF1EO54I) — 355 views, 34d old
-  - [ParakeetAI Web/Browser Version - How to Share a Screen on a Job Interview](https://youtu.be/StY9VwDMzjg) — 170,573 views, 699d old
+  - [How to Use ChatGPT for Meeting Minutes in 2026](https://youtu.be/56pilLKRGJc) — 42,983 views, 590d old
+  - [Revolutionize your Meeting Minutes with ChatGPT: AI-powered note-taking made easy!](https://youtu.be/szdXDuBl4xA) — 128,752 views, 1372d old
+  - [How To Use ChatGPT For Meeting Notes [2026 Full Guide]](https://youtu.be/Dg4A4ebfk8o) — 1,392 views, 212d old
 
 ---
 
-## #4: Best Ai Tools For Job Application
+## #4: How To Automate Bpm In Fl Studio
 
-**Target Search Query**: `best ai tools for job application`
+**Target Search Query**: `how to automate bpm in fl studio`
+
+**Competition Score**: 0.56/1.00 *(Lower is better)*
+
+**Current Top Ranking Videos**:
+  - [HOW TO *CORRECTLY* AUTOMATE BPM IN FL STUDIO 🎶🎶🎶](https://youtu.be/3S6kPXRNMGQ) — 170,670 views, 1158d old
+  - [Automate BPM in FL Studio the EASY Way [2025]](https://youtu.be/uEAOdB5WuuQ) — 28,980 views, 921d old
+  - [FL Studio: How to Automate Tempo (Tutorial)](https://youtu.be/aikl7FH5ZO8) — 5,600 views, 671d old
+
+---
+
+## #5: Chatgpt For Options Trading
+
+**Target Search Query**: `chatgpt for options trading`
 
 **Competition Score**: 0.57/1.00 *(Lower is better)*
 
 **Current Top Ranking Videos**:
-  - [5 AI Tools Every Job Seeker Should Be Using!](https://youtu.be/eAP9Vbo0ykw) — 120,307 views, 1011d old
-  - [Using A.I. for Your Job Search in 2026](https://youtu.be/7SbGce4ZHq8) — 14,447 views, 285d old
-  - [Automate Your Job Search Through AI Agent Ft. Jobright AI | Find Jobs - Custom Resume - Auto Apply](https://youtu.be/m7bVkcB6p2I) — 81,607 views, 545d old
-
----
-
-## #5: Best AI Tool for UPSC Mains (2025 Workflow)
-
-**Target Search Query**: `best ai tool for upsc mains`
-
-**Competition Score**: 0.57/1.00 *(Lower is better)*
-
-**The Angle**: Instead of treating AI as a generic essay writer, demonstrate a strict, exam-validated multi-tool workflow specifically engineered to map standard current affairs to GS Paper 1-4 syllabus points in seconds.
-
-**Why we will win**: Current top-ranking videos are outdated, focusing on basic prompts rather than actual execution workflows for the new syllabus demands. They completely fail to show a live, step-by-step screen recording of how to structure an actual Mains answer using AI without sounding robotic.
-
-**Suggested Outline**:
-  - Hook: Expose why 99% of aspirants use ChatGPT wrong for UPSC and reveal the exact AI stack needed for Mains (30s)
-  - Step-by-step workflow: Live screen record how to feed editorials into Perplexity/Claude to extract multidimensional points (Social, Economic, Ethical)
-  - Real-world example: Take a live PYQ (Previous Year Question) from GS Paper 2 and build a high-scoring structured answer using the AI tool in under 3 minutes
-  - Closing CTA: Remind viewers to use AI as an amplifier, not a replacement, and direct them to download the free prompt template in the description (30s)
-
-**Tools to Demo**: Perplexity AI, Claude 3.5 Sonnet, Notion AI
-
-**Current Top Ranking Videos**:
-  - [Best AI tools to help you clear UPSC CSE | Do not ignore this tech](https://youtu.be/3tNad6Rci_0) — 77,939 views, 458d old
-  - [99% of UPSC aspirants are using AI wrong](https://youtu.be/FPsNEWJXRPk) — 57,160 views, 147d old
-  - [How to use AI for UPSC? | Perplexity AI](https://youtu.be/XqECBoUCR0M) — 81,551 views, 835d old
+  - [How to Use ChatGPT to Improve Your Options Trading](https://youtu.be/Ko9E9OFYsf8) — 159,177 views, 511d old
+  - [I Used ChatGPT to Find the Best Option Trades… Here’s What Happened!](https://youtu.be/viEB1gRHg4M) — 3,967 views, 662d old
+  - [The ChatGPT Trading Masterclass You Won't Find Anywhere Else (News | Options | Psychology)](https://youtu.be/PdLgzRipSD8) — 76,391 views, 409d old
 
 ---
