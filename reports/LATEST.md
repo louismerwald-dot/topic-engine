@@ -1,106 +1,118 @@
-# Search Opportunity Report — 2026-12-23
+# Search Opportunity Report — 2026-12-24
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: ChatGPT for Network Engineers: Stop Doing Manual Configs!
+## #1: ChatGPT for Human Resources: The Ultimate 2024 Workflow Guide
 
-**Target Search Query**: `chatgpt for network engineer`
+**Target Search Query**: `chatgpt for human resources`
 
-**Competition Score**: 0.44/1.00 *(Lower is better)*
+**Competition Score**: 0.46/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a live, hands-on terminal workflow demonstrating how to generate, parse, and troubleshoot Cisco/Juniper configurations in seconds using modern LLMs.
+**The Angle**: This video will provide actionable, copy-pasteable prompt engineering frameworks specifically built for modern HR professionals that bypass generic theory.
 
-**Why we will win**: Existing videos are too theoretical, relying on outdated ChatGPT UI and basic conceptual talk without showing actual CLI output generation. They fail to address how to handle prompt hallucination when generating complex routing protocols or access control lists.
-
-**Suggested Outline**:
-  - Hook + Address Search Intent: Why typing out manual CLI commands is costing you hours, and what modern network engineers are doing instead (30s)
-  - Step-by-Step Workflow: Structuring the ultimate system prompt for network automation, defining constraints, and enforcing output formats
-  - Real-World Example: Generating a multi-site OSPF and BGP configuration, then feeding a live debug error log into ChatGPT to fix a subnet mismatch instantly
-  - Closing CTA: Ask viewers to drop their worst networking configuration nightmare in the comments for a custom prompt, and subscribe for more AI workflows (30s)
-
-**Tools to Demo**: ChatGPT (GPT-4o), Claude 3.5 Sonnet, VS Code with Terminal
-
-**Current Top Ranking Videos**:
-  - [How To Use LLMs (ChatGPT And Claude) For Network Engineers [Step By Step Guide]](https://youtu.be/UizU-fvwiSI) — 1,267 views, 73d old
-  - [How to use LLMs (ChatGPT and Claude) for Network Engineers](https://youtu.be/g0KQ7bODadg) — 13,367 views, 825d old
-  - [Is ChatGPT smarter than average Network Engineers?](https://youtu.be/xgQ0JcpAoz4) — 2,100 views, 1400d old
-
----
-
-## #2: How to Use AI for College (Ethically & Without Getting Banned)
-
-**Target Search Query**: `how to use ai for college`
-
-**Competition Score**: 0.53/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a modern, ethical, and hyper-practical blueprint for using current AI tools to drastically cut down study time without crossing into academic dishonesty.
-
-**Why we will win**: The current ranking videos are either years out of date with old ChatGPT interfaces, overly theoretical, or focus strictly on warnings rather than actionable workflows. None of them demonstrate modern, multi-tool student productivity stacks for 2024.
+**Why we will win**: The current ranking videos are either outdated by years using obsolete ChatGPT interfaces or rely on vague, high-level theory instead of real-world workflows. They completely fail to show actual prompt inputs and live output generation for sensitive HR tasks like policy writing and performance reviews.
 
 **Suggested Outline**:
-  - Hook + Address the Search Intent: Acknowledge the fear of using AI in college and promise a legit, zero-cheat framework to save 10+ hours a week (30s).
-  - Step-by-Step Workflow: Break down the ultimate 3-step AI student stack for research synthesis, note-taking, and flashcard generation.
-  - Real World Example: Live screen-recording taking a messy 50-page PDF syllabus and turning it into an optimized weekly study schedule in under 2 minutes.
-  - Closing CTA: Ask viewers to comment their hardest college class and subscribe for more ethical AI productivity tips (30s).
+  - Section 1: Hook with real HR pain points and instantly deliver on the search intent by showing what ChatGPT can do for HR in under 60 seconds.
+  - Section 2: Step-by-step workflow covering the top 3 HR use cases: drafting unbiased job descriptions, generating compliance-safe policies, and structuring performance reviews.
+  - Section 3: Real world example showing a live screen recording of prompting ChatGPT to handle a difficult employee termination communication scenario safely.
+  - Section 4: Closing CTA asking viewers to comment their toughest HR bottleneck for a custom prompt reply and subscribing for more productivity workflows.
 
-**Tools to Demo**: ChatGPT, Perplexity AI, NotebookLM
+**Tools to Demo**: ChatGPT Plus (GPT-4o), Notion AI for HR Knowledge Base, Claude 3.5 Sonnet for document drafting
 
 **Current Top Ranking Videos**:
-  - [How to use ChatGPT and other AI tools as a college student...WITHOUT CHEATING](https://youtu.be/VR9X9kRdgbk) — 91,459 views, 1240d old
-  - [Before You Use AI in College… Think About This](https://youtu.be/LM28iw1Zlqc) — 899 views, 239d old
-  - [The Right Way to Use AI in College (According to a Professor)](https://youtu.be/4Ga9wIohu3I) — 6,437 views, 314d old
+  - [ChatGPT for Human Resources - Cool Things HR Pros Can Do With ChatGPT](https://youtu.be/MtQHEaUxFIk) — 21,174 views, 1401d old
+  - [How To Use ChatGPT For Human Resources In ChatGPT [2026 Full Guide]](https://youtu.be/e0GzlDNOM2s) — 139 views, 213d old
+  - [ChatGPT for HR (no fluff - just practical examples)](https://youtu.be/WYvibOqglAI) — 5,079 views, 1161d old
 
 ---
 
-## #3: How To Automate Redstone Create
+## #2: Best Ai Tool For Tattoo Design
 
-**Target Search Query**: `how to automate redstone create`
+**Target Search Query**: `best ai tool for tattoo design`
 
-**Competition Score**: 0.54/1.00 *(Lower is better)*
+**Competition Score**: 0.52/1.00 *(Lower is better)*
 
 **Current Top Ranking Videos**:
-  - [I AUTOMATED Redstone Production Minecraft Create Mod!](https://youtu.be/NCGmG7SOX-w) — 9,264 views, 1003d old
-  - [A COMPACT Create Mod REDSTONE FARM | Create Mod Block-by-block TUTORIAL](https://youtu.be/xsdrFGy-pVo) — 49,350 views, 803d old
-  - [This is the FASTEST Redstone Farm in the Create Mod #minecraft #createmod #Redstone](https://youtu.be/1na_14DHGM8) — 62,101 views, 829d old
+  - [Using Ai to Create Tattoos](https://youtu.be/fsu_Xhh_3-4) — 61,013 views, 722d old
+  - [3 Best Free AI Tattoo Generator - How to Use AI Tattoo Design Tools in 2026](https://youtu.be/JNXYTjBIbCc) — 1,720 views, 151d old
+  - [AI Assisted Tattoo Inspiration: How to Generate Ideas for ANY Subject!](https://youtu.be/G7mJ2wEm5G0) — 28,396 views, 1400d old
 
 ---
 
-## #4: How to Use AI for Dating Apps (The Exact Prompt Strategy)
+## #3: How to Use AI for Digital Marketing (Step-by-Step in 2024)
 
-**Target Search Query**: `how to use ai for dating apps`
+**Target Search Query**: `how to use ai for digital marketing`
 
-**Competition Score**: 0.56/1.00 *(Lower is better)*
+**Competition Score**: 0.58/1.00 *(Lower is better)*
 
-**The Angle**: Provide a tactical, ethical, step-by-step masterclass on leveraging modern AI tools to optimize dating app bios, pick-up lines, and photo selection for real-world matching success.
+**The Angle**: This video will provide a live, over-the-shoulder execution of a modern AI marketing stack rather than just listing abstract concepts or outdated tools.
 
-**Why we will win**: Current videos are either high-level news reports about the trend or gimmicky reaction vlogs without actionable advice. They completely fail to provide a modern, repeatable workflow or actual working prompts that viewers can copy and paste today.
+**Why we will win**: The current ranking videos are either years out of date with deprecated software or focus too heavily on high-level business theory instead of practical execution. They fail to show a connected, real-world workflow that a solo marketer can copy today.
 
 **Suggested Outline**:
-  - Hook the viewer by showing live proof of AI-generated Hinge/Tinder matches, then immediately validate the search intent by promising a zero-cringe, authentic AI dating toolkit in under 10 minutes.
-  - Walk through the exact 3-step prompt framework: analyzing your own personality traits, feeding them into an LLM to generate witty, non-generic bios, and avoiding common AI traps.
-  - Show a live screen-record of using AI vision tools to score, filter, and select the highest-converting profile photos based on psychology and aesthetic appeal.
-  - Wrap up with a rapid-fire checklist on ethical AI usage in dating and a strong CTA to subscribe for more hidden productivity and lifestyle hacks.
+  - Hook + address the search intent by showing live campaign results and mapping out the exact 3-step AI workflow (30s)
+  - Step-by-step workflow: Audience research and content ideation using LLMs
+  - Real-world example: Automating ad copy generation and visual asset creation live on screen
+  - Closing CTA: Prompting viewers to download the free prompt template and subscribe (30s)
 
-**Tools to Demo**: ChatGPT, Claude, Photoleap
+**Tools to Demo**: ChatGPT, Midjourney, Jasper AI
 
 **Current Top Ranking Videos**:
-  - [The use of AI on dating apps](https://youtu.be/cLYlqEeCmVQ) — 1,341 views, 62d old
-  - [AI Photos Got Me Hinge Matches (No One Knew 😳)](https://youtu.be/OHjXaFwTzO8) — 10,824 views, 592d old
-  - [AI Dating is Here, But Getting Users to Pay is Another Story](https://youtu.be/DAOYVj9BzUE) — 10,964 views, 69d old
+  - [How To Use AI to Start, Build & Grow Your Small Business (20 AI Marketing Tools!)](https://youtu.be/nkuPUJVzB_E) — 206,225 views, 687d old
+  - [How To Use AI in Digital Marketing? | Artificial Intelligence in Digital Marketing](https://youtu.be/HkdDZ10q26g) — 4,010 views, 1689d old
+  - [How I'd Start an AI Marketing Agency in 2026 (For Complete Beginners)](https://youtu.be/Ze-IqS-UoFA) — 57,538 views, 211d old
 
 ---
 
-## #5: How To Use Ai To Send Job Applications
+## #4: How to Use AI in Google Sheets (The Ultimate 2024 Guide)
 
-**Target Search Query**: `how to use ai to send job applications`
+**Target Search Query**: `how to use ai in sheets`
+
+**Competition Score**: 0.58/1.00 *(Lower is better)*
+
+**The Angle**: This video will provide a unified, hands-on masterclass combining native Gemini features and powerful third-party extensions like Claude to automate complex spreadsheet workflows in minutes.
+
+**Why we will win**: Existing videos are either outdated regarding the newest Google Workspace AI sidepanel rollouts or narrowly focus on just one tool without showing practical, multi-step automations. They also tend to be overly theoretical rather than showing live prompt-to-sheet executions.
+
+**Suggested Outline**:
+  - Hook + address the search intent (30s): Stop writing formulas manually; show a stunning 5-second AI automation result and promise the exact blueprint to replicate it.
+  - Section 2: Native Google Gemini in Sheets setup, sidepanel activation, and basic prompt-to-table generation.
+  - Section 3: Advanced third-party AI integration (using Claude via extensions) for complex data analysis, cleaning messy datasets, and writing intricate Apps Script code.
+  - Section 4: Closing CTA (30s): Summary of the ultimate workflow, prompt template freebie mention, and asking viewers their favorite AI tool.
+
+**Tools to Demo**: Google Workspace Gemini Sidepanel, Claude for Sheets Add-on, ChatGPT Data Analyst Extensions
+
+**Current Top Ranking Videos**:
+  - [How to Use Claude in Google Sheets](https://youtu.be/nEt2GuinJjA) — 25,473 views, 21d old
+  - [How to Use Gemini in Google Sheets | Complete Gemini in Sheets Tutorial](https://youtu.be/hPglmtJqv7k) — 123,571 views, 532d old
+  - [Work Smarter with Google Sheets AI (Spreadsheet Gemini AI Tutorial)](https://youtu.be/QiRUQBwA4EA) — 122,217 views, 722d old
+
+---
+
+## #5: The Best AI Tool for Making YouTube Videos in 2024
+
+**Target Search Query**: `best ai tool for making youtube videos`
 
 **Competition Score**: 0.59/1.00 *(Lower is better)*
 
+**The Angle**: Instead of listing a generic, overwhelming 10-tool roundup like the old videos, this video focuses on a single, unified end-to-end AI workflow that creates a finished YouTube video in under 10 minutes.
+
+**Why we will win**: Current ranking videos rely on outdated user interfaces from years ago and waste time reviewing generic text-to-speech tools instead of complete video creation suites. They are also too theoretical and fail to show a live, unedited screen recording of the workflow in action.
+
+**Suggested Outline**:
+  - Hook: Call out the frustration of spending days editing and reveal the exact AI tool that replaces a traditional editing workflow (30s)
+  - Step-by-step workflow: Live screen-record setting up the project, auto-generating the script, selecting b-roll, and applying captions
+  - Real world example: Take a raw, trending niche topic and watch the AI turn it into a fully polished YouTube short or long-form video in real-time
+  - Closing CTA: Ask viewers which step surprised them most and direct them to the pinned comment for the free tool link (30s)
+
+**Tools to Demo**: Opus Clip, InVideo AI, ElevenLabs
+
 **Current Top Ranking Videos**:
-  - [I Applied to 100 Jobs in 5 Minutes Using AI | AI Apply](https://youtu.be/o6Nw1Qr6uvo) — 88,503 views, 404d old
-  - [Apply to 1000+ Jobs with AI |  FIND A JOB FAST](https://youtu.be/4nLTgL3q1UA) — 229,961 views, 741d old
-  - [How I Use Claude AI for Job Applications in 2026](https://youtu.be/mTLDhSy4Fr0) — 43,682 views, 89d old
+  - [The Best AI Tool for Making YouTube Videos (2026)](https://youtu.be/x7ne4LqKCl0) — 99,266 views, 164d old
+  - [Top 8 AI Tools To Create KILLER YouTube Videos](https://youtu.be/hUoYR9b3lzA) — 184,810 views, 934d old
+  - [3 AI Video Generators for FREE & UNLIMITED Videos in 2027](https://youtu.be/iFo_H2-b9XU) — 28,261 views, 1d old
 
 ---
