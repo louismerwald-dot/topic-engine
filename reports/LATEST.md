@@ -1,130 +1,106 @@
-# Search Opportunity Report — 2026-12-26
+# Search Opportunity Report — 2026-12-27
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: Best AI Tools for Network Engineers in 2024 (Stop Doing This Manually)
+## #1: ChatGPT for Real Estate Investors: The 2024 Workflow
 
-**Target Search Query**: `best ai tools for network engineer`
+**Target Search Query**: `chatgpt for real estate investors`
+
+**Competition Score**: 0.41/1.00 *(Lower is better)*
+
+**The Angle**: Instead of generic AI writing tips, this video provides a copy-paste prompt engineering system specifically designed to underwrite deals and draft investor outreach in minutes.
+
+**Why we will win**: Current videos rely on outdated ChatGPT prompts and only scratch the surface of theoretical use cases without showing actual deal analysis. They also suffer from poor screen recordings of old user interfaces that don't reflect modern GPT-4 capabilities.
+
+**Suggested Outline**:
+  - Hook + Address Search Intent: Stop using ChatGPT like a toy; here is the exact system real estate investors use to analyze deals in seconds (30s).
+  - Step-by-Step Workflow: Breaking down the three core prompts for deal underwriting, lease agreement review, and cold email outreach.
+  - Real World Example: Live screen recording inputting a real MLS listing and analyzing cash flow, cap rate, and rehab estimates on the fly.
+  - Closing CTA: Grab the free copy-paste prompt sheet in the description and subscribe for more AI real estate hacks (30s).
+
+**Tools to Demo**: ChatGPT (GPT-4o), Zillow / Redfin (for live property data input), Google Sheets (for data export validation)
+
+**Current Top Ranking Videos**:
+  - [8 Genius ChatGPT Hacks for Real Estate Investors](https://youtu.be/37hbQgYdGIU) — 3,141 views, 531d old
+  - [5 Ways to Use ChatGPT for Real Estate Investors](https://youtu.be/e-q9_DBvk8w) — 6,930 views, 478d old
+  - [I Tried ChatGPT for Real Estate Investment Analysis](https://youtu.be/ija3wP4hMEM) — 569 views, 436d old
+
+---
+
+## #2: Chatgpt For Virtual Assistant Tasks Productivity Tutorial
+
+**Target Search Query**: `chatgpt for virtual assistant tasks productivity tutorial`
+
+**Competition Score**: 0.46/1.00 *(Lower is better)*
+
+**Current Top Ranking Videos**:
+  - [How To Delegate Tasks To Your Virtual Assistant With ChatGPT](https://youtu.be/vJ1yfvIV_no) — 1,494 views, 1319d old
+  - [How To Use ChatGPT With Your Virtual Assistant](https://youtu.be/gdwclxoiwe0) — 1,463 views, 1312d old
+  - [How to Use ChatGPT to Land a Remote Job (Step-by-Step Tutorial for VAs)](https://youtu.be/pf6uBTkr8PQ) — 21,072 views, 570d old
+
+---
+
+## #3: Use ChatGPT for Fantasy Football Like a Pro (Draft & Waiver Secrets)
+
+**Target Search Query**: `chatgpt for fantasy football`
+
+**Competition Score**: 0.51/1.00 *(Lower is better)*
+
+**The Angle**: This video will provide a live, zero-to-hero blueprint on feeding precise league settings into ChatGPT to generate a foolproof draft sheet and weekly waiver wire strategy.
+
+**Why we will win**: The current ranking videos rely on generic prompts that spit out obvious advice like 'draft Christian McCaffrey first.' They completely fail to show how to upload custom league scoring sheets or use advanced prompting for snake vs. auction drafts.
+
+**Suggested Outline**:
+  - Hook: Why generic AI fantasy advice fails and how a custom prompt setup instantly gives you an unfair league advantage in under 30 seconds.
+  - Step-by-Step Workflow: How to feed your exact league scoring rules, roster requirements, and ranking philosophies into ChatGPT to create a custom draft cheat sheet.
+  - Real-World Example: Live screen recording of a mock draft scenario where ChatGPT helps pivot picks based on positional run strategies and mid-round sleepers.
+  - Closing CTA: Tell viewers to drop their league scoring type in the comments for a custom prompt, and subscribe for more AI productivity hacks.
+
+**Tools to Demo**: ChatGPT (GPT-4o with Custom Instructions), Fantasy Football Calculator or Sleeper App
+
+**Current Top Ranking Videos**:
+  - [How To Use ChatGPT For Fantasy Football [2026 Full Guide]](https://youtu.be/wgf1gzVjrjg) — 3,103 views, 219d old
+  - [Use ChatGPT to Draft a Better Fantasy Football Team](https://youtu.be/n1TAEitETAw) — 2,440 views, 137d old
+  - [How to Use ChatGPT for Fantasy Football - Easy Guide 2026](https://youtu.be/f9PZz4Vz-5k) — 575 views, 275d old
+
+---
+
+## #4: Best Ai For Kids
+
+**Target Search Query**: `best ai for kids`
 
 **Competition Score**: 0.54/1.00 *(Lower is better)*
 
-**The Angle**: Provide a modern, hands-on demonstration of current AI tools actively generating network configurations and troubleshooting live topologies, bypassing theoretical fluff.
-
-**Why we will win**: Current videos rely on outdated 2023 interfaces and talk abstractly about whether AI will replace engineers instead of showing practical CLI and automation workflows. They also lack clear, copy-pasteable prompts that network professionals can use immediately.
-
-**Suggested Outline**:
-  - Hook: Show a painful 2-hour manual VLAN configuration reduced to 30 seconds using AI, directly answering the search query (30s)
-  - Step-by-step workflow: Live screen-share of generating, validating, and debugging Cisco/Juniper configs using specialized network AI models
-  - Real-world example: Troubleshooting a simulated BGP route leak error live using an AI assistant to parse log files
-  - Closing CTA: Direct viewers to download the prompt sheet in the description and subscribe for more network automation guides (30s)
-
-**Tools to Demo**: ChatGPT Plus with Advanced Data Analysis, GitHub Copilot for Ansible scripts, Netmiko-integrated custom GPTs
-
 **Current Top Ranking Videos**:
-  - [Master AI for Network Engineers: Prompt & Video courses, Certifications and AI tools](https://youtu.be/2bDDjmg-5Yk) — 910 views, 632d old
-  - [Network Engineers: This AI Trick Will Save You HOURS](https://youtu.be/wYfZ-DCCfYc) — 135,096 views, 534d old
-  - [Should Network Engineers Use AI?](https://youtu.be/hj8sGVd8Fsg) — 3,478 views, 191d old
+  - [Best AI Tools for Kids and Teens 2026](https://youtu.be/vhsVF4DX2BE) — 1,310 views, 195d old
+  - [7 Best AI Learning Tools for Kids in 2026 (Here's the Winner)](https://youtu.be/SohjESQ7e_I) — 31,463 views, 149d old
+  - [10 Amazing AI Tools for Kids in 2026 Fun, Safe & Engaging Education!](https://youtu.be/dbSmVtoqGiQ) — 28,919 views, 605d old
 
 ---
 
-## #2: How to Automate Gross Beat in FL Studio 21 (The Fast Way)
+## #5: How to Use CleverType AI Keyboard (Complete 2024 Guide)
 
-**Target Search Query**: `how to automate gross beat in fl studio`
+**Target Search Query**: `how to use clevertype ai keyboard`
 
 **Competition Score**: 0.55/1.00 *(Lower is better)*
 
-**The Angle**: This video will provide a modern, lightning-fast tutorial using FL Studio 21's latest workflow improvements to automate Gross Beat without the fluff of older videos.
+**The Angle**: Provide a crystal-clear, updated, zero-fluff walkthrough of the app's newest UI that prioritizes speed and practical mobile productivity over generic feature lists.
 
-**Why we will win**: The existing ranking videos are outdated, using the legacy FL Studio 20 UI which confuses newer users. They also waste time with overly complex explanations instead of showing the direct, modern click-and-drag automation methods.
-
-**Suggested Outline**:
-  - Hook + address the search intent by showing the final amazing beat drop automation in the first 30 seconds (30s)
-  - Step-by-step workflow: Opening Gross Beat, selecting a preset, and linking it to the playlist or automation clip (2m)
-  - Real world example: Applying half-time and stutter effects dynamically to a live beat, explaining curve smoothing and creative tricks (3m)
-  - Closing CTA: Asking viewers to subscribe for more FL Studio shortcuts and telling them which video to watch next (30s)
-
-**Tools to Demo**: FL Studio 21, Gross Beat VST, Plugin Boutique Scaler 2 (optional AI chord tool for context)
-
-**Current Top Ranking Videos**:
-  - [how to automate gross beat in FL Studio 20](https://youtu.be/RwkhkvqIam4) — 58,759 views, 2460d old
-  - [Easily Automate Gross Beat in FL Studio (Tips)](https://youtu.be/SElSzGheVW0) — 21,570 views, 1026d old
-  - [How To Automate Gross Beat in FL Studio](https://youtu.be/9Jk-AZ9ivyo) — 72,912 views, 4353d old
-
----
-
-## #3: Best AI Tool for Documentation in 2024 (Stop Writing Manual Docs)
-
-**Target Search Query**: `best ai tool for documentation`
-
-**Competition Score**: 0.57/1.00 *(Lower is better)*
-
-**The Angle**: This video will cut through the noise by focusing entirely on modern, zero-config AI knowledge bases that sync directly with existing codebases and Notion workspaces, rather than outdated technical writing theory.
-
-**Why we will win**: Current ranking videos either feature outdated user interfaces from 2022 or focus heavily on theoretical technical writing rather than practical, plug-and-play tools. Furthermore, they lack live screen recordings showing how these AI assistants actually handle messy, real-world documentation files.
+**Why we will win**: The current ranking videos rely on outdated user interfaces from older app versions and spend too much time on theoretical benefits instead of practical typing workflows. They also suffer from poor audio quality and fail to show how the keyboard integrates into daily messaging apps seamlessly.
 
 **Suggested Outline**:
-  - Hook viewers by showing how painful manual documentation is, then reveal the exact modern AI workflow that saves 10+ hours a week (30s)
-  - Break down the top 3 AI tools for documentation based on team size, use case, and ease of setup
-  - Walk through a live screen-recorded demo of generating a complete API doc and user guide in under 5 minutes
-  - Provide a quick summary of the absolute best pick for solo devs vs. enterprise teams and end with a high-retention CTA (30s)
+  - Hook: Instantly show a real-time comparison of typing a difficult email in seconds using CleverType vs. manually, and directly address the 'how to use' search intent within 30 seconds.
+  - Step-by-step workflow: Download, accessibility permissions setup, default keyboard switching, and navigating the core AI menu.
+  - Real world example: Live screen recording of using the AI features inside WhatsApp, Gmail, and notes to rewrite tone, fix grammar, and generate replies instantly.
+  - Closing CTA (30s): Summarize the biggest productivity hack from the video, ask viewers to drop a comment if they hit any setup errors, and point them to the next productivity video.
 
-**Tools to Demo**: Mintlify, Notion AI, Docusaurus with GitHub Copilot
-
-**Current Top Ranking Videos**:
-  - [5 Best AI Tools for Technical Writing | ClickUp](https://youtu.be/9vyXa3ejbYI) — 3,832 views, 364d old
-  - [5 Best AI Documentation Assistants Every Developer Should Know](https://youtu.be/AhGnogfd4Ss) — 230 views, 158d old
-  - [Software Documentation Technical Writing with AI](https://youtu.be/tjca2bfVM_A) — 208,482 views, 616d old
-
----
-
-## #4: How to Automate Cake in Palworld (Zero-Effort Farm Guide)
-
-**Target Search Query**: `how to automate cake in palworld`
-
-**Competition Score**: 0.58/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a fully updated, zero-maintenance, AFK cake automation setup that addresses the newest game patches.
-
-**Why we will win**: The existing videos are outdated, relying on old game versions, inefficient Pal work distributions, and manual chest management. They lack modern optimization techniques for true set-and-forget automation.
-
-**Suggested Outline**:
-  - Hook + address the search intent (30s): Show a massive chest overflowing with automatic cakes instantly to prove this is the ultimate AFK method.
-  - Step-by-step workflow: The exact base layout, necessary Pal assignments for farming flour, milk, eggs, and honey, plus optimal breeding farm placement.
-  - Real world example: Live demonstration of the feeding box logistics and cooling mechanics to ensure ingredients never spoil while crafting.
-  - Closing CTA (30s): Tell viewers to subscribe for more Palworld automation hacks and drop their base layout questions in the comments.
-
-**Tools to Demo**: Palworld In-Game Base Management UI, Interactive Palworld Map Planner, OBS Studio for gameplay screen-recording
+**Tools to Demo**: CleverType AI Keyboard App, Android/iOS System Keyboard Settings
 
 **Current Top Ranking Videos**:
-  - [How To AUTOMATIC CAKE FARM in PALWORLD!!! Palworld Tips and Tricks](https://youtu.be/dRp9prQYTHI) — 74,086 views, 1064d old
-  - [Palworld HOW TO MAKE UNLIMITED CAKES - Ultimate Guide - Best Pals for Farming Cakes](https://youtu.be/9cdTEnSrgGA) — 152,986 views, 1054d old
-  - [EASIEST Palworld Cake Farm Guide](https://youtu.be/UNkssGipn4s) — 31,253 views, 499d old
-
----
-
-## #5: Stop Writing Bad Scripts: ChatGPT for YouTube Script (2024 Guide)
-
-**Target Search Query**: `chatgpt for youtube script`
-
-**Competition Score**: 0.59/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a plug-and-play, modern GPT prompt framework that bypasses generic AI fluff to write high-retention YouTube scripts in under 10 minutes.
-
-**Why we will win**: Current ranking videos rely on outdated ChatGPT interfaces and give overly theoretical advice that produces robotic, boring scripts. They also completely ignore modern retention psychology and pacing hooks required for today's YouTube algorithm.
-
-**Suggested Outline**:
-  - Hook + Address the Search Intent: Call out why most ChatGPT scripts sound like a robot and promise a working system for high-retention video scripts in 10 minutes (30s)
-  - The 3-Tier Prompt Architecture: Break down the exact system for training ChatGPT on your voice, structuring the hook, and pacing the body (3m)
-  - Real-World Example Live Demo: Take a trending niche topic and watch ChatGPT write an entire script live on screen while fixing common AI mistakes in real-time (4m)
-  - Closing CTA: Tell viewers to download the free prompt template in the description and transition them to the next recommended video on channel growth (30s)
-
-**Tools to Demo**: ChatGPT (GPT-4o), Notion
-
-**Current Top Ranking Videos**:
-  - [The CORRECT Way to Write YouTube Scripts with ChatGPT (6 RULES)](https://youtu.be/6T_3Cn9HHC0) — 182,201 views, 1468d old
-  - [EXACTLY How to Write INSANELY Good YouTube Scripts with AI](https://youtu.be/jaOIw-NiEPM) — 177,085 views, 434d old
-  - [How to Use ChatGPT for YouTube Script Writing](https://youtu.be/xyvKdoBE4ys) — 36 views, 1d old
+  - [Clevertype – Your Smartest AI Keyboard for Flawless Writing!](https://youtu.be/5eFhGBDC2rg) — 120,762 views, 551d old
+  - [clevertype ai keyboard review | clevertype keyboard how to use | clever type app how to use](https://youtu.be/cabXSnAlhcM) — 8,883 views, 294d old
+  - [Best Free Clever Type AI Keyboard App for Android](https://youtu.be/MHU0UWs04QU) — 12,681 views, 712d old
 
 ---
