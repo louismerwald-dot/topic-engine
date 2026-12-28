@@ -1,106 +1,106 @@
-# Search Opportunity Report — 2026-12-27
+# Search Opportunity Report — 2026-12-28
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: ChatGPT for Real Estate Investors: The 2024 Workflow
+## #1: How To Automate Qa
 
-**Target Search Query**: `chatgpt for real estate investors`
-
-**Competition Score**: 0.41/1.00 *(Lower is better)*
-
-**The Angle**: Instead of generic AI writing tips, this video provides a copy-paste prompt engineering system specifically designed to underwrite deals and draft investor outreach in minutes.
-
-**Why we will win**: Current videos rely on outdated ChatGPT prompts and only scratch the surface of theoretical use cases without showing actual deal analysis. They also suffer from poor screen recordings of old user interfaces that don't reflect modern GPT-4 capabilities.
-
-**Suggested Outline**:
-  - Hook + Address Search Intent: Stop using ChatGPT like a toy; here is the exact system real estate investors use to analyze deals in seconds (30s).
-  - Step-by-Step Workflow: Breaking down the three core prompts for deal underwriting, lease agreement review, and cold email outreach.
-  - Real World Example: Live screen recording inputting a real MLS listing and analyzing cash flow, cap rate, and rehab estimates on the fly.
-  - Closing CTA: Grab the free copy-paste prompt sheet in the description and subscribe for more AI real estate hacks (30s).
-
-**Tools to Demo**: ChatGPT (GPT-4o), Zillow / Redfin (for live property data input), Google Sheets (for data export validation)
-
-**Current Top Ranking Videos**:
-  - [8 Genius ChatGPT Hacks for Real Estate Investors](https://youtu.be/37hbQgYdGIU) — 3,141 views, 531d old
-  - [5 Ways to Use ChatGPT for Real Estate Investors](https://youtu.be/e-q9_DBvk8w) — 6,930 views, 478d old
-  - [I Tried ChatGPT for Real Estate Investment Analysis](https://youtu.be/ija3wP4hMEM) — 569 views, 436d old
-
----
-
-## #2: Chatgpt For Virtual Assistant Tasks Productivity Tutorial
-
-**Target Search Query**: `chatgpt for virtual assistant tasks productivity tutorial`
-
-**Competition Score**: 0.46/1.00 *(Lower is better)*
-
-**Current Top Ranking Videos**:
-  - [How To Delegate Tasks To Your Virtual Assistant With ChatGPT](https://youtu.be/vJ1yfvIV_no) — 1,494 views, 1319d old
-  - [How To Use ChatGPT With Your Virtual Assistant](https://youtu.be/gdwclxoiwe0) — 1,463 views, 1312d old
-  - [How to Use ChatGPT to Land a Remote Job (Step-by-Step Tutorial for VAs)](https://youtu.be/pf6uBTkr8PQ) — 21,072 views, 570d old
-
----
-
-## #3: Use ChatGPT for Fantasy Football Like a Pro (Draft & Waiver Secrets)
-
-**Target Search Query**: `chatgpt for fantasy football`
-
-**Competition Score**: 0.51/1.00 *(Lower is better)*
-
-**The Angle**: This video will provide a live, zero-to-hero blueprint on feeding precise league settings into ChatGPT to generate a foolproof draft sheet and weekly waiver wire strategy.
-
-**Why we will win**: The current ranking videos rely on generic prompts that spit out obvious advice like 'draft Christian McCaffrey first.' They completely fail to show how to upload custom league scoring sheets or use advanced prompting for snake vs. auction drafts.
-
-**Suggested Outline**:
-  - Hook: Why generic AI fantasy advice fails and how a custom prompt setup instantly gives you an unfair league advantage in under 30 seconds.
-  - Step-by-Step Workflow: How to feed your exact league scoring rules, roster requirements, and ranking philosophies into ChatGPT to create a custom draft cheat sheet.
-  - Real-World Example: Live screen recording of a mock draft scenario where ChatGPT helps pivot picks based on positional run strategies and mid-round sleepers.
-  - Closing CTA: Tell viewers to drop their league scoring type in the comments for a custom prompt, and subscribe for more AI productivity hacks.
-
-**Tools to Demo**: ChatGPT (GPT-4o with Custom Instructions), Fantasy Football Calculator or Sleeper App
-
-**Current Top Ranking Videos**:
-  - [How To Use ChatGPT For Fantasy Football [2026 Full Guide]](https://youtu.be/wgf1gzVjrjg) — 3,103 views, 219d old
-  - [Use ChatGPT to Draft a Better Fantasy Football Team](https://youtu.be/n1TAEitETAw) — 2,440 views, 137d old
-  - [How to Use ChatGPT for Fantasy Football - Easy Guide 2026](https://youtu.be/f9PZz4Vz-5k) — 575 views, 275d old
-
----
-
-## #4: Best Ai For Kids
-
-**Target Search Query**: `best ai for kids`
-
-**Competition Score**: 0.54/1.00 *(Lower is better)*
-
-**Current Top Ranking Videos**:
-  - [Best AI Tools for Kids and Teens 2026](https://youtu.be/vhsVF4DX2BE) — 1,310 views, 195d old
-  - [7 Best AI Learning Tools for Kids in 2026 (Here's the Winner)](https://youtu.be/SohjESQ7e_I) — 31,463 views, 149d old
-  - [10 Amazing AI Tools for Kids in 2026 Fun, Safe & Engaging Education!](https://youtu.be/dbSmVtoqGiQ) — 28,919 views, 605d old
-
----
-
-## #5: How to Use CleverType AI Keyboard (Complete 2024 Guide)
-
-**Target Search Query**: `how to use clevertype ai keyboard`
+**Target Search Query**: `how to automate qa`
 
 **Competition Score**: 0.55/1.00 *(Lower is better)*
 
-**The Angle**: Provide a crystal-clear, updated, zero-fluff walkthrough of the app's newest UI that prioritizes speed and practical mobile productivity over generic feature lists.
+**Current Top Ranking Videos**:
+  - [QA Automation Engineer Technical Interview questions and answers](https://youtu.be/DaABxYycGPk) — 65,489 views, 711d old
+  - [Is QA Automation Still Worth It in 2026? Here's the Honest Answer](https://youtu.be/aYcaunEssUQ) — 7,729 views, 136d old
+  - [What is automated testing? Beginner intro & automation demo](https://youtu.be/pQPUs9uaKUM) — 85,810 views, 2125d old
 
-**Why we will win**: The current ranking videos rely on outdated user interfaces from older app versions and spend too much time on theoretical benefits instead of practical typing workflows. They also suffer from poor audio quality and fail to show how the keyboard integrates into daily messaging apps seamlessly.
+---
+
+## #2: The Ultimate AI Workflow for Project Management (Step-by-Step)
+
+**Target Search Query**: `ai workflow project management`
+
+**Competition Score**: 0.56/1.00 *(Lower is better)*
+
+**The Angle**: Instead of just listing generic AI tools like PMI or talking about theoretical skills like Max Mao, this video will build a complete, copy-pasteable multi-agent AI project management workflow using Claude and modern automation.
+
+**Why we will win**: Current top videos are either too theoretical, focusing on high-level skills, or are limited to reviewing isolated feature updates from a single tool like Claude. They completely fail to show a connected, end-to-end operational workflow that a project manager can actually implement today.
 
 **Suggested Outline**:
-  - Hook: Instantly show a real-time comparison of typing a difficult email in seconds using CleverType vs. manually, and directly address the 'how to use' search intent within 30 seconds.
-  - Step-by-step workflow: Download, accessibility permissions setup, default keyboard switching, and navigating the core AI menu.
-  - Real world example: Live screen recording of using the AI features inside WhatsApp, Gmail, and notes to rewrite tone, fix grammar, and generate replies instantly.
-  - Closing CTA (30s): Summarize the biggest productivity hack from the video, ask viewers to drop a comment if they hit any setup errors, and point them to the next productivity video.
+  - Hook: Why traditional project management is dead and how a single AI workflow saves 10+ hours a week (30s)
+  - Step-by-step workflow: Setting up your AI stack for automated task breakdown, risk analysis, and status reporting
+  - Real-world example: Taking a messy client brief and turning it into a fully managed Jira/Notion board using AI in real-time
+  - Closing CTA: Where to download the exact prompt templates and subscribe for more AI productivity workflows (30s)
 
-**Tools to Demo**: CleverType AI Keyboard App, Android/iOS System Keyboard Settings
+**Tools to Demo**: Claude 3.5 Sonnet, Notion AI, Zapier Central
 
 **Current Top Ranking Videos**:
-  - [Clevertype – Your Smartest AI Keyboard for Flawless Writing!](https://youtu.be/5eFhGBDC2rg) — 120,762 views, 551d old
-  - [clevertype ai keyboard review | clevertype keyboard how to use | clever type app how to use](https://youtu.be/cabXSnAlhcM) — 8,883 views, 294d old
-  - [Best Free Clever Type AI Keyboard App for Android](https://youtu.be/MHU0UWs04QU) — 12,681 views, 712d old
+  - [Master Project Management with Claude's New Features](https://youtu.be/Z1Wo02u9410) — 36,439 views, 29d old
+  - [How AI is Changing Project Management (3 Skills You Should Know) | Explained in 7 Minutes](https://youtu.be/WDNUl5lvuRc) — 22,620 views, 358d old
+  - [AI Tools for Project Management: Top 10 Ways to Boost Results](https://youtu.be/tLabykkGbEw) — 62,169 views, 634d old
+
+---
+
+## #3: Best AI Tools for YouTube Video Editing (Rank Higher Fast)
+
+**Target Search Query**: `best ai tools for youtube video editing`
+
+**Competition Score**: 0.60/1.00 *(Lower is better)*
+
+**The Angle**: This video will focus exclusively on practical, post-production AI workflows rather than generic AI content creation tools, cutting straight to what saves creators hours of editing time today.
+
+**Why we will win**: Current ranking videos rely heavily on theoretical overviews of outdated software interfaces and waste time reviewing generic text-to-video generators instead of actual editors. They also fail to show live, over-the-shoulder workflows demonstrating how these tools handle heavy 4K footage and complex cuts.
+
+**Suggested Outline**:
+  - Hook + address the search intent by showing a 10-hour edit reduced to 10 minutes using AI (30s)
+  - Step-by-step workflow covering automated silence removal, auto-framing, and smart captions
+  - Real world example comparing manual editing speed versus AI-assisted editing speed on a live timeline
+  - Closing CTA directing viewers to download our free AI editing cheat sheet and subscribe (30s)
+
+**Tools to Demo**: Descript, Opus Clip, Premiere Pro AI Features
+
+**Current Top Ranking Videos**:
+  - [Top 8 AI Tools To Create KILLER YouTube Videos](https://youtu.be/hUoYR9b3lzA) — 184,962 views, 938d old
+  - [The Best AI Tool for Making YouTube Videos (2026)](https://youtu.be/x7ne4LqKCl0) — 100,559 views, 168d old
+  - [Best AI Video Editor for YouTube in 2027](https://youtu.be/D-aVSINtnWQ) — 111,455 views, 19d old
+
+---
+
+## #4: How To Use Ai For Logo Design
+
+**Target Search Query**: `how to use ai for logo design`
+
+**Competition Score**: 0.61/1.00 *(Lower is better)*
+
+**Current Top Ranking Videos**:
+  - [Best AI Logo Generator: How to Make Logo With AI (2026 Comparison)](https://youtu.be/JK5Mr9z4hvM) — 77,190 views, 192d old
+  - [Logo design: A.I. vs Human](https://youtu.be/rBNmJ8RNK7g) — 328,186 views, 299d old
+  - [Best AI Logo Generators in 2026 (Ranked & Tested)](https://youtu.be/Ivh7pnGdik4) — 87,114 views, 629d old
+
+---
+
+## #5: How to Use AI for Betting (The Smart, Data-Driven Way)
+
+**Target Search Query**: `how to use ai for betting`
+
+**Competition Score**: 0.61/1.00 *(Lower is better)*
+
+**The Angle**: Unlike outdated tutorials that just ask ChatGPT for random picks, this video provides a systematic, prompt-engineering framework to analyze sports stats and manage bankrolls mathematically.
+
+**Why we will win**: The current competition relies on vague, high-level theory or outdated chatbot interfaces without showing actual prompts or data inputs. They also fail to address risk management and how to filter out AI hallucinations in sports data.
+
+**Suggested Outline**:
+  - Hook + Address Search Intent: Call out why basic ChatGPT prompts fail and show a live preview of a winning AI sports analysis workflow in 30 seconds.
+  - Step-by-Step Workflow: Break down exact prompt templates for data ingestion, statistical analysis, and odds comparison.
+  - Real World Example: Walk through a live test case analyzing an upcoming game using real stats and current betting lines.
+  - Closing CTA: Remind viewers about responsible bankroll management and ask them to subscribe for more practical AI productivity workflows.
+
+**Tools to Demo**: ChatGPT Plus, Grok AI, Perplexity AI
+
+**Current Top Ranking Videos**:
+  - [Improve Your Sports Betting Using Grok AI (Tutorial)](https://youtu.be/e4m4a379wec) — 2,898 views, 165d old
+  - [Sports Betting with ChatGPT 💰🏈](https://youtu.be/ncKmB7n-wJE) — 477,597 views, 806d old
+  - [Can AI Beat the Sportsbooks?](https://youtu.be/6BOj2glPl6o) — 69,845 views, 291d old
 
 ---
