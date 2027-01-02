@@ -1,95 +1,106 @@
-# Search Opportunity Report — 2027-01-01
+# Search Opportunity Report — 2027-01-02
 
 These are highly searched YouTube queries with weak, old, or low-view competition.
 
 ---
 
-## #1: Chatgpt For Sales Professionals
+## #1: ChatGPT for Google Slides: Create Presentations in 60 Seconds (2024)
 
-**Target Search Query**: `chatgpt for sales professionals`
+**Target Search Query**: `chatgpt for google slides`
 
-**Competition Score**: 0.47/1.00 *(Lower is better)*
+**Competition Score**: 0.46/1.00 *(Lower is better)*
+
+**The Angle**: This video will provide a zero-fluff, modern walkthrough of the fastest currently working extensions and prompt workflows to build stunning Google Slides instantly.
+
+**Why we will win**: Current ranking videos rely on outdated UI extensions that no longer work or waste time with overly theoretical prompt engineering. They also fail to show a seamless end-to-end design workflow from raw text to a polished presentation.
+
+**Suggested Outline**:
+  - Hook: Generate a full slide deck live on screen in under 60 seconds and address the exact search intent immediately.
+  - Step-by-step workflow: Install the best modern ChatGPT extension or use direct prompt-to-presentation methods step by step.
+  - Real world example: Turn a complex business report or YouTube script into a cohesive 10-slide pitch deck.
+  - Closing CTA: Ask viewers to test the prompt and subscribe for more weekly AI productivity shortcuts (30s).
+
+**Tools to Demo**: ChatGPT Plus, Plus AI for Google Slides, SlidesAI.io
 
 **Current Top Ranking Videos**:
-  - [How To Use ChatGPT For Sales [2026 Full Guide]](https://youtu.be/VsRRhRMoBGU) — 2,889 views, 210d old
-  - [Best Chat GPT Prompts for Sales You Must Try!](https://youtu.be/6Bw5p2RRvKQ) — 20,347 views, 1333d old
-  - [How to use ChatGPT for Sales | B2B Sales Tips That Actually Work](https://youtu.be/VP3Wec-uGhA) — 11,263 views, 1307d old
+  - [Create Google Slides with ChatGPT in LESS THAN 30 SECONDS](https://youtu.be/fFU1iu3j0SA) — 26,266 views, 847d old
+  - [How To Use ChatGPT In Google Slides (2026 Easy Guide)](https://youtu.be/OTEeEkhan28) — 854 views, 275d old
+  - [How to Use ChatGPT in Google Slides (Step By Step) (2027 Guide)](https://youtu.be/uqQAprA3Scw) — 787 views, 137d old
 
 ---
 
-## #2: Best Ai Tool For Data Entry
+## #2: How To Automate Serum In Ableton (The Fast Way)
 
-**Target Search Query**: `best ai tool for data entry`
+**Target Search Query**: `how to automate serum in ableton`
 
-**Competition Score**: 0.52/1.00 *(Lower is better)*
+**Competition Score**: 0.50/1.00 *(Lower is better)*
+
+**The Angle**: This video will provide a lightning-fast, zero-fluff blueprint using modern Ableton workflows and AI-assisted MIDI mapping to automate Serum parameters instantly.
+
+**Why we will win**: The existing videos are either outdated legacy tutorials with clunky, slow navigation or overly brief YouTube Shorts that lack actionable depth. They completely fail to show modern, shortcut-heavy workflows that save producers time.
+
+**Suggested Outline**:
+  - Hook + address the search intent (30s): Instantly show a jaw-dropping dynamic Serum patch sweep and promise the fastest way to map and draw automation in Ableton Live 11/12.
+  - Step-by-step workflow: Demonstrate the 3 core methods of automating Serum (MIDI CC mapping, configuring the Configure button, and drawing clip automation envelopes).
+  - Real-world example: Build a dynamic, evolving bass drop from scratch using macro controls and multi-parameter modulation inside an actual beat.
+  - Closing CTA (30s): Give a quick recap, ask viewers their favorite Serum macro trick, and direct them to the next productivity-focused Ableton tutorial.
+
+**Tools to Demo**: Ableton Live 12, Xfer Serum, Scaler 2 (AI Chord & MIDI Generator)
 
 **Current Top Ranking Videos**:
-  - [5 Best Data Entry AI Tools to Automate Your Workflow | ClickUp](https://youtu.be/wCr4gmgbRzA) — 1,950 views, 321d old
-  - [Build AI Systems to Automate ANY Data Entry (Full Guide)](https://youtu.be/oyGiazDPiQY) — 18,257 views, 886d old
-  - [🔥 i created this DATA ENTRY SOFTWARE using Ai in excel | Ai in Excel](https://youtu.be/32MoDzS0UwQ) — 65,520 views, 640d old
+  - [Automating Serum in Ableton: The Complete Guide (Do This Once)](https://youtu.be/MAxjvTb90yI) — 7,167 views, 540d old
+  - [How To Automate Serum. #serum #abletonlive #ableton #musicproducer #automation #edmproduction](https://youtu.be/0eo6Kc4RPas) — 1,940 views, 753d old
+  - [3 Ways to Automate Serum Modulations #samsmyers #shorts](https://youtu.be/J4KwwNMJsGs) — 44,776 views, 1319d old
 
 ---
 
-## #3: How to Use AI for Memecoins (Automated Blueprint for 2024)
+## #3: How to Automate Quern in Vintage Story (Fastest Method)
 
-**Target Search Query**: `how to use ai for meme coins`
+**Target Search Query**: `how to automate quern vintage story`
+
+**Competition Score**: 0.55/1.00 *(Lower is better)*
+
+**The Angle**: By delivering a zero-fluff, step-by-step visual blueprint that uses the latest game mechanics, this video will outperform older, confusing tutorials and become the definitive guide.
+
+**Why we will win**: Current ranking videos are either too lengthy, poorly structured, or rely on outdated game versions that confuse players trying to set up mechanical power. They also fail to provide clear, timestamped troubleshooting for common gear-jamming issues.
+
+**Suggested Outline**:
+  - Hook: Show the fully automated quern grinding massive ore/grain instantly, then directly answer the search intent in 30 seconds.
+  - Step-by-step workflow: Break down the exact mechanical components needed, including axle placement, gear ratios, and windmill connection.
+  - Real world example: Build a functioning quern system live from scratch, highlighting common placement mistakes and how to fix them.
+  - Closing CTA: Ask viewers for their biggest Vintage Story automation struggles in the comments and point them to the next recommended tutorial (30s).
+
+**Tools to Demo**: Vintage Story In-Game Handbook, OBS Studio for 60FPS Screen Recording, DaVinci Resolve for Zoom/Highlight Editing
+
+**Current Top Ranking Videos**:
+  - [Quick Guide - Quern Automation in Vintage Story](https://youtu.be/LmsRAcDhuEk) — 824 views, 62d old
+  - [Vintage story - Quern automation](https://youtu.be/Jnw4JMnN8f4) — 2,300 views, 304d old
+  - [Automation and Windmills Made Easy In Vintage Story](https://youtu.be/GeuzEJ_tDrQ) — 70,840 views, 582d old
+
+---
+
+## #4: How To Automate Fluix Crystals
+
+**Target Search Query**: `how to automate fluix crystals`
+
+**Competition Score**: 0.56/1.00 *(Lower is better)*
+
+**Current Top Ranking Videos**:
+  - [Infinite Certus Quartz Dust, Charged Certus Quartz, and Fluix Crystal farm! [All the Mods 10]](https://youtu.be/YAXLc-5KLvE) — 115,161 views, 539d old
+  - [Autocrafting Charged Certus Quartz and Fluix Crystal in AE2 - Minecraft 1.20.1 tutorial](https://youtu.be/Qw9fFoVxzSQ) — 61,034 views, 1031d old
+  - [Unlimited Certus Quartz & Automated Fluix Crystals! | AE2 ATM10 Guide](https://youtu.be/JE4g0z2ZOLU) — 3,726 views, 165d old
+
+---
+
+## #5: How To Automate Ninjatrader
+
+**Target Search Query**: `how to automate ninjatrader`
 
 **Competition Score**: 0.58/1.00 *(Lower is better)*
 
-**The Angle**: This video provides a modern, zero-code, step-by-step workflow using current AI agents to spot, analyze, and trade memecoins safely, completely bypassing the outdated and overly theoretical guides currently ranking.
-
-**Why we will win**: Current top-ranking videos rely on outdated tools from over a year ago or showcase overly complex coding scripts that everyday viewers cannot replicate. Furthermore, they fail to demonstrate a realistic risk-management framework, leaving viewers clueless about how to actually protect their capital.
-
-**Suggested Outline**:
-  - Hook + Address the Search Intent: Call out fake 'get rich quick' AI trading videos and show live proof of how modern AI can actually filter out crypto scams in under 30 seconds (30s)
-  - Step-by-Step Workflow: Set up a real-time AI prompt chain using ChatGPT and DexScreener data to automatically score memecoin community sentiment and contract safety.
-  - Real-World Example: Run a live test with a small budget, letting the AI pick, analyze, and log a memecoin trade while explaining every decision point.
-  - Closing CTA: Give the exact prompt templates for free in the description and ask viewers which AI tool they want tested next (30s)
-
-**Tools to Demo**: ChatGPT Plus, DexScreener, RugCheck.xyz
-
 **Current Top Ranking Videos**:
-  - [I Let ChatGPT Trade MEMECOINS for Me](https://youtu.be/Jx12fxW31Xw) — 26,136 views, 390d old
-  - [ULTIMATE AI Memecoin Trading Tool [Cheat With THIS]](https://youtu.be/PZLgVer2iSM) — 53,471 views, 427d old
-  - [Is Using Muse AI for Memecoins Basically Cheating? ($1000/DAY)](https://youtu.be/rt5l77b3sX0) — 13,052 views, 71d old
-
----
-
-## #4: Best Ai Tool For Engineering Students
-
-**Target Search Query**: `best ai tool for engineering students`
-
-**Competition Score**: 0.59/1.00 *(Lower is better)*
-
-**Current Top Ranking Videos**:
-  - [The Ultimate AI Tool for Engineering Students (Guide)](https://youtu.be/GZB2h5Te8ko) — 10,710 views, 243d old
-  - [The Best AI Tools for Engineering Students (2026)](https://youtu.be/dMYLAVwi6Ng) — 38,859 views, 306d old
-  - [Top 5 AI Tools That Will Do Your Engineering Homework | AI Tools for Engineering Students](https://youtu.be/xeJNS-DRSDo) — 2,743 views, 184d old
-
----
-
-## #5: The Best AI Tool For Data Analytics in 2024 (Tested)
-
-**Target Search Query**: `best ai tool for data analytics`
-
-**Competition Score**: 0.61/1.00 *(Lower is better)*
-
-**The Angle**: This video cuts through the generic listicles by performing a live, side-by-side stress test of the top 3 AI data tools using a messy real-world dataset to find the ultimate winner.
-
-**Why we will win**: The current ranking videos rely on outdated user interfaces, superficial feature overviews, and generic slideshows without showing real data cleaning and querying. They fail to prove which tool actually saves time for a working data analyst.
-
-**Suggested Outline**:
-  - Hook: Why 90% of AI data tools fail on messy datasets and which single tool actually works (30s)
-  - The Contenders: Quick-fire criteria and why we are testing these specific 3 tools today
-  - Live Stress-Test: Uploading a raw, uncleaned CSV into each tool to compare SQL generation, chart building, and automated insights
-  - The Verdict: Speed, accuracy, and cost breakdown to crown the ultimate best AI tool for data analytics
-  - Closing CTA: Ask viewers which tool they use and direct them to a related analytics workflow video (30s)
-
-**Tools to Demo**: ChatGPT Advanced Data Analysis, Julius AI, Microsoft Copilot in Excel
-
-**Current Top Ranking Videos**:
-  - [Top 8 AI Tools For Data Analysts In 2027 | Best AI Tools Every Data Analyst Must Know | Simplilearn](https://youtu.be/w3KktsqkDT4) — 8,839 views, 211d old
-  - [These 5 AI Tools Will Make You a Better Data Analyst](https://youtu.be/LF2dmX57d1w) — 14,589 views, 252d old
-  - [I Tested 7 Best AI Data Analysis Tools So You Don’t Have to!](https://youtu.be/qfPwUoU_i-I) — 6,124 views, 106d old
+  - [How to automate any trading strategy with NinjaTrader](https://youtu.be/mXA09q5nZlM) — 181,873 views, 679d old
+  - [Make a Trading Bot in 10 Minutes - NinjaTrader (Beginner)](https://youtu.be/IYYQZ3ERAKI) — 93,467 views, 1425d old
+  - [QuantVue NinjaTrader Automated Strategy Qgrid_Banksy Update | Walkthrough](https://youtu.be/nonwdjroRoQ) — 3,620 views, 527d old
 
 ---
